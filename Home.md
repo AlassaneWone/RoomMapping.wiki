@@ -8,6 +8,7 @@ Euan Cockburn | Euan-LC |  |
 Antoine Bonheure | BonheureAntoine |  |
 Justin Hespel Louis | JHespelLouis |  | 
 Alassane Wone | AlassaneWone |  | 
+Julien Claerhout | jclaerhout |  |
 
 
 ## Description du projet
