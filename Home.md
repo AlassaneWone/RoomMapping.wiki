@@ -9,6 +9,9 @@ Antoine Bonheure | BonheureAntoine |  |
 Justin Hespel Louis | JHespelLouis |  | 
 Alassane Wone | AlassaneWone |  | 
 Julien Claerhout | jclaerhout |  |
+Maxence Demaiffe | Slywoud |  | 
+Tony Tran |  |  | 
+Florian Scalais |  |  | 
 
 
 ## Description du projet
