@@ -10,7 +10,7 @@ Justin Hespel Louis | JHespelLouis |  |
 Alassane Wone | AlassaneWone |  | 
 Julien Claerhout | jclaerhout |  |
 Maxence Demaiffe | Slywoud |  | 
-Tony Tran |  |  | 
+Tony Tran Thi |  |  | 
 Florian Scalais |  |  | 
 
 
