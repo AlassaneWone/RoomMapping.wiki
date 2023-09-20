@@ -4,3 +4,4 @@ Le projet se base principalement autour d'un module LiDAR. Ce module permet de m
 
 # Problématique
 
+Le proprietaire d'une société d'airsoft souhaiterais pouvoir créer, de manière dynamique, des plans de zones désaffectées dans le but de pouvoir cartographier un possible terrain d'airsoft. Son besoin serait de pouvoir planifier dans un premier temps efficacement une future zone de jeu dans des lieux n'ayant pas de plan existant et ensuite de pouvoir fournir a ses joueurs un plan 2d du terrain pour améliorer leur expérience de jeu.
