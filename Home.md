@@ -14,7 +14,6 @@ Tony Tran Thi | Schuuka |  |
 Florian Scalais | Fscalais |  | 
 
 
-## Description du projet
 
 
 ## Technologies choisies
