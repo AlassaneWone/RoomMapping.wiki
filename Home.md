@@ -11,7 +11,7 @@ Alassane Wone | AlassaneWone |  |
 Julien Claerhout | jclaerhout |  |
 Maxence Demaiffe | Slywoud |  | 
 Tony Tran Thi | Schuuka |  | 
-Florian Scalais |  |  | 
+Florian Scalais | Fscalais |  | 
 
 
 ## Description du projet
