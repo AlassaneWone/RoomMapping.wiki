@@ -10,6 +10,20 @@ Le projet RoomMapping vise à créer une solution complète de cartographie dyna
 
 L'objectif principal de ce projet est de permettre au propriétaire d'une société d'airsoft de cartographier de manière dynamique des zones potentielles pour des parties d'airsoft. Cette cartographie doit être utilisée pour la planification efficace des jeux, en particulier dans des endroits où il n'existe pas de plans préexistants. En fournissant une cartographie 2D précise et dynamique, le propriétaire souhaite améliorer l'expérience de jeu pour ses joueurs.
 
-## Comparaison marcher
+## Comparaison marcher  
 
-# Liste de contrainte
+
+
+# Liste de contrainte  
+
+**Contraintes Techniques :**  
+* Le microcontrôleur (Raspberry Pi) doit être capable de traiter et transmettre les données du LiDAR de manière efficace.  
+* Les données du LiDAR doivent être traitées en temps réel pour permettre une cartographie en direct de la zone.  
+* L'affichage sur le frontend doit être mis à jour en temps réel pour détécter les changements dans l'environnement.  
+
+**Contraintes de Mobilité du Robot :**  
+* Le robot doit être capable de se déplacer de manière autonome dans le terrain d'airsoft.
+* La vitesse et la manière de déplacement du robot doivent être adaptées à la cartographie de la zone.  
+
+**Contraintes de Sécurité :**
+* Les données collectées, en particulier celles des différents terrains, doivent être sécurisées.
