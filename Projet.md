@@ -3,7 +3,9 @@
 
 Le projet RoomMapping vise à créer une solution complète de cartographie dynamique pour des terrains destinés à des activités d'airsoft. L'élément central de cette solution est un module LiDAR, un dispositif électronique capable de mesurer la distance dans un rayon de 360 degrés jusqu'à une distance de 12 mètres. L'objectif ultime est d'intégrer ce module sur un robot qui se déplacera de manière autonome dans un lieu désiré.
 
-## Maquettes
+## Maquettes  
+
+![Maquette-integration](https://github.com/AlassaneWone/RoomMapping/assets/115146900/38b2f0ba-5f31-4294-ab98-9d71a8d4e4dd)  
 
 # Objectif / valeur ajoutée + comparaison marcher
 ## Objectif  
