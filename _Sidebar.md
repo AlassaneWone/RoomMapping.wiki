@@ -5,5 +5,5 @@
 3. [Backlog](https://github.com/AlassaneWone/RoomMapping/wiki/Backlog)
 4. [Intégration](https://github.com/AlassaneWone/RoomMapping/wiki/Int%C3%A9gration)
 5. [Sprints](https://github.com/AlassaneWone/RoomMapping/wiki/Sprints)
-6. [Technologies]
+6. [Technologies](https://github.com/AlassaneWone/RoomMapping/wiki/Technologies)
 7. [Méthodologie de travail](https://github.com/AlassaneWone/RoomMapping/wiki/M%C3%A9thodologie-de-Travail)
