@@ -1,16 +1,16 @@
 <details>
-  <summary>Click me</summary>
+  <summary>Sprint 1</summary>
   
-  ### Heading
-  1. Foo
-  2. Bar
-     * Baz
-     * Qux
-
-  ### Some Javascript
-  ```js
-  function logSomething(something) {
-    console.log('Something', something);
-  }
-  ```
+  ## Sprint Planning Meeting
+  ## Daily Scrum Meeting
+  ## Sprint Review
+  ## Sprint Retrospective
+</details>
+<details>
+  <summary>Sprint 2</summary>
+  
+  ## Sprint Planning Meeting
+  ## Daily Scrum Meeting
+  ## Sprint Review
+  ## Sprint Retrospective
 </details>
