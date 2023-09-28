@@ -7,4 +7,12 @@ Grâce à cela, il pourra donner à ses joueurs une experience de jeu qu'il n'au
 
 Les utilisateurs future utilisateurs de RoomMapping sont des amateurs d'airsoft cherchant à enrichir leur expérience de jeu, particulièrement sur le plan stratégique. En ayant accès aux plans détaillés des zones clés du terrain avant le début des parties, ils ont la possibilité d'élaborer des stratégies plus sophistiquées.
 
-# Liste de reunions avec le client + questions
+# Liste de reunions avec le client + questions  
+
+| Date         | Eléments discutés                           | Feedback du client |
+|--------------|---------------------------------------------|--------------------|
+|  21/09/2023  |                                             |                    |
+|  05/10/2023  |                                             |                    |
+|  19/10/2023  |                                             |                    |
+|  02/11/2023  |                                             |                    |
+|  16/11/2023  |                                             |                    |
