@@ -28,4 +28,7 @@ L'objectif principal de ce projet est de permettre au propriétaire d'une socié
 * La vitesse et la manière de déplacement du robot doivent être adaptées à la cartographie de la zone.  
 
 **Contraintes de Sécurité :**
-* Les données collectées, en particulier celles des différents terrains, doivent être sécurisées.
+* Les données collectées, en particulier celles des différents terrains, doivent être sécurisées.  
+
+**Contraintes Budgétaires :**  
+* Un membre du groupe possède déjà pas mal d'appareil requis pour le projet donc l'on ne devrait pas avoir de problèmes à ce niveau la.
