@@ -8,4 +8,8 @@ Par exemple: backend, frontend, db, techno intégrée, capteurs, matériel élec
 
 Nous allons utiliser React pour la creation du frontend. C'est un framework javascript qui nous permettra de facilement creer une webapp disponible non seulement sur pc mais aussi sur mobile.
 
+# Backend
+
+Les donnees brut seront stocker dans une base de donnees no-sql en attendant d'etre transforme en attendant d'etre traiter.
+
 
