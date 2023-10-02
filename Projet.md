@@ -12,11 +12,11 @@ La solution comprendra une interface web pour le client et une interface web pou
 # Objectif / valeur ajoutée + comparaison marché
 ## Objectif  
 
-L'objectif principal de ce projet est de permettre au propriétaire d'une société d'airsoft de cartographier de manière dynamique des zones potentielles pour des parties d'airsoft. Cette cartographie doit être utilisée pour la planification efficace des jeux, en particulier dans des endroits où il n'existe pas de plans préexistants. En fournissant une cartographie 2D précise et dynamique, le propriétaire souhaite améliorer l'expérience de jeu pour ses joueurs. La cartographie sera effectuée grâce à un chien robot(Mini Pupper) que le client pourra contrôler à distance et qui pourra potentiellement se déplacer tout seul.
+L'objectif principal de ce projet est de permettre au propriétaire d'une société d'Airsoft de cartographier de manière dynamique des zones potentielles pour des parties d'Airsoft. Cette cartographie doit être utilisée pour la planification efficace des jeux, en particulier dans des endroits où il n'existe pas de plans préexistants. En fournissant une cartographie 2D précise et dynamique, le propriétaire souhaite améliorer l'expérience de jeu pour ses joueurs. La cartographie sera effectuée grâce à un chien robot(Mini Pupper) que le client pourra contrôler à distance et qui pourra potentiellement se déplacer tout seul.
 
 ## Comparaison marché 
 
-
+Nous n'avons pas trouvé de comparaison marché 
 
 # Liste de contrainte  
 
@@ -27,7 +27,7 @@ L'objectif principal de ce projet est de permettre au propriétaire d'une socié
 
 **Contraintes de Mobilité du Robot :**   
 * Le robot doit être capable de se mouvoir et connaitre sa position malgré différents obstacles.   
-* Le robot doit être capable de se déplacer de manière autonome dans le terrain d'airsoft.(potentiel)   
+* Le robot doit être capable de se déplacer de manière autonome dans le terrain d'Airsoft.(potentiel)   
 * La vitesse et la manière de déplacement du robot doivent être adaptées à la cartographie de la zone.(potentiel)     
 
 **Contraintes de Sécurité :**
