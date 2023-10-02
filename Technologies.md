@@ -24,12 +24,6 @@ Spark Streaming offre un traitement de données en temps réel avec une API conv
 Flume est conçu pour l'ingestion de données à grande échelle, mais peut également être configuré pour des projets plus modestes. Il offre une grande flexibilité pour le traitement des données, mais peut être surdimensionné pour un petit projet, ce qui peut entraîner une complexité inutile.
 
 ### Justification du choix posé :
-Dans le cadre d'un projet à petite échelle, 
-le choix de Kafka se justifie par sa popularité et sa fiabilité industriellement reconnue. 
-Opter pour une solution largement utilisée garantit un accès facile à une expertise communautaire.
-Contrairement à d'autres alternatives, 
-Kafka offre un équilibre parfait entre la simplicité d'utilisation pour des projets de 
-petite envergure et la possibilité d'évoluer facilement vers des scénarios plus complexes à l'avenir, 
-assurant ainsi la pérennité et la flexibilité de notre infrastructure de données.
+Dans le cadre d'un projet à petite échelle, le choix de Kafka se justifie par sa popularité et sa fiabilité industriellement reconnue. Opter pour une solution largement utilisée garantit un accès facile à une expertise communautaire. Contrairement à d'autres alternatives, Kafka offre un équilibre parfait entre la simplicité d'utilisation pour des projets de petite envergure et la possibilité d'évoluer facilement vers des scénarios plus complexes à l'avenir, assurant ainsi la pérennité et la flexibilité de notre infrastructure de données.
 
 
