@@ -14,7 +14,7 @@ Nous allons utiliser React pour la creation du frontend. C'est un framework java
 
 ### Alternatives Possibles :
 
-* #### Kafka :   
+* #### Apache Kafka :   
 Solution robuste et populaire pour la gestion de flux de données en temps réel. Malgré la taille du projet, Kafka offre une fiabilité reconnue, une intégration aisée et une documentation abondante grâce à sa large adoption dans l'industrie.
 
 * #### Apache Spark Streaming : 
