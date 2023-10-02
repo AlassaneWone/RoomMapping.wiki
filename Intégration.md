@@ -1,5 +1,5 @@
 # Électronique : 
-Cette compétence est essentielle pour intégrer le module LiDAR au système. Il faudra assembler les circuits électroniques nécessaires pour alimenter, contrôler et communiquer avec le module LiDAR en utilisant des plateformes telles que le Raspberry Pi ou d'autres solutions de traitement de données embarquées. Cela peut inclure la sélection des composants électroniques appropriés, ainsi que le câblage et l'intégration de ces composants dans le système global.
+Cette compétence est essentielle pour intégrer le module LiDAR au système. Il faudra assembler les circuits électroniques nécessaires pour alimenter, contrôler et communiquer avec le module LiDAR en utilisant un Raspberry Pi fournit avec le robot. Il faudra donc intégré le Raspberry Pi au projet.
 
 # Traitement des signaux : 
 Une fois que le module LiDAR mesure la distance dans un rayon de 360 degrés, les données brutes collectées doivent être traitées. Cette compétence implique la conversion des signaux LiDAR en données numériques exploitables, la calibration du capteur, la correction des erreurs, et la gestion de l'acquisition continue de données.
