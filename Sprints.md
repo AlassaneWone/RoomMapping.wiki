@@ -1,5 +1,5 @@
+# Sprint 1
 <details>
-  <summary>Sprint 1</summary>
 
   ## Sprint Planning Meeting
 
@@ -9,8 +9,9 @@
   ## Sprint Review
   ## Sprint Retrospective
 </details>
+
+# Sprint 2
 <details>
-  <summary>Sprint 2</summary>
   
   ## Sprint Planning Meeting
   ## Daily Scrum Meeting
