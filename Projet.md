@@ -4,7 +4,7 @@ Le projet RoomMapping vise à créer une solution complète de cartographie dyna
 
 La solution comprendra une interface web pour le client et une interface web pour l'operateur du robot. Le client aura acces a travers son interface aux cartes creer par le robot. L'operateur aura une interface de controle du robot, une vue en temps reel du scan realiser par le LiDAR et une facon de manipuler les cartes creer afin de les paufiners.
 
-# Maquettes  
+# Maquette  
 
 ![Maquette-integration](https://github.com/AlassaneWone/RoomMapping/assets/115146900/38b2f0ba-5f31-4294-ab98-9d71a8d4e4dd)  
 
