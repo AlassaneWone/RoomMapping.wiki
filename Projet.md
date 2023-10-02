@@ -22,16 +22,16 @@ L'objectif principal de ce projet est de permettre au propriétaire d'une socié
 
 **Contraintes Techniques :**  
 * Le robot est contrôler par un Raspberry Pi, on devra donc s'adapter afin de l'implémenter dans le projet.  
-* Les données du LiDAR doivent être traitées en temps réel pour permettre une cartographie en direct de la zone.  
-* L'affichage sur le frontend doit être mis à jour en temps réel afin d'avoir une meilleure vue d'ensemble de l'environnement.  
+* Les données du LiDAR doivent être traitées en temps réel pour permettre une cartographie en direct de la zone.     
+* L'affichage sur le frontend doit être mis à jour en temps réel afin d'avoir une meilleure vue d'ensemble de l'environnement.     
 
 **Contraintes de Mobilité du Robot :**   
-* Le robot doit être capable de se mouvoir et connaitre sa position malgré différents obstacles.
-* Le robot doit être capable de se déplacer de manière autonome dans le terrain d'airsoft. (potentiel)
-* La vitesse et la manière de déplacement du robot doivent être adaptées à la cartographie de la zone. (potentiel)  
+* Le robot doit être capable de se mouvoir et connaitre sa position malgré différents obstacles.   
+* Le robot doit être capable de se déplacer de manière autonome dans le terrain d'airsoft.(potentiel)   
+* La vitesse et la manière de déplacement du robot doivent être adaptées à la cartographie de la zone.(potentiel)     
 
 **Contraintes de Sécurité :**
-* Les données collectées, en particulier celles des différents terrains, doivent être correctes et sécurisées.  
+* Les données collectées, en particulier celles des différents terrains, doivent être correctes et sécurisées.     
 
 **Contraintes Budgétaires :**  
-* Un membre du groupe possède déjà pas mal d'appareil requis pour le projet, on ne devrait pas avoir de problèmes à ce niveau la.
+* Un membre du groupe possède déjà pas mal d'appareil requis pour le projet, on ne devrait pas avoir de problèmes à ce niveau la.   
