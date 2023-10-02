@@ -1,0 +1,2 @@
+# Description
+Sur l'interface operateur il y aura une vue qui permettra de voir en temps reel ce que scan le LiDAR. Cela permettra a l'operateur de detecter des potentiels probleme de scan (vision bloquer, surface trop reflechissante, etc)
