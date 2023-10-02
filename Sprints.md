@@ -1,7 +1,7 @@
 <details>
   <summary>Sprint 1</summary>
   
-![image](https://github.com/AlassaneWone/RoomMapping/assets/114523210/15bdeddd-79ca-46a8-b2a0-dc148ca175c9)
+![image](https://github.com/AlassaneWone/RoomMapping/assets/114523210/725bc35b-f829-47bf-ac1d-34c45fda7b69)
 
   ## Sprint Planning Meeting
   ## Daily Scrum Meeting
