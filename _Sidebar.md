@@ -2,6 +2,9 @@
 
 [Home](https://github.com/AlassaneWone/RoomMapping/wiki)
 1. [Client](https://github.com/AlassaneWone/RoomMapping/wiki/Client)
+   - [Description du client](https://github.com/AlassaneWone/RoomMapping/wiki/Client#description-du-client)
+   - [Description des utilisateurs cibles](https://github.com/AlassaneWone/RoomMapping/wiki/Client#description-des-utilisateurs-cibles)
+   - [Liste de réunions avec le client + questions](https://github.com/AlassaneWone/RoomMapping/wiki/Client#liste-de-r%C3%A9unions-avec-le-client--questions)
 2. [Projet](https://github.com/AlassaneWone/RoomMapping/wiki/Projet)
 3. [Backlog](https://github.com/AlassaneWone/RoomMapping/wiki/Backlog)
    - [Backlog](https://github.com/AlassaneWone/RoomMapping/wiki/Backlog#backlog)
