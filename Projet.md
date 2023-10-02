@@ -34,4 +34,4 @@ L'objectif principal de ce projet est de permettre au propriétaire d'une socié
 * Les données collectées, en particulier celles des différents terrains, doivent être correctes et sécurisées.     
 
 **Contraintes Budgétaires :**  
-* Un membre du groupe possède déjà pas mal d'appareil requis pour le projet, on ne devrait pas avoir de problèmes à ce niveau la.   
+* Un membre du groupe possède déjà une grande partie des appareils requis pour le projet, on ne devrait pas avoir de problèmes à ce niveau la.   
