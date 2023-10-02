@@ -12,7 +12,7 @@ La solution comprendra une interface web pour le client et une interface web pou
 # Objectif / valeur ajoutée + comparaison marché
 ## Objectif  
 
-L'objectif principal de ce projet est de permettre au propriétaire d'une société d'airsoft de cartographier de manière dynamique des zones potentielles pour des parties d'airsoft. Cette cartographie doit être utilisée pour la planification efficace des jeux, en particulier dans des endroits où il n'existe pas de plans préexistants. En fournissant une cartographie 2D précise et dynamique, le propriétaire souhaite améliorer l'expérience de jeu pour ses joueurs.
+L'objectif principal de ce projet est de permettre au propriétaire d'une société d'airsoft de cartographier de manière dynamique des zones potentielles pour des parties d'airsoft. Cette cartographie doit être utilisée pour la planification efficace des jeux, en particulier dans des endroits où il n'existe pas de plans préexistants. En fournissant une cartographie 2D précise et dynamique, le propriétaire souhaite améliorer l'expérience de jeu pour ses joueurs. La cartographie sera effectuée grâce à un chien robot(Mini Pupper) que le client pourra contrôler à distance et qui pourra potentiellement se déplacer tout seul.
 
 ## Comparaison marché 
 
@@ -21,16 +21,17 @@ L'objectif principal de ce projet est de permettre au propriétaire d'une socié
 # Liste de contrainte  
 
 **Contraintes Techniques :**  
-* Le microcontrôleur (Raspberry Pi) doit être capable de traiter et transmettre les données du LiDAR de manière efficace.  
+* Le robot est contrôler par un Raspberry Pi, on devra donc s'adapter afin de l'implémenter dans le projet.  
 * Les données du LiDAR doivent être traitées en temps réel pour permettre une cartographie en direct de la zone.  
-* L'affichage sur le frontend doit être mis à jour en temps réel pour détécter les changements dans l'environnement.  
+* L'affichage sur le frontend doit être mis à jour en temps réel afin d'avoir une meilleure vue d'ensemble de l'environnement.  
 
-**Contraintes de Mobilité du Robot :**  
-* Le robot doit être capable de se déplacer de manière autonome dans le terrain d'airsoft.
-* La vitesse et la manière de déplacement du robot doivent être adaptées à la cartographie de la zone.  
+**Contraintes de Mobilité du Robot :**   
+* Le robot doit être capable de se mouvoir et connaitre sa position malgré différents obstacles.
+* Le robot doit être capable de se déplacer de manière autonome dans le terrain d'airsoft. (potentiel)
+* La vitesse et la manière de déplacement du robot doivent être adaptées à la cartographie de la zone. (potentiel)  
 
 **Contraintes de Sécurité :**
-* Les données collectées, en particulier celles des différents terrains, doivent être sécurisées.  
+* Les données collectées, en particulier celles des différents terrains, doivent être correctes et sécurisées.  
 
 **Contraintes Budgétaires :**  
-* Un membre du groupe possède déjà pas mal d'appareil requis pour le projet donc l'on ne devrait pas avoir de problèmes à ce niveau la.
+* Un membre du groupe possède déjà pas mal d'appareil requis pour le projet, on ne devrait pas avoir de problèmes à ce niveau la.
