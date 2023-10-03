@@ -30,18 +30,26 @@ Ceci est une démonstration de la transmission de données entre le lidar jusqu'
 
 # Dépendances techniques
 ## Prérequis
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+* La découverte des données du lidar
+* La TT de la mise en place du Backend, Frontend
 
 ## Utilisation de l'API
-[Liste des endpoints de l'API utilisés]
+Il n'y pas encore API utiliser dans cette US. C'est un simple affichage sur une page html.
 
 ## Librairies
-[Librairies nécessaires pour l'implémentation de la US]
+Nous avons utilisé différentes librairies pour effectuer cette US:
+1. react-expo-app
+2. victory
+3. json
+4. botsocket
+
+
 
 ## Impact sur la DB
-[Utilisation de la DB en lecture? En écriture? Sur quelles tables?]
+Il n'y pas pas d'impact sur la DB vu que les données ne sont pas encore stocker. Cette partie se trouve dans une autre US.
 
 # Découpage en tâches
-Tâche 1
-Tâche 2 ...
-Estimation du temps de réalisation
+* Données du lidar transmis du lidar au backend
+* Données du lidar transmis du backend au frontend
+* Affichage du Radar dans le frontend
+* Affichage des données dans le radar 
