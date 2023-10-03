@@ -1,5 +1,6 @@
 # Description, intérêt et objectif
-[Explication détaillée de la fonctionnalité]
+Afficher les donner du lidar ce qui signifie que les données partent du lidar pour aller jusqu'au serveur vps du backend. 
+Ensuite du serveur, elles iront jusqu'au serveur frontend où la elle seront afficher sur une page web au moyen d'un radar simple ( un cercle avec des points). Le radar simple signifie qu'il n'y a pas encore de données qui reste en stockage ou afficher. Il y a un affichage par paquet de données reçues.  
 
 # Critères d'acceptation
 [Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
