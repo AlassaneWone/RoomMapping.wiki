@@ -1,24 +1,17 @@
 # Description, intérêt et objectif
 Afficher les donner du lidar ce qui signifie que les données partent du lidar pour aller jusqu'au serveur vps du backend. 
-Ensuite du serveur, elles iront jusqu'au serveur frontend où la elle seront afficher sur une page web au moyen d'un radar simple ( un cercle avec des points). Le radar simple signifie qu'il n'y a pas encore de données qui reste en stockage ou afficher. Il y a un affichage par paquet de données reçues.  
+Ensuite du serveur, elles iront jusqu'au serveur frontend où la elle seront afficher sur une page web au moyen d'un radar simple ( un cercle avec des points). Le radar simple signifie qu'il n'y a pas encore de données qui reste en stockage ou afficher (autre Us). Il y a un affichage par paquet de données reçues.  
 
 # Critères d'acceptation
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+* Données du lidar transmis du lidar au backend
+* Données du lidar transmis du backend au frontend
+* Affichage du Radar dans le frontend
+* Affichage des données dans le radar 
 
 ## Validations fonctionnelles spécifiques à la US
-[Par exemple :
+Pas de Validation fonctionnelles mise à part la mise en route du serveur backend, frontend et du lidar
 
-Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.
-
-Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire :
-
-Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.
-]
 ## Validations génériques
-[Les critères choisis par votre équipe et applicables à toutes vos US.
-
-Par ex :
 
 La US est couverte par plusieurs tests unitaires, et tous les tests passent
 Le taux de couverture de test de la US est de min XX %
@@ -26,13 +19,14 @@ Le client a testé lui-même la US et l'a validée
 Au moins un autre développeur a fait une "review de code"
 Le code de la US est déployé sur la branche production
 La documentation de la US est réalisée
-... ]
+
 # Apparence / Layout
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+Affichage du Radar en plein milieu de l'écran 
+Ceci est une démonstration de la transmission de données entre le lidar jusqu'au radar
 
 ### Maquettes
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+![image](https://github.com/AlassaneWone/RoomMapping/assets/114523210/489109da-5d6a-4ad4-9a11-83b55d6c33d3)
 
 # Dépendances techniques
 ## Prérequis
