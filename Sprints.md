@@ -31,10 +31,12 @@ Mettre quelques un sur l'espace client
   ## Sprint Retrospective
 </details>
 
-# Sprint 2
+# Sprint 2   
 <details>
+  
   ## Sprint Planning Meeting
   ## Weekly Scrum Meeting  
   ## Sprint Review
   ## Sprint Retrospective
+
 </details>
