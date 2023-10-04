@@ -20,7 +20,7 @@ Mecredi 04/10/2023
 ## JEUDI :
 - Frontend, montrer l'échange entre avec le lidar
 - Montrer en temps réel les données reçues par le lidar
-## Sprint 2 :
+## Pour le Sprint 2 :
 Mettre quelques un sur l'espace client
 - Taper les carte vers un site distant pour stocker les map et autre pour afficher 
 - Améliorer l'apparence de l'affichage du frontend
@@ -31,7 +31,7 @@ Mettre quelques un sur l'espace client
   ## Sprint Retrospective
 </details>
 
-# Pour le Sprint 2
+# Sprint 2
 <details>
   ## Sprint Planning Meeting
   ## Weekly Scrum Meeting  
