@@ -14,6 +14,7 @@
 <details>
 ## Sprint Planning Meeting
 ## Weekly Scrum Meeting
+<details>
 Mecredi 04/10/2023
 - Faire en sorte que les veilles données disparaisse dans le temps
 - Cleaner l'app 
@@ -33,7 +34,7 @@ Mettre quelques un sur l'espace client
 - Améliorer l'apparence de l'affichage du frontend
 - Carte en SVG(Scalable Vector Graphics)
 - Avoir un robot fonctionnel   
-  
+</details>  
   ## Sprint Review
   ## Sprint Retrospective
 </details>
