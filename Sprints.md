@@ -34,7 +34,7 @@ Mettre quelques un sur l'espace client
 - Améliorer l'apparence de l'affichage du frontend
 - Carte en SVG(Scalable Vector Graphics)
 - Avoir un robot fonctionnel   
-</details>  
+  
   
   ## Sprint Review
   ## Sprint Retrospective
