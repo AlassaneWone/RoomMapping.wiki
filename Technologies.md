@@ -8,13 +8,13 @@ Par exemple: backend, frontend, db, techno intégrée, capteurs, matériel élec
 
 ### Alternatives Possibles :
 
-*#### Vue.js :   
+* #### Vue.js :   
 Vue.js est un framework progressif pour la construction d'interfaces utilisateur. Il est très flexible et offre un système de composants similaire à React. Vue.js est souvent considéré comme plus simple à apprendre et à utiliser pour les petits projets en raison de sa syntaxe concise et de sa documentation claire.   
 
-*#### Angular :   
+* #### Angular :   
 Angular est un framework développé par Google. Il offre un ensemble complet d'outils pour construire des applications web dynamiques. Cependant, Angular peut sembler un peu lourd pour un petit projet en comparaison avec React ou Vue.js. Cependant, si ont prévois/voulons étendre notre projet à l'avenir, Angular peut être un bon choix en raison de sa robustesse.   
 
-*#### React :    
+* #### React :    
 React est un framework JavaScript développé par Facebook. Il est très populaire en raison de sa flexibilité, de sa réutilisabilité des composants et de sa communauté active. Pour un projet de petite taille, React offre un excellent équilibre entre performance et simplicité.   
 
 Nous allons utiliser React pour la creation du frontend. C'est un framework javascript qui nous permettra de facilement creer une webapp disponible non seulement sur pc mais aussi sur mobile. React a une courbe d'apprentissage simple et certains membres du groupe sont déjà familier avec ce qui va nous aider pour notre projet.   
