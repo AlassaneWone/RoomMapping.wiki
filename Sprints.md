@@ -25,10 +25,10 @@ Mecredi 04/10/2023
 - Mettre en transparence en focntion de la confiance donné du lidar
 - Faire des comparaison de différent technologie et autres
 - Finir la partie 5 et 6 du wiki
-# JEUDI :
+## JEUDI :
 - Frontend, montrer l'échange entre avec le lidar
 - Montrer en temps réel les données reçues par le lidar
-# Sprint 2 :
+## Sprint 2 :
 Mettre quelques un sur l'espace client
 - Taper les carte vers un site distant pour stocker les map et autre pour afficher 
 - Améliorer l'apparence de l'affichage du frontend
