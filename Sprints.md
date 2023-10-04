@@ -34,9 +34,9 @@ Mettre quelques un sur l'espace client
 # Sprint 2   
 <details>
   
-  ## Sprint Planning Meeting
-  ## Weekly Scrum Meeting  
-  ## Sprint Review
-  ## Sprint Retrospective
+## Sprint Planning Meeting
+## Weekly Scrum Meeting  
+## Sprint Review
+## Sprint Retrospective
 
 </details>
