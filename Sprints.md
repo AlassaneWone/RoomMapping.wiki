@@ -6,14 +6,6 @@
 ![image](https://github.com/AlassaneWone/RoomMapping/assets/114523210/74d28cd5-c9c6-4ab2-9ed4-e5b8d76ed692)
 
   ## Weekly Scrum Meeting
-  ## Sprint Review
-  ## Sprint Retrospective
-</details>
-
-# Sprint 2
-<details>
-  ## Sprint Planning Meeting
-  ## Weekly Scrum Meeting
 
 Mecredi 04/10/2023
 - Faire en sorte que les veilles données disparaisse dans le temps
@@ -33,9 +25,16 @@ Mettre quelques un sur l'espace client
 - Taper les carte vers un site distant pour stocker les map et autre pour afficher 
 - Améliorer l'apparence de l'affichage du frontend
 - Carte en SVG(Scalable Vector Graphics)
-- Avoir un robot fonctionnel   
-  
-  
+- Avoir un robot fonctionnel 
+
+  ## Sprint Review
+  ## Sprint Retrospective
+</details>
+
+# Sprint 2
+<details>
+  ## Sprint Planning Meeting
+  ## Weekly Scrum Meeting  
   ## Sprint Review
   ## Sprint Retrospective
 </details>
