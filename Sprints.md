@@ -12,8 +12,8 @@
 
 # Sprint 2
 <details>
-  ## Sprint Planning Meeting
-  ## Weekly Scrum Meeting
+## Sprint Planning Meeting
+## Weekly Scrum Meeting
 Mecredi 04/10/2023
 - Faire en sorte que les veilles données disparaisse dans le temps
 - Cleaner l'app 
