@@ -3,7 +3,9 @@
 
   ## Sprint Planning Meeting
 
-![image](https://github.com/AlassaneWone/RoomMapping/assets/114523210/70fdac29-f163-4df3-85e3-43c273eb1628)
+![image](https://github.com/AlassaneWone/RoomMapping/assets/114523210/fbeedc97-f687-4e86-bcf2-3c58d4afdbec)
+
+Quand une taches n'est pas assignées. Cela signifie que la taches a été réalisé par tout le monde. Tout le monde a modifié ou au moins une fois le documents.  
 
   ## Weekly Scrum Meeting
 
