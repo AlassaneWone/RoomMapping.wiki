@@ -3,8 +3,7 @@
 
   ## Sprint Planning Meeting
 
-![image](https://github.com/AlassaneWone/RoomMapping/assets/114523210/2f8fa3f0-68bb-4a93-9239-7da2fc576e52)
-
+![image](https://github.com/AlassaneWone/RoomMapping/assets/114523210/70fdac29-f163-4df3-85e3-43c273eb1628)
 
   ## Weekly Scrum Meeting
 
