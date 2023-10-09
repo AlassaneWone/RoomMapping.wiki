@@ -4,6 +4,9 @@
 ### Site Web
 
 * [GitHub - NikodemBartnik/LIDAR-Robot](https://github.com/NikodemBartnik/LIDAR-Robot), consulté le 20 septembre 2023  
+ 
+* [React Navigation](https://reactnavigation.org/), consulté le 5 Octobre 2023  
+* [Material UI](https://mui.com/), consulté le 9 octobre 2023
 
 
 ### Vidéo  
