@@ -4,7 +4,7 @@ Et donc lister, expliquer et comparer en indiquant directement vos sources les a
 
 Par exemple: backend, frontend, db, techno intégrée, capteurs, matériel électronique, serveurs, outils devops, outils testing,  etc…
 
-# Frontend
+# User frontend 
 
 ### Alternatives Possibles :
 
@@ -18,6 +18,16 @@ Angular est un framework développé par Google. Il offre un ensemble complet d'
 React est un framework JavaScript développé par Facebook. Il est très populaire en raison de sa flexibilité, de sa réutilisabilité des composants et de sa communauté active. Pour un projet de petite taille, React offre un excellent équilibre entre performance et simplicité.   
 
 Nous allons utiliser React pour la creation du frontend. C'est un framework javascript qui nous permettra de facilement creer une webapp disponible non seulement sur pc mais aussi sur mobile. React a une courbe d'apprentissage simple et certains membres du groupe sont déjà familier avec ce qui va nous aider pour notre projet.   
+
+# Operator frontend
+
+### Alternatives Possibles :
+
+* #### Python:
+
+* #### Python:  
+
+* #### test
 
 # Backend
 
