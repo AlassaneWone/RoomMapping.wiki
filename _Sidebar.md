@@ -21,4 +21,5 @@
 6. [Technologies](https://github.com/AlassaneWone/RoomMapping/wiki/Technologies)  
    - [Frontend](https://github.com/AlassaneWone/RoomMapping/wiki/Technologies#frontend)
    - [Backend](https://github.com/AlassaneWone/RoomMapping/wiki/Technologies#backend)
-7. [Méthodologie de travail](https://github.com/AlassaneWone/RoomMapping/wiki/M%C3%A9thodologie-de-Travail)
+7. [Méthodologie de travail](https://github.com/AlassaneWone/RoomMapping/wiki/M%C3%A9thodologie-de-Travail)  
+18. [Ressources](https://github.com/AlassaneWone/RoomMapping/wiki/Ressources)  
