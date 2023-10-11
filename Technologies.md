@@ -4,7 +4,8 @@ Et donc lister, expliquer et comparer en indiquant directement vos sources les a
 
 Par exemple: backend, frontend, db, techno intégrée, capteurs, matériel électronique, serveurs, outils devops, outils testing,  etc…
 
-# User frontend 
+# Frontend
+## User frontend 
 
 ### Alternatives Possibles :
 
@@ -19,7 +20,7 @@ React est un framework JavaScript développé par Facebook. Il est très populai
 
 Nous allons utiliser React pour la creation du frontend. C'est un framework javascript qui nous permettra de facilement creer une webapp disponible non seulement sur pc mais aussi sur mobile. React a une courbe d'apprentissage simple et certains membres du groupe sont déjà familier avec ce qui va nous aider pour notre projet.   
 
-# Operator frontend
+## Operator frontend
 
 ### Alternatives Possibles :
 
