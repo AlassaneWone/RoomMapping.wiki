@@ -23,11 +23,12 @@ Nous allons utiliser React pour la creation du frontend. C'est un framework java
 
 ### Alternatives Possibles :
 
-* #### Python:
+* #### Python: 
+Python est un langage informatique hyper-polyvalent ce qui permet d'importer beaucoup de bibliothèques et autres Frameworks. Donc la création d'une application locale, il y a la possibilité de faire énormément de choses. C'est aussi un langage de haut niveau ce qui définit sa facilité a s'en servir. 
+Par contre Python n'est pas le meilleur en ce qui concerne de traitements à hautes vitesses ce qui peut limiter le performances de son utilisation.
 
-* #### Python:  
-
-* #### test
+* #### C++
+C++  est un langage informatique qui est très polyvalent. Il permet d'avoir un contrôle plus étendu sur la mémoire. Il permet une programmation orienté objet. C++ est difficile à prendre en main. Il a aussi une gestion manuelle de la mémoire ce qui peut provoquer beaucoup de problèmes de fuites de mémoire et d'erreurs de segmentation.
 
 # Backend
 
