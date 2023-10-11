@@ -1,0 +1,91 @@
+# Bilan des implémentations individuelles d'US
+
+***
+
+## US perso INSERER_NOM
+
+### 1. Analyse de la US individuelle
+
+
+### 2. Présentation de la US individuelle
+
+### 3. Bilan
+
+**Qualité de la réalisation**
+
+**Difficultés rencontrées**  
+
+***
+
+## US perso INSERER_NOM
+
+### 1. Analyse de la US individuelle
+
+
+### 2. Présentation de la US individuelle
+
+### 3. Bilan
+
+**Qualité de la réalisation**
+
+**Difficultés rencontrées**  
+
+***
+
+## US perso INSERER_NOM
+
+### 1. Analyse de la US individuelle
+
+
+### 2. Présentation de la US individuelle
+
+### 3. Bilan
+
+**Qualité de la réalisation**
+
+**Difficultés rencontrées**  
+
+***
+
+## US perso INSERER_NOM
+
+### 1. Analyse de la US individuelle
+
+
+### 2. Présentation de la US individuelle
+
+### 3. Bilan
+
+**Qualité de la réalisation**
+
+**Difficultés rencontrées**  
+
+***
+
+## US perso INSERER_NOM
+
+### 1. Analyse de la US individuelle
+
+
+### 2. Présentation de la US individuelle
+
+### 3. Bilan
+
+**Qualité de la réalisation**
+
+**Difficultés rencontrées**  
+
+***
+
+## US perso INSERER_NOM
+
+### 1. Analyse de la US individuelle
+
+
+### 2. Présentation de la US individuelle
+
+### 3. Bilan
+
+**Qualité de la réalisation**
+
+**Difficultés rencontrées**  
