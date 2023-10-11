@@ -5,6 +5,9 @@ Agile/scrum
 Sprint d'une semaine. Sprint review chaque mercredi a 13h.
 
 # Role
+## Product owner
+
+Euan Cockburn
 
 ## Scrum Master
 
