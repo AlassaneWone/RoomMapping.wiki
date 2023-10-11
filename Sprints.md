@@ -43,7 +43,7 @@ Mais vu que nous avons changer d'avis pour le faire tourner l'espace opérateur 
 Ce qui nous pousse à faire créer un reseaux local par une antenne qui serai placer sur le robot afin de transmettre les données et les informations au robot.
 
 Ce que nous avons réfléchissons à changer:
-- Pour le frontend opérateur
+- Pour le frontend opérateur, nous avons décidé de mettre l'interface en python pour garder un homogénéité avec ce qu'il y a dans le robot. Tout l'interface sera effectué dans une environnement local. La raison étant que le réseau, il n'y en a pas partout particulièrement dans le bâtiments isolés. 
 
 </details>
 
