@@ -51,7 +51,9 @@ Ce que nous avons réfléchissons à changer:
 <details>
   
 ## Sprint Planning Meeting
-![image](https://github.com/AlassaneWone/RoomMapping/assets/114523210/680b7897-1420-4566-b4e9-70cec89bedf7)
+
+![image](https://github.com/AlassaneWone/RoomMapping/assets/114523210/2d9b7fc7-53af-465f-b16b-c533f401d43b)
+
 
 Quand une taches n'est pas assignées. Cela signifie que la taches a été réalisé par tout le monde. Tout le monde a modifié ou au moins une fois le documents.  
 
