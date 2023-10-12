@@ -29,7 +29,10 @@ Nous avons monter un server "Projet d'intégration". Ce qui nous permet d'avoir 
 ## Organisation du code
 Le code est organisé de manière à que chaque épics soit représenté par un dossier et dans ces épics nous y retrouvons d'autres sous-catégories qui définisse dans des parties de l'épics.
 
-* Linter: (VScode)
+* Linter:
+   * React: ESLint
+   * Python: PyLint
+
 * Paramétrages :
 
 ## Git
