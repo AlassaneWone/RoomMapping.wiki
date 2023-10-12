@@ -37,8 +37,45 @@ Le code est organisé de manière à que chaque épics soit représenté par un 
 
 ## Git
 
-Pour l'instant, le git est défini par une branche main qui est notre branche principale où notre programme fonctionnera.
-Puis nous avons des branches qui sont défini par les sous-catégories.
+### Branches
 
-A chaque fois que l'on voudra merge une branche dans la main. Nous devrons effectuer une pull request pour qu'au moins que l'un d'entre nous la vérifie. Ce qui peut arriver est que plusieurs personnes peuvent vérifier une pull request.
+Nous avons la branche `main` qui est une la branche principale du projet. Elle est la plus stable de tous et la plus aéré. Tout est fonctionnel sur cette branche.
+
+Puis nous avons 3 branches qui représentent nos 3 épics.
+Ensuite à partir de ces 3 branches nous pouvons créer des sous branches en fonction de nos besoins (US, TT, ...). Ce sont des sous branches qui sont de petite ou de moyenne ampleur.
+
+### Pull Resquest
+
+A chaque fois que l'on voudra merge une branche dans l'autre branche. Nous devrons effectuer une pull request pour qu'au moins que l'un d'entre nous la vérifie. Ce qui peut arriver est que plusieurs personnes peuvent vérifier une pull request.
+Pour merge dans la branche `main`, il faut qu'au moins 2 personnes fasse une review de  la pull request avant de la merge.
+
+### Commits
+
+Les noms des commits 
+
+## Convention de Nommages
+
+#### Variables
+   * Python: _
+   * Javascript : Commence par une minuscule puis CamelCase
+
+#### Fonctions: 
+   * Python: _
+   * Javascript : Commence par une minuscule puis CamelCase
+
+#### Class : 
+   * Python : Commence par une Majuscule puis CamelCase
+   * Javascript : Commence par une Majuscule puis CamelCase
+
+#### Fichier: 
+   * Python : Commence par une minuscule puis CamelCase
+   * Javascript: Commence par une minuscule puis CamelCase 
+                 Sauf les Component :Commence par une Majuscule puis CamelCase
+#### Dossier : 
+   * All : Commence par une Majuscule puis CamelCase
+
+
+
+
+
 
