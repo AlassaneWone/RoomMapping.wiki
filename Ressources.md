@@ -7,7 +7,7 @@
 * [React Navigation](https://reactnavigation.org/), consulté le 5 Octobre 2023  
 * [Color Palette](https://colorhunt.co/palette/f9f7f7dbe2ef3f72af112d4e), consulté le 5 octobre 2023
 * [Material UI](https://mui.com/), consulté le 9 octobre 2023  
-* [React native beautiful HomeScreen](https://chsvk.medium.com/react-native-making-a-beautiful-home-screen-c79535f5b1c0)   
+* [React native beautiful HomeScreen](https://chsvk.medium.com/react-native-making-a-beautiful-home-screen-c79535f5b1c0) , consulté le 16 octobre 2023  
 
 
 ### Vidéo  
