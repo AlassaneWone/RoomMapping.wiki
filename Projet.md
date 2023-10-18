@@ -1,8 +1,8 @@
 # Description textuelle
 
-Le projet RoomMapping vise à créer une solution complète de cartographie dynamique pour des terrains destinés à des activités d'airsoft. L'élément central de cette solution est un module LiDAR, un dispositif électronique capable de mesurer la distance dans un rayon de 360 degrés jusqu'à une distance de 12 mètres. L'objectif ultime est d'intégrer ce module sur un robot qui se déplacera de manière autonome dans un lieu désiré.
+Le projet RoomMapping vise à améliorer l’expérience de jeux des joueurs d’airsoft en ajoutant un élément proche du jeux vidéo a la vie réel : la mini-map. En effet, cela est un élément omniprésent dans les jeux de tirs en ligne tels que CS-GO ou COD pour en citer deux grands. Pour ce faire nous allons mettre à disposition des propriétaires de terrain d’airsoft un moyen de générer des mini-maps et de les rendre accessible par après à leur joueur.
 
-La solution comprendra une interface web pour le client et une interface web pour l'operateur du robot. Le client aura acces a travers son interface aux cartes creer par le robot. L'operateur aura une interface de controle du robot, une vue en temps reel du scan realiser par le LiDAR et une facon de manipuler les cartes creer afin de les paufiners.
+La solution comprendra une interface web pour le client et une interface pour l'opérateur du robot. Le client aura accès à travers son interface aux cartes créer par le robot et pourra les mettre à disposition de ses joueurs. L'opérateur aura une interface de controle du robot, une vue en temps réel du scan réaliser par le LiDAR et une facon de manipuler les cartes creer afin de les paufiners.
 
 # Maquette  
 
