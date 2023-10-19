@@ -1,15 +1,14 @@
 # Description, intérêt et objectif
-Afficher les donner du lidar ce qui signifie que les données partent du lidar pour aller jusqu'au serveur vps du backend. 
-Ensuite du serveur, elles iront jusqu'au serveur frontend où la elle seront afficher sur une page web au moyen d'un radar simple ( un cercle avec des points). Le radar simple signifie qu'il n'y a pas encore de données qui reste en stockage ou afficher (autre Us). Il y a un affichage par paquet de données reçues.  
+
+Afficher les données du lidar ce que signifie que les données vont être afficher sur un radar en local 
 
 # Critères d'acceptation
-* Données du lidar transmis du lidar au backend
-* Données du lidar transmis du backend au frontend
 * Affichage du Radar dans le frontend
 * Affichage des données dans le radar 
+* Affichage des données dynamiquement
 
 ## Validations fonctionnelles spécifiques à la US
-Pas de Validation fonctionnelles mise à part la mise en route du serveur backend, frontend et du lidar
+Pas de Validation fonctionnelles
 
 ## Validations génériques
 
@@ -31,17 +30,20 @@ Ceci est une démonstration de la transmission de données entre le lidar jusqu'
 # Dépendances techniques
 ## Prérequis
 * La découverte des données du lidar
-* La TT de la mise en place du Backend, Frontend
 
 ## Utilisation de l'API
 Il n'y pas encore API utiliser dans cette US. C'est un simple affichage sur une page html.
 
 ## Librairies
 Nous avons utilisé différentes librairies pour effectuer cette US:
-1. react-expo-app
-2. victory
-3. json
-4. botsocket
+1. python
+2. numpy
+3. tkinter
+4. tkinter.ttk
+5. mathplotlib
+6.
+7. json 
+8. websocket
 
 
 
@@ -49,7 +51,6 @@ Nous avons utilisé différentes librairies pour effectuer cette US:
 Il n'y pas pas d'impact sur la DB vu que les données ne sont pas encore stocker. Cette partie se trouve dans une autre US.
 
 # Découpage en tâches
-* Données du lidar transmis du lidar au backend
-* Données du lidar transmis du backend au frontend
 * Affichage du Radar dans le frontend
 * Affichage des données dans le radar 
+* Affichage des données dynamiquement
