@@ -55,9 +55,19 @@ Ce que nous avons réfléchissons à changer:
 
 Quand une taches n'est pas assignées. Cela signifie que la taches a été réalisé par tout le monde. Tout le monde a modifié ou au moins une fois le documents.  
 
-## Weekly Scrum Meeting  
+## Weekly Scrum Meeting
+Il n'y pas eu de réunion avec tout le groupe mais certaines personnes se sont réunis pour discuter des différents éléments à poursuivre. 
+
 ## Sprint Review
+
+Pour le sprint review, nous avons expliqué notre projet devant les professeurs. Nous avons montré le robot monté et la jambe réparé. Ce qui signifie que la hanche a été imprimé en 3D. On a assemblé le robot avec ces différentes pièces vu qu'il était totalement dépourvu de pièce.
+Nous avons effectué une première esquisse du site internet de notre projet. Il y a une page qui montre la listes des cartes. 
+Il y a eu un changement de langage pour le coté opérateur. Donc une refonte totale de l'application de l'opérateur afin de pouvoir l'utiliser dans un environnement sans wifi. 
+
 ## Sprint Retrospective
+
+Certaines personnes avaient des difficultés dans leurs taches donc elles ont été réassignées à d'autres taches et d'autres personnes ont été assignées à leurs taches.
+Il y a beaucoup de cherches qui ont été faites mais les actions ont été plus adoucies donc il faut plus d'actions et agir pour montrer des exemples.
 
 </details>
 
