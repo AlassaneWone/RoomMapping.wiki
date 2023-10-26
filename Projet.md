@@ -20,7 +20,7 @@ Airsoft minimap est une des applications du marché visant à créer des maps po
 ## Airsoft run   
 L'application Airsoft Run utilise aussi des vues satellites et permet de simplifier l'organisation d'événements Airsoft en permettant aux utilisateurs de créer des parties, localiser des terrains et communiquer en temps réel.  
 
-# Conclusion   
+## Conclusion   
 Nous avons trouvé plusieurs projet voulant faire des cartes mais qui au final utilisent des vues satellites. Notre projet ce démarque donc des autres alternatives possibles dans le marché actuel en offrant une map plus précise aux utilisateurs.    
 
 # Liste de contrainte  
