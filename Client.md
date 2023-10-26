@@ -4,8 +4,7 @@ Le client pour le projet RoomMapping est un entrepreneur qui veut vendre un outi
 
 # Description des utilisateurs cibles
 
-Les future utilisateurs de RoomMapping sont des patrons d'entreprises d'airsoft et également des amateurs d'airsoft.
-Les possesseurs de terrain d'airsoft vont pouvoir enrichir l'expérience de jeu de leurs clients particulièrement sur le plan stratégique, en leur fournissant des plans détaillés de certaines zones clés du terrain avant le début des parties. Les joueurs auront donc la possibilité d'élaborer des stratégies plus sophistiquées.
+Les future utilisateurs de RoomMapping sont des propriétaires de terrains d'airsoft (Client) et également des joueurs d'airsoft qu'ils soient amateurs ou professionnels. Les possesseurs de terrain d'airsoft vont pouvoir enrichir l'expérience de jeu de leurs clients particulièrement sur le plan stratégique, en leur fournissant des plans détaillés de certaines zones clés du terrain avant le début des parties. Les joueurs d'airsoft auront donc la possibilité d'élaborer des stratégies plus sophistiquées.
 
 Dans le cadre d'une activité du cours de déontologie et RSE, nous avons parler avec des étudiants de marketing qui vont faire une enquête au près de nos cibles.
 
