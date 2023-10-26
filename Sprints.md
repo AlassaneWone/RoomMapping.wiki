@@ -62,3 +62,27 @@ Quand une taches n'est pas assignées. Cela signifie que la taches a été réal
 ## Sprint Retrospective
 
 </details>
+
+
+# Sprint 3   
+<details>
+  
+## Sprint Planning Meeting
+
+![image](https://github.com/AlassaneWone/RoomMapping/assets/114523210/d2b54146-08bd-42c2-af8d-bad769810377)
+
+Quand une taches n'est pas assignées. Cela signifie que la taches a été réalisé par tout le monde. Tout le monde a modifié ou au moins une fois le documents.  
+
+## Weekly Scrum Meeting  
+
+## Sprint Review
+
+## Sprint Retrospective
+
+</details>
+
+
+
+
+
+![image](https://github.com/AlassaneWone/RoomMapping/assets/114523210/d2b54146-08bd-42c2-af8d-bad769810377)
