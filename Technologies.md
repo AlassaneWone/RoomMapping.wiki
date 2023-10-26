@@ -39,10 +39,12 @@ L'utilisation de Python dans un petit projet est justifiée pour sa facilité d'
 
 # Backend
 
+## API
+
 ### Alternatives Possibles :
 
 
-* ####  Node.js/Express.js :
+* #### Node.js/Express.js :
 Node.js est un environnement d'exécution JavaScript côté serveur, construit sur le moteur V8 de Chrome. Il est extrêmement rapide et efficace pour les applications en temps réel, en raison de son modèle asynchrone basé sur les événements. Express.js est un framework minimal et flexible construit sur Node.js, ce qui en fait un excellent choix pour les petites applications et les API RESTful. Il est également extensible, permettant d'ajouter des fonctionnalités au fur et à mesure que le projet se développe.
 
 * #### Django :
@@ -54,3 +56,5 @@ Flask est un micro-framework Web Python qui se concentre sur la simplicité et l
 ### Justification du choix :
 
 Nous avons choisi Node.js/Express.js pour le backend utilisateur en raison de sa rapidité, de son extensibilité et de son efficacité pour les applications en temps réel. Node/Express ont une courbe d'apprentissage simple et certains membres du groupe sont déjà familier avec ces languages.
+
+## Database
