@@ -17,11 +17,9 @@ Tournante par sprint sur base de cet ordre :
 1. Alassane Wone
 2. Antoine Bonheure
 3. Euan Cockburn
-4. Florian Scalais
-5. Julien Claerhout
-6. Tony Tran Thi
-7. Maxence Demaiffe
-8. Justin Hespel Louis
+4. Julien Claerhout
+5. Maxence Demaiffe
+6. Justin Hespel Louis
 
 ## Communication 
 En terme de communication, nous sommes en cours et nous parlons beaucoup à la volée.
