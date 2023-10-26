@@ -18,6 +18,8 @@ Angular est un framework développé par Google. Il offre un ensemble complet d'
 * #### **React Native** :    
 React Native est un framework JavaScript basé sur Réact développé par Facebook. Il est très populaire en raison de sa flexibilité, de sa réutilisabilité des composants et de sa communauté active. Pour un projet de petite taille, React Native offre un excellent équilibre entre performance et simplicité.   
 
+### Justification du choix :
+
 Nous allons utiliser React Native pour la création du frontend. C'est un framework javascript qui nous permettra de facilement créer une webapp disponible non seulement sur pc mais aussi sur mobile. React Native a une courbe d'apprentissage simple et certains membres du groupe sont déjà familier avec ce qui va nous aider pour notre projet.   
 
 ## Operator frontend
@@ -30,6 +32,8 @@ Par contre Python n'est pas le meilleur en ce qui concerne de traitements à hau
 
 * #### C++
 C++  est un langage informatique qui est très polyvalent. Il permet d'avoir un contrôle plus étendu sur la mémoire. Il permet une programmation orienté objet. C++ est difficile à prendre en main. Il a aussi une gestion manuelle de la mémoire ce qui peut provoquer beaucoup de problèmes de fuites de mémoire et d'erreurs de segmentation.
+
+### Justification du choix :
 
 L'utilisation de Python dans un petit projet est justifiée pour sa facilité d'utilisation, sa polyvalence et son écosystème riche en bibliothèques. Ces caractéristiques permettent une mise en œuvre rapide des fonctionnalités et une intégration fluide, assurant ainsi l'efficacité du développement. De plus C++ n'est pas adapté à notre projet car il s'agit d'un language à trop bas niveau.
 
@@ -46,5 +50,7 @@ Django est un framework Web Python hautement performant et robuste. Il suit le p
 
 * #### Flask :
 Flask est un micro-framework Web Python qui se concentre sur la simplicité et la facilité d'utilisation. Il offre une grande flexibilité aux développeurs et permet de construire des applications Web légères et rapides. Flask est idéal pour les petites applications et les prototypes en raison de sa simplicité et de sa rapidité de mise en œuvre.
+
+### Justification du choix :
 
 Nous avons choisi Node.js/Express.js pour le backend utilisateur en raison de sa rapidité, de son extensibilité et de son efficacité pour les applications en temps réel. Node/Express ont une courbe d'apprentissage simple et certains membres du groupe sont déjà familier avec ces languages.
