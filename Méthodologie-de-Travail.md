@@ -1,7 +1,7 @@
 # Méthodologie
 
 ## Agile/scrum
-Nous nous organisons en sprint de deux semaine et réalisons des sprints reviews chaque mercredi a 13h.
+Nous nous organisons en sprint de deux semaines et réalisons des sprints reviews chaque mercredi a 13h.
 Le jeudi, nous répartissons les taches entre les membres du groupe et travaillons en présentiel.
 Durant les congés, nous organisons des daily scrum meeting.
 
