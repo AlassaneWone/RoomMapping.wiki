@@ -13,8 +13,14 @@ Le client aura accès à travers son interface aux cartes créées par le robot 
 
 L'objectif principal de ce projet est de permettre au propriétaire d'une société d'Airsoft de cartographier de manière dynamique des zones potentielles pour des parties d'Airsoft. Cette cartographie doit être utilisée pour la planification efficace des jeux, en particulier dans des endroits où il n'existe pas de plans préexistants. En fournissant une cartographie 2D précise et dynamique, le propriétaire souhaite améliorer l'expérience de jeu pour ses joueurs. La cartographie sera effectuée grâce à un chien robot (Mini Pupper) que le client pourra contrôler à distance et qui pourra potentiellement se déplacer tout seul.
 
-# Comparaison marché 
-Nous n'avons pas trouvé de comparaison marchée qui corresponde à notre projet.    
+# Comparaison marché    
+## Airsoft Minimap   
+Airsoft minimap est une des applications du marché visant à créer des maps pour des parties d'airsoft. Cette application utilise des images satellites pour afficher une vue d'ensemble qui peu être ensuite annotée à la main afin de créer la map.
+
+## Airsoft run   
+L'application Airsoft Run utilise aussi des vues satellites et permet de simplifier l'organisation d'événements Airsoft en permettant aux utilisateurs de créer des parties, localiser des terrains et communiquer en temps réel.  
+
+Nous avons trouvé plusieurs projet voulant faire des cartes mais qui au final utilisent des vues satellites. Notre projet ce démarque donc des autres alternatives possibles dans le marché actuel en offrant une map plus précise aux utilisateurs.    
 
 # Liste de contrainte  
 
