@@ -58,3 +58,10 @@ Flask est un micro-framework Web Python qui se concentre sur la simplicité et l
 Nous avons choisi Node.js/Express.js pour le backend utilisateur en raison de sa rapidité, de son extensibilité et de son efficacité pour les applications en temps réel. Node/Express ont une courbe d'apprentissage simple et certains membres du groupe sont déjà familier avec Node.
 
 ## Database
+
+### SQL ou NOSQL :
+
+Pour notre projet, nous n'avons pas besoin de travail relationnel, car nous n'avons pas de structures de données complexes nécessitant des relations sophistiquées. Dans ce contexte, l'utilisation d'une base de données NoSQL serait plus appropriée. 
+
+###  Choix de la Database :
+Les bases de données NoSQL, telles que MongoDB ou Firebase, offrent une flexibilité accrue en termes de stockage de données non structurées ou semi-structurées. Cela simplifie le processus de stockage et de récupération des données, ce qui est idéal pour les projets de petite envergure avec des besoins de données simples et évolutifs. Pour notre projet, nous avons choisi d'utiliser Firebase, une plateforme de développement d'applications mobiles et web de Google, en raison de sa simplicité, de sa facilité de mise en œuvre et de ses fonctionnalités en temps réel, ce qui répond parfaitement à nos besoins.
