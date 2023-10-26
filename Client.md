@@ -8,6 +8,8 @@ Grâce à cela, il pourra avoir une meilleure vue d'ensemble de son terrain d'ai
 Les future utilisateurs de RoomMapping sont des patrons d'entreprise d'airsoft et également des amateurs d'airsoft.
 Les possesseurs de terrain d'airsoft vont pouvoir enrichir l'expérience de jeu de leurs clients particulièrement sur le plan stratégique, en leur fournissant des plans détaillés de certaines zones clés du terrain avant le début des parties. Les joueurs auront donc la possibilité d'élaborer des stratégies plus sophistiquées.
 
+Dans le cadre d'une activité du cours de déontologie et rse, nous avons parler avec des étudiants de market qui vont faire une enqu^ete au pr^et de nos cible.
+
 # Liste de réunions avec le client + questions  
 
 | Date         | Eléments discutés                           | Feedback du client |
