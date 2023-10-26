@@ -17,7 +17,7 @@
 
 ***
 
-## US perso INSERER_NOM
+## US n°11: Maxence Demaiffe
 
 ### 1. Analyse de la US individuelle
 
