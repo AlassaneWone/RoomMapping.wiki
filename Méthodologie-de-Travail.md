@@ -23,7 +23,7 @@ Tournante par sprint sur base de cet ordre :
 
 ## Communication 
 En terme de communication, nous sommes en cours et nous parlons beaucoup à la volée.
-Nous avons monter un server "Projet d'intégration". Ce qui nous permet d'avoir des channels de discutions pour différents sujets et autres problématiques (Analyse, prise de notes, liens, pull request, planification scrum, ...).
+Nous avons monter un server Discord "Projet d'intégration". Ce qui nous permet d'avoir des channels de discutions pour différents sujets et autres problématiques (Analyse, prise de notes, liens, pull request, planification scrum, ...).
 
 ## Organisation du code
 Le code est organisé de manière à ce que chaque épic soit représenté par un dossier et dans ces épics, nous y retrouvons les différentes features.
