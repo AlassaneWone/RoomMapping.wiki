@@ -15,10 +15,10 @@ Vue.js est un framework progressif pour la construction d'interfaces utilisateur
 * #### Angular :   
 Angular est un framework développé par Google. Il offre un ensemble complet d'outils pour construire des applications web dynamiques. Cependant, Angular peut sembler un peu lourd pour un petit projet en comparaison avec React ou Vue.js. Cependant, si ont prévois/voulons étendre notre projet à l'avenir, Angular peut être un bon choix en raison de sa robustesse.   
 
-* #### **React** :    
-React est un framework JavaScript développé par Facebook. Il est très populaire en raison de sa flexibilité, de sa réutilisabilité des composants et de sa communauté active. Pour un projet de petite taille, React offre un excellent équilibre entre performance et simplicité.   
+* #### **React Native** :    
+React Native est un framework JavaScript basé sur Réact développé par Facebook. Il est très populaire en raison de sa flexibilité, de sa réutilisabilité des composants et de sa communauté active. Pour un projet de petite taille, React Native offre un excellent équilibre entre performance et simplicité.   
 
-Nous allons utiliser React pour la creation du frontend. C'est un framework javascript qui nous permettra de facilement creer une webapp disponible non seulement sur pc mais aussi sur mobile. React a une courbe d'apprentissage simple et certains membres du groupe sont déjà familier avec ce qui va nous aider pour notre projet.   
+Nous allons utiliser React Native pour la création du frontend. C'est un framework javascript qui nous permettra de facilement créer une webapp disponible non seulement sur pc mais aussi sur mobile. React Native a une courbe d'apprentissage simple et certains membres du groupe sont déjà familier avec ce qui va nous aider pour notre projet.   
 
 ## Operator frontend
 
@@ -31,22 +31,20 @@ Par contre Python n'est pas le meilleur en ce qui concerne de traitements à hau
 * #### C++
 C++  est un langage informatique qui est très polyvalent. Il permet d'avoir un contrôle plus étendu sur la mémoire. Il permet une programmation orienté objet. C++ est difficile à prendre en main. Il a aussi une gestion manuelle de la mémoire ce qui peut provoquer beaucoup de problèmes de fuites de mémoire et d'erreurs de segmentation.
 
-# Backend
+L'utilisation de Python dans un petit projet est justifiée pour sa facilité d'utilisation, sa polyvalence et son écosystème riche en bibliothèques. Ces caractéristiques permettent une mise en œuvre rapide des fonctionnalités et une intégration fluide, assurant ainsi l'efficacité du développement. De plus C++ n'est pas adapté à notre projet car il s'agit d'un language à trop bas niveau.
 
-## Framework de traitement de flux de données en temps réel : 
+# Backend
 
 ### Alternatives Possibles :
 
-* #### Apache Kafka :   
-Solution robuste et populaire pour la gestion de flux de données en temps réel. Malgré la taille du projet, Kafka offre une fiabilité reconnue, une intégration aisée et une documentation abondante grâce à sa large adoption dans l'industrie.
 
-* #### Apache Spark Streaming : 
-Spark Streaming offre un traitement de données en temps réel avec une API conviviale. Cependant, il peut être complexe à configurer pour de petits projets et nécessite une expertise spécifique en Spark.
+* ####  Node.js/Express.js :
+Node.js est un environnement d'exécution JavaScript côté serveur, construit sur le moteur V8 de Chrome. Il est extrêmement rapide et efficace pour les applications en temps réel, en raison de son modèle asynchrone basé sur les événements. Express.js est un framework minimal et flexible construit sur Node.js, ce qui en fait un excellent choix pour les petites applications et les API RESTful. Il est également extensible, permettant d'ajouter des fonctionnalités au fur et à mesure que le projet se développe.
 
-* #### Apache Flume : 
-Flume est conçu pour l'ingestion de données à grande échelle, mais peut également être configuré pour des projets plus modestes. Il offre une grande flexibilité pour le traitement des données, mais peut être surdimensionné pour un petit projet, ce qui peut entraîner une complexité inutile.
+* #### Django :
+Django est un framework Web Python hautement performant et robuste. Il suit le principe du "batteries-included", offrant de nombreuses fonctionnalités intégrées telles qu'une administration automatique, une ORM puissante et un système de routage élégant. Django est idéal pour les projets de taille moyenne à grande, offrant une structure organisée et des fonctionnalités de sécurité avancées.
 
-### Justification du choix posé :
-Dans le cadre d'un projet à petite échelle, le choix de Kafka se justifie par sa popularité et sa fiabilité industriellement reconnue. Opter pour une solution largement utilisée garantit un accès facile à une expertise communautaire. Contrairement à d'autres alternatives, Kafka offre un équilibre parfait entre la simplicité d'utilisation pour des projets de petite envergure et la possibilité d'évoluer facilement vers des scénarios plus complexes à l'avenir, assurant ainsi la pérennité et la flexibilité de notre infrastructure de données.
+* #### Flask :
+Flask est un micro-framework Web Python qui se concentre sur la simplicité et la facilité d'utilisation. Il offre une grande flexibilité aux développeurs et permet de construire des applications Web légères et rapides. Flask est idéal pour les petites applications et les prototypes en raison de sa simplicité et de sa rapidité de mise en œuvre.
 
-
+Nous avons choisi Node.js/Express.js pour le backend utilisateur en raison de sa rapidité, de son extensibilité et de son efficacité pour les applications en temps réel. Node/Express ont une courbe d'apprentissage simple et certains membres du groupe sont déjà familier avec ces languages.
