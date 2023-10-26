@@ -1,8 +1,9 @@
 # Description textuelle
 
-Le projet RoomMapping vise à améliorer l’expérience de jeux des joueurs d’airsoft en ajoutant un élément proche du jeux vidéo a la vie réel : la mini-map. En effet, cela est un élément omniprésent dans les jeux de tirs en ligne tels que CS-GO ou COD pour en citer deux grands. Pour ce faire nous allons mettre à disposition des propriétaires de terrain d’airsoft un moyen de générer des mini-maps et de les rendre accessible par après à leur joueur.
+Le projet RoomMapping vise à améliorer l’expérience de jeu des joueurs d’airsoft en ajoutant un élément proche du jeux vidéo a la vie réel : la mini-map. En effet, cela est un élément omniprésent dans les jeux de tirs en ligne populaire tels que Counter Strike ou Call of Duty pour en citer deux grands. Pour ce faire nous allons mettre à disposition des propriétaires de terrain d’airsoft un moyen de générer des mini-maps et de les rendre accessible par après à leur joueur.
 
-La solution comprendra une interface web pour le client et une interface pour l'opérateur du robot. Le client aura accès à travers son interface aux cartes créer par le robot et pourra les mettre à disposition de ses joueurs. L'opérateur aura une interface de controle du robot, une vue en temps réel du scan réaliser par le LiDAR et une facon de manipuler les cartes creer afin de les paufiners.
+La solution comprendra une interface web pour le client, un accès aux cartes sur un site web pour les joueurs et une interface pour l'opérateur du robot.
+Le client aura accès à travers son interface aux cartes créer par le robot et pourra les mettre à disposition de ses joueurs. L'opérateur aura une interface de controle du robot, une vue en temps réel du scan réaliser par le LiDAR et une facon de manipuler les cartes creer afin de les paufiners.
 
 # Maquette  
 
@@ -18,17 +19,11 @@ Nous n'avons pas trouvé de comparaison marchée qui corresponde à notre projet
 # Liste de contrainte  
 
 **Contraintes Techniques :**  
-* Le robot est contrôler par un Raspberry Pi, on devra donc s'adapter afin de l'implémenter dans le projet.  
-* Les données du LiDAR doivent être traitées en temps réel pour permettre une cartographie en direct de la zone.     
-* L'affichage sur le frontend doit être mis à jour en temps réel afin d'avoir une meilleure vue d'ensemble de l'environnement.     
+* Pour que les joueurs puissent avoir acces a la carte en temps reel sur le terrain, celui ci devra etre muni d'un reseau donnant acces a l'internet.    
 
 **Contraintes de Mobilité du Robot :**   
-* Le robot doit être capable de se mouvoir et connaitre sa position malgré différents obstacles.   
-* Le robot doit être capable de se déplacer de manière autonome dans le terrain d'Airsoft.(potentiel)   
-* La vitesse et la manière de déplacement du robot doivent être adaptées à la cartographie de la zone.(potentiel)     
+* Le robot devra pouvoir se deplacer sur des terrains accidenté.
+* La vitesse et la manière de déplacement du robot doivent pouvoir s'adaptées à la cartographie de la zone.   
 
 **Contraintes de Sécurité :**
-* Les données collectées, en particulier celles des différents terrains, doivent être correctes et sécurisées.     
-
-**Contraintes Budgétaires :**  
-* Un membre du groupe possède déjà une grande partie des appareils requis pour le projet, on ne devrait pas avoir de problèmes à ce niveau la.   
+* Les données collectées a propos des terrains doivent etre proteger par un acces restreint.
