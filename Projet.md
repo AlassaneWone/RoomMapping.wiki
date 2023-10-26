@@ -3,11 +3,11 @@
 Le projet RoomMapping vise à améliorer l’expérience de jeu des joueurs d’airsoft en ajoutant un élément proche du jeux vidéo a la vie réel : la mini-map. En effet, cela est un élément omniprésent dans les jeux de tirs en ligne populaire tels que Counter Strike ou Call of Duty pour en citer deux grands. Pour ce faire nous allons mettre à disposition des propriétaires de terrain d’airsoft un moyen de générer des mini-maps et de les rendre accessible par après à leur joueur.
 
 La solution comprendra une interface web pour le client, un accès aux cartes sur un site web pour les joueurs et une interface pour l'opérateur du robot.
-Le client aura accès à travers son interface aux cartes créer par le robot et pourra les mettre à disposition de ses joueurs. L'opérateur aura une interface de controle du robot, une vue en temps réel du scan réaliser par le LiDAR et une facon de manipuler les cartes creer afin de les paufiners.
+Le client aura accès à travers son interface aux cartes créer par le robot et pourra les mettre à disposition de ses joueurs. L'opérateur aura une interface de contrôle du robot, une vue en temps réel du scan réaliser par le LiDAR et une facon de manipuler les cartes creer afin de les paufiners.
 
 # Maquette  
 
-![Maquette-integration](https://github.com/AlassaneWone/RoomMapping/assets/115146900/38b2f0ba-5f31-4294-ab98-9d71a8d4e4dd)  
+![Maquette RoomMapping](https://github.com/AlassaneWone/RoomMapping/assets/115146900/76951870-20c3-4454-b51c-ed6f00655a69)
 
 # Objectif et valeur ajoutée  
 
