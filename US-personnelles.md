@@ -32,7 +32,7 @@
 
 ***
 
-## US perso INSERER_NOM
+## US n°13: Julien Claerhout - Donner la possibilité au client de modifier une carte
 
 ### 1. Analyse de la US individuelle
 
