@@ -1,7 +1,6 @@
 # Sprint 1
 <details>
-
-  ## Sprint Planning Meeting
+## Sprint Planning Meeting
 
 ![image](https://github.com/AlassaneWone/RoomMapping/assets/114523210/fbeedc97-f687-4e86-bcf2-3c58d4afdbec)
 
@@ -31,12 +30,12 @@ Mettre quelques un sur l'espace client
 - Carte en SVG(Scalable Vector Graphics)
 - Avoir un robot fonctionnel 
 
- ## Sprint Review
+## Sprint Review
 
 Pour le sprint review, nous avons expliquer notre projet devant la classe et devant les professeur. Nous avons montré la communication entre le lidar et le frontend par le biais de web socket. Cette démonstration a tournée en local. 
 Nous avons expliqué que nous allions avoir une partie opérateur qui tournera en local. Ce qui donnera que l'opérateur manipulera le robot dans un réseaux local. Ensuite nous avons une partie utilisateur ou le client pourra consulter les plan sur un site web ou une application web dans le futur. 
 
- ## Sprint Retrospective
+## Sprint Retrospective
 Ce que nous devons modifier:
 - Apres le sprint review, nous avons réfléchis à ce qu'il se passait entre le lidar et le frontend opérateur. Nous passions sur un serveur ou il y avait kafka puis passion dans le frontend pour les données étant afficher. Tout ces transmission était effectué avec du web socket.
 Mais vu que nous avons changer d'avis pour le faire tourner l'espace opérateur en local. Le système de passer par un serveur externe est complètement obsolète. Une raison pour laquelle nous avons décidé de changer étant que sur les terrains de airsoft nous n'avons pas à tout moment. 
@@ -67,20 +66,12 @@ Quand une taches n'est pas assignées. Cela signifie que la taches a été réal
 <details>
   
 ## Sprint Planning Meeting
-![image](https://github.com/AlassaneWone/RoomMapping/assets/114523210/d2b54146-08bd-42c2-af8d-bad769810377)
+
+![image](https://github.com/AlassaneWone/RoomMapping/assets/114523210/2d9b7fc7-53af-465f-b16b-c533f401d43b)
 
 Quand une taches n'est pas assignées. Cela signifie que la taches a été réalisé par tout le monde. Tout le monde a modifié ou au moins une fois le documents.  
 
 ## Weekly Scrum Meeting  
-
 ## Sprint Review
-
 ## Sprint Retrospective
-
 </details>
-
-
-
-
-
-![image](https://github.com/AlassaneWone/RoomMapping/assets/114523210/d2b54146-08bd-42c2-af8d-bad769810377)
