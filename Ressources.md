@@ -8,8 +8,8 @@
 * [Color Palette](https://colorhunt.co/palette/f9f7f7dbe2ef3f72af112d4e), consulté le 5 octobre 2023
 * [Material UI](https://mui.com/), consulté le 9 octobre 2023  
 * [React native beautiful HomeScreen](https://chsvk.medium.com/react-native-making-a-beautiful-home-screen-c79535f5b1c0) , consulté le 16 octobre 2023  
-* [Tuto Firebase](https://race.notion.site/Setup-Your-Own-Firebase-Database-REST-API-9079d8485e5a4820ab0abe504cb96394#3e3501220a764b8b80caaf0165bd6a05), consulté le 21 octobre 2023
-
+* [Tuto Firebase](https://race.notion.site/Setup-Your-Own-Firebase-Database-REST-API-9079d8485e5a4820ab0abe504cb96394#3e3501220a764b8b80caaf0165bd6a05), consulté le 21 octobre 2023  
+* [Template Material UI](https://mui.com/material-ui/getting-started/templates/), consulté le 26 octobre 2023
 ### Vidéo  
 
 * [Can you map a room with LIDAR and Arduino?](https://www.youtube.com/watch?v=xSrjtJ2AZqw&ab_channel=NikodemBartnik), consulté le 20 septembre 2023  
