@@ -55,6 +55,6 @@ Flask est un micro-framework Web Python qui se concentre sur la simplicité et l
 
 ### Justification du choix :
 
-Nous avons choisi Node.js/Express.js pour le backend utilisateur en raison de sa rapidité, de son extensibilité et de son efficacité pour les applications en temps réel. Node/Express ont une courbe d'apprentissage simple et certains membres du groupe sont déjà familier avec ces languages.
+Nous avons choisi Node.js/Express.js pour le backend utilisateur en raison de sa rapidité, de son extensibilité et de son efficacité pour les applications en temps réel. Node/Express ont une courbe d'apprentissage simple et certains membres du groupe sont déjà familier avec Node.
 
 ## Database
