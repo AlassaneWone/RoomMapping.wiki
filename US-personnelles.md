@@ -38,11 +38,11 @@
 
 <details>
 
-**Description**
+<ins>**Description**</ins>
 
 En tant que propriétaire de terrain d'airsoft, je souhaite avoir la capacité de modifier et personnaliser les cartes de mon terrain via l'application web. Cette fonctionnalité permettra aux propriétaires de terrain d'airsoft de créer des scénarios uniques, d'ajouter des informations clés telles que l'emplacement des camps des équipes, des noms de zones spécifiques, des points de contrôle, et donc d'apporter des modifications pour optimiser l'expérience des joueurs.
 
-**Critères d'Acceptation **
+<ins>**Critères d'Acceptation**</ins>
 
 - L'utilisateur peut se connecter à l'application web en utilisant ses identifiants de propriétaire.
 - L'utilisateur a accès à une liste des cartes de son terrain existant dans l'application.
@@ -55,19 +55,29 @@ En tant que propriétaire de terrain d'airsoft, je souhaite avoir la capacité d
 - L'interface permet de choisir des couleurs, des icônes et des symboles pour personnaliser les éléments ajoutés à la carte.
 - Les modifications sont automatiquement synchronisées avec la base de données
 
-**Dépendances Techniques**
+<ins>**Dépendances Techniques**</ins>
 
-> Prérequis :
+`Prérequis` :
+
 L'application web "RoomMapping" doit être installée et opérationnelle.
 Les propriétaires de terrain d'airsoft doivent avoir des comptes d'utilisateur spécifiques avec des rôles de propriétaire pour accéder à cette fonctionnalité.
-Endpoints API :
-Mise en place d'endpoints API pour gérer l'authentification des propriétaires de terrain.
-Création d'endpoints API pour récupérer les cartes existantes et leurs données associées.
-Mise en place d'endpoints API pour enregistrer et gérer les modifications apportées aux cartes.
-Gestion des autorisations pour garantir que seuls les propriétaires de terrain autorisés peuvent apporter des modifications aux cartes.
-Table de la Base de Données :
+
+`Endpoints API` :
+
+* Récupérer les cartes existantes pour un terrain donné :  
+> Endpoint : GET /terrain/{terrainId}/cartes  
+> Description : Récupère la liste des cartes existantes pour un terrain d'airsoft spécifique.  
+
+* Mettre à jour les détails d'une carte existante :  
+> Endpoint : PUT /carte/{carteId}  
+> Description : Permet de mettre à jour les détails d'une carte existante, y compris les noms de zones, les emplacements des camps, les points de contrôle, etc.  
+
+`Table de la DB` :  
+
 Ajout de nouvelles tables pour stocker les données de personnalisation des cartes, y compris les noms de zones, les emplacements des camps, les points de contrôle, etc.
-Librairies Utilisées :
+
+`Librairies Utilisées` :  
+
 Utilisation de librairies de cartographie ou de dessin pour faciliter la modification des cartes, par exemple Leaflet ou OpenLayers.
 Utilisation de librairies de gestion d'états pour garantir la synchronisation en temps réel des modifications, comme Socket.io.
 
