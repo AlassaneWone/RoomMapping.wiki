@@ -74,12 +74,17 @@ Les propriétaires de terrain d'airsoft doivent avoir des comptes d'utilisateur 
 
 `Table de la DB` :  
 
-Ajout de nouvelles tables pour stocker les données de personnalisation des cartes, y compris les noms de zones, les emplacements des camps, les points de contrôle, etc.
+La base de données de "RoomMapping" est utilisée en mode écriture et lecture-écriture :
+
+* Lorsque qu'aucune information n'existe pour une carte, les données rentrées sont simplement écrites dans la base de données pour créer la carte.
+
+* Lorsque des informations ont déjà été entrées pour une carte, mais que la personnalisation est incomplète, la base de données est utilisée en lecture pour afficher les informations déjà enregistrées, puis en écriture pour ajouter les nouvelles informations entrées par le propriétaire de terrain.
+
+Les tables de la base de données sont conçues pour stocker des informations relatives aux cartes, aux propriétaires de terrain, aux objets de jeu, aux zones spécifiques, aux emplacements des camps, aux points de contrôle, aux marquages, ainsi qu'à l'historique des modifications apportées aux cartes.
 
 `Librairies Utilisées` :  
 
-Utilisation de librairies de cartographie ou de dessin pour faciliter la modification des cartes, par exemple Leaflet ou OpenLayers.
-Utilisation de librairies de gestion d'états pour garantir la synchronisation en temps réel des modifications, comme Socket.io.
+Utilisation de librairies de cartographie ou de dessin pour faciliter la modification des cartes, par exemple Leaflet ou OpenLayers.  
 
 </details>
 
