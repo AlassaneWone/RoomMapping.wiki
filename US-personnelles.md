@@ -86,6 +86,8 @@ Les tables de la base de données sont conçues pour stocker des informations re
 
 Utilisation de librairies de cartographie ou de dessin pour faciliter la modification des cartes, par exemple Leaflet ou OpenLayers.  
 
+<ins>**Maquettes**</ins>  
+
 </details>
 
 ### 2. Présentation de la US individuelle
