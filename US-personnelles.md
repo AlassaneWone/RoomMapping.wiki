@@ -78,9 +78,7 @@ La base de données de "RoomMapping" est utilisée en mode écriture et lecture-
 
 * Lorsque qu'aucune information n'existe pour une carte, les données rentrées sont simplement écrites dans la base de données pour créer la carte.
 
-* Lorsque des informations ont déjà été entrées pour une carte, mais que la personnalisation est incomplète, la base de données est utilisée en lecture pour afficher les informations déjà enregistrées, puis en écriture pour ajouter les nouvelles informations entrées par le propriétaire de terrain.
-
-Les tables de la base de données sont conçues pour stocker des informations relatives aux cartes, aux propriétaires de terrain, aux objets de jeu, aux zones spécifiques, aux emplacements des camps, aux points de contrôle, aux marquages, ainsi qu'à l'historique des modifications apportées aux cartes.
+* Lorsque des informations ont déjà été entrées pour une carte, mais que la personnalisation est incomplète, la base de données est utilisée en lecture pour afficher les informations déjà enregistrées, puis en écriture pour ajouter les nouvelles informations entrées par le propriétaire de terrain.  
 
 `Librairies Utilisées` :  
 
