@@ -48,10 +48,10 @@ En tant que propriétaire de terrain d'airsoft, je souhaite avoir la capacité d
 - L'utilisateur a accès à une liste des cartes de son terrain existant dans l'application.
 - L'utilisateur peut sélectionner une carte spécifique à modifier.
 - L'interface de modification de carte offre des outils conviviaux pour ajouter, déplacer, ou supprimer des objets, des obstacles, des structures, des zones et des marqueurs.
-- L'utilisateur peut ajouter des descriptions, des annotations et des notes aux modifications pour une meilleure compréhension.=
+- L'utilisateur peut ajouter des descriptions, des annotations et des notes aux modifications pour une meilleure compréhension.
 - L'utilisateur peut ajouter des zones spécifiques et leur attribuer des noms (par exemple, "Zone A", "Camp de l'équipes rouges").
 - Les propriétaires peuvent indiquer les emplacements des camps des équipes en ajoutant des icônes ou des repères spécifiques sur la carte.
-- L'utilisateur peut nommer des points de contrôle, des zones de respawn, des caches d'armes, etc., pour améliorer la planification du jeu.
+- L'utilisateur peut nommer des points de contrôle, des zones de re spawn, des caches d'armes, etc., pour améliorer la planification du jeu.
 - L'interface permet de choisir des couleurs, des icônes et des symboles pour personnaliser les éléments ajoutés à la carte.
 - Les modifications sont automatiquement synchronisées avec la base de données
 
