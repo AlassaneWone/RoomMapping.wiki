@@ -100,7 +100,7 @@ Utilisation de librairies de cartographie ou de dessin pour faciliter la modific
 
 ***
 
-## US n° 15: Alassane Wone - Possibilité d’annoter une carte (text, dessin)
+## US n° 15: Alassane Wone - Possibilité d’annoter une carte (texte, dessin)
 
 <details>
 <summary>Description et aspects techniques</summary>
