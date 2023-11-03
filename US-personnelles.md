@@ -6,6 +6,53 @@
 
 ### 1. Analyse de la US individuelle
 
+<details>
+
+<ins>**Description**</ins>
+En tant que opérateur je souhaite avoir une vue de se que voit le lidar afin de visualiser l'environnement. Cette étape permet de mettre en graphique les données du lidar et d'avoir une vue sur ce qu'il y a autour. Les données ont 3 variables (degrés, distance, confiance) qui doivent être représenter dans une graphique à 360°, avec une distance de maximum 12 mètres et une palette de couleur pour représenté la confiance du lidar en ces données. Cette étape prend en compte qu'on a un exemple de données qui viennent du lidar. La connexion entre le lidar et l'interface ce fait dans une autre user stories. 
+
+
+<ins>**Critères d'Acceptation**</ins>
+- Accéder à la page du graphique
+- Afficher le graphique ( le radar sans les points)
+- Afficher un point sur le radar
+- Afficher les points de l'exemple
+- Afficher un à un les paquets de points. 
+
+<ins>**Dépendances Techniques**</ins>
+
+`Prérequis` :
+- La découverte des données du lidar.
+
+`Endpoints API` :
+- Il y a pas d'appel car tout ce fait en local
+
+`Impact sur la DB` :  
+- Il y a pas d'impact car tout ce fait en local
+
+`Librairies Utilisées` :
+- python
+- numpy
+- tkinter
+- tkinter.ttk
+- mathplotlib
+- json
+- websocket  
+
+<ins>**Maquettes**</ins> 
+
+`Image maquette initial:`
+
+<img src="https://github.com/AlassaneWone/RoomMapping/assets/114523210/489109da-5d6a-4ad4-9a11-83b55d6c33d3" width="600" height="700">
+
+`Image maquette final`
+
+<img src="https://github.com/AlassaneWone/RoomMapping/assets/114523210/ae6ae7cc-c13f-4b24-9ef8-41d48fc68853" width="600" height="550">
+
+
+
+</details>
+
 
 ### 2. Présentation de la US individuelle
 
