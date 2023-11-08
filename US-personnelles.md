@@ -9,7 +9,7 @@
 <details>
 
 <ins>**Description**</ins>
-En tant que opérateur je souhaite avoir une vue de se que voit le lidar afin de visualiser l'environnement. Cette étape permet de mettre en graphique les données du lidar et d'avoir une vue sur ce qu'il y a autour. Les données ont 3 variables (degrés, distance, confiance) qui doivent être représenter dans une graphique à 360°, avec une distance de maximum 12 mètres et une palette de couleur pour représenté la confiance du lidar en ces données. Cette étape prend en compte qu'on a un exemple de données qui viennent du lidar. La connexion entre le lidar et l'interface ce fait dans une autre user stories. 
+En tant que opérateur je souhaite avoir une vue de ce que voit le lidar afin de visualiser l'environnement. Cette étape permet de mettre en graphique les données du lidar et d'avoir une vue sur ce qu'il y a autour. Les données ont 3 variables (degrés, distance, confiance) qui doivent être représenter dans une graphique à 360°, avec une distance de maximum 12 mètres et une palette de couleur pour représenté la confiance du lidar en ces données. Cette étape prend en compte qu'on a un exemple de données qui viennent du lidar. La connexion entre le lidar et l'interface ce fait dans une autre user stories. 
 
 
 <ins>**Critères d'Acceptation**</ins>
