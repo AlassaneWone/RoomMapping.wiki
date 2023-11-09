@@ -41,6 +41,12 @@ En tant que opérateur je souhaite avoir une vue de ce que voit le lidar afin de
 
 <ins>**Apparence / Layout**</ins>
 
+`Emplacement`
+
+- Accès: Il sera disponible depuis le menu "Table de contrôle" dans l'onglet "Radar".
+- Emplacement : La position du radar n'a pas encore été décidé. Pour le moment, le radar est au milieu de l'écran.
+
+
 `Maquettes`
 
 > Image maquette initial:
