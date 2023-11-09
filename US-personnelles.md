@@ -43,13 +43,13 @@ En tant que opérateur je souhaite avoir une vue de ce que voit le lidar afin de
 
 `Maquettes`
 
-`Image maquette initial:`
+> Image maquette initial:
+<img src="https://github.com/AlassaneWone/RoomMapping/assets/114523210/489109da-5d6a-4ad4-9a11-83b55d6c33d3" width="600" height="700">  
 
-> <img src="https://github.com/AlassaneWone/RoomMapping/assets/114523210/489109da-5d6a-4ad4-9a11-83b55d6c33d3" width="600" height="700">
-
-`Image maquette final`
-
-> <img src="https://github.com/AlassaneWone/RoomMapping/assets/114523210/8cec3829-8bdc-4327-b0d6-2e78c55b7e13" width="600" height="600">
+  
+  
+> Image maquette final:
+<img src="https://github.com/AlassaneWone/RoomMapping/assets/114523210/8cec3829-8bdc-4327-b0d6-2e78c55b7e13" width="600" height="600">
 
 <ins>**Découpage en taches**</ins>
 - Accéder à la page du graphique
