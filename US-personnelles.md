@@ -58,11 +58,11 @@ En tant que opérateur je souhaite avoir une vue de ce que voit le lidar afin de
 <img src="https://github.com/AlassaneWone/RoomMapping/assets/114523210/8cec3829-8bdc-4327-b0d6-2e78c55b7e13" width="600" height="600">
 
 <ins>**Découpage en taches**</ins>
-- Accéder à la page du graphique
-- Afficher le graphique ( le radar sans les points)
-- Afficher un point sur le radar
-- Afficher les points de l'exemple
-- Afficher un à un les paquets de points. 
+- [*] Accéder à la page du graphique
+- [*] Afficher le graphique ( le radar sans les points)
+- [*] Afficher un point sur le radar
+- [*] Afficher les points de l'exemple
+- [*] Afficher un à un les paquets de points. 
 
 </details>
 
