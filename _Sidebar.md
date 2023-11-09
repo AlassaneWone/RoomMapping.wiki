@@ -24,6 +24,7 @@
 7. [Méthodologie de travail](https://github.com/AlassaneWone/RoomMapping/wiki/M%C3%A9thodologie-de-Travail)  
 8. [Architecture et schéma](https://github.com/AlassaneWone/RoomMapping/wiki/Architecture-et-sch%C3%A9ma) 
 9. [Testing](https://github.com/AlassaneWone/RoomMapping/wiki/9.-Testing) 
-11. [Hébergement](https://github.com/AlassaneWone/RoomMapping/wiki/H%C3%A9bergement)
+11. [Hébergement](https://github.com/AlassaneWone/RoomMapping/wiki/H%C3%A9bergement)  
+12. [Déploiement et Devops](https://github.com/AlassaneWone/RoomMapping/wiki/12.-d%C3%A9ploiement-et-Devops)
 18. [Ressources](https://github.com/AlassaneWone/RoomMapping/wiki/Ressources)  
 19. [US personnelles](https://github.com/AlassaneWone/RoomMapping/wiki/US-personnelles)
