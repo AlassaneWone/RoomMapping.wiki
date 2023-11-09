@@ -41,7 +41,7 @@ En tant que opérateur je souhaite avoir une vue de ce que voit le lidar afin de
 
 <ins>**Apparence / Layout**</ins>
 
-### Maquettes 
+`Maquettes`
 
 `Image maquette initial:`
 
