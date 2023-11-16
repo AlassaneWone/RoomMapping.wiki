@@ -17,3 +17,5 @@ Dans le cadre d'une activité du cours de déontologie et RSE, nous avons parler
 |  19/10/2023  |                                             |                    |
 |  02/11/2023  |                                             |                    |
 |  16/11/2023  |                                             |                    |
+|  30/11/2023  |                                             |                    |
+|  14/12/2023  |                                             |                    |
