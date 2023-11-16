@@ -118,7 +118,7 @@ Il y a beaucoup de cherches qui ont été faites mais les actions ont été plus
   
 ## Sprint Planning Meeting
 
-![image](https://github.com/AlassaneWone/RoomMapping/assets/114523210/c5d4200c-ab82-43a8-b68b-55b7ee5cb146)
+![image](https://github.com/AlassaneWone/RoomMapping/assets/114523210/2c143351-5ac8-42ec-aaf2-fc7be9583954)
 
 Quand une taches n'est pas assignées. Cela signifie que la taches a été réalisé par tout le monde. Tout le monde a modifié ou au moins une fois le documents.  
 
