@@ -87,7 +87,7 @@ Quand une taches n'est pas assignées. Cela signifie que la taches a été réal
 
 Lundi 30/10/2023
 
-Il y a eu une répartition des taches pour les vacances et un daily scrum meeting avec les membres pouvant y assister afin d'avoir une meilleure idée de l'avancement de chacun. Après les vacances nous en avon déduit que le daily scrum meeting était trop dur à tenir avec l'emploi du temps de chacun. Finalement nous préférons nous tenir à une réunion par semaine ce qui est plus productif, permet aux personnes à travailler à leur aise et de ne pas être mis sous pression.   
+Il y a eu une répartition des taches pour les vacances et un daily scrum meeting avec les membres pouvant y assister afin d'avoir une meilleure idée de l'avancement de chacun. Après les vacances nous en avons déduit que le daily scrum meeting était trop dur à tenir avec l'emploi du temps de chacun. Finalement nous préférons nous tenir à une réunion par semaine ce qui est plus productif, permet aux personnes à travailler à leur aise et de ne pas être mis sous pression.   
 
   ### Pour le Sprint 4 :
  - Finalisation du robot
