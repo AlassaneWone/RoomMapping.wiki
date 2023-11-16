@@ -18,6 +18,7 @@
 5. [Sprints](https://github.com/AlassaneWone/RoomMapping/wiki/Sprints)  
    - [Sprint 1](https://github.com/AlassaneWone/RoomMapping/wiki/Sprints#sprint-1)  
    - [Sprint 2](https://github.com/AlassaneWone/RoomMapping/wiki/Sprints#sprint-2)
+   - [Sprint 3](https://github.com/AlassaneWone/RoomMapping/wiki/Sprints#sprint-3)
 6. [Technologies](https://github.com/AlassaneWone/RoomMapping/wiki/Technologies)  
    - [Frontend](https://github.com/AlassaneWone/RoomMapping/wiki/Technologies#frontend)
    - [Backend](https://github.com/AlassaneWone/RoomMapping/wiki/Technologies#backend)
