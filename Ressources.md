@@ -18,4 +18,4 @@
 * [You can learn Arduino in 15 minutes.](https://www.youtube.com/watch?v=nL34zDTPkcs&ab_channel=Afrotechmods), consulté le 28 septembre 2023  
 * [Tuto auth Firebase 1](https://www.youtube.com/watch?v=Vv_Oi7zPPTw), [Tuto auth firebase 2](https://www.youtube.com/watch?v=unr4s3jd9qA&t=151s), consulté le 05 novembre 2023
 * [Upload Images Directly to s3 from frontend](https://www.youtube.com/watch?v=yGYeYJpRWPM&ab_channel=SamMeech-Ward), consulté le 10 octobre 2023   
-* [Firestore get document data by ID](https://www.youtube.com/watch?v=sw3b8bVY2UQ&ab_channel=SoftAuthor), consulté le 13 octobre 2023      
+* [Firestore get document data by ID](https://www.youtube.com/watch?v=sw3b8bVY2UQ&ab_channel=SoftAuthor), consulté le 23 octobre 2023      
