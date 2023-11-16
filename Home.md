@@ -13,7 +13,7 @@ Maxence Demaiffe | Slywoud
 
 ## Idée du projet
 
-Donner aux joueurs d'airsoft une mini-map style jeu vidéo de leurs terrains. 
+RoomMapping améliore l'expérience de jeu des joueurs d'airsoft en fournissant aux propriétaires de terrains un système pour générer et partager des mini-maps avec leurs joueurs. Ils accèderont à ces cartes via un qr code avant leur parties pour établir des stratégie avec un support visuel. Ils auront également la possibilité d'annoter les cartes.
 
 
 ## Liens vers les outils
