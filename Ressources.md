@@ -11,8 +11,11 @@
 * [Tuto Firebase](https://race.notion.site/Setup-Your-Own-Firebase-Database-REST-API-9079d8485e5a4820ab0abe504cb96394#3e3501220a764b8b80caaf0165bd6a05), consulté le 21 octobre 2023  
 * [Template Material UI](https://mui.com/material-ui/getting-started/templates/), consulté le 26 octobre 2023  
 * [Doc Firebase](https://firebase.google.com/docs/auth/web/start?authuser=0&hl=fr), consulté le 02 novembre 2023
+* [Doc Storage S3](https://docs.aws.amazon.com/s3/), consulté le 10 octobre 2023
 ### Vidéo  
 
 * [Can you map a room with LIDAR and Arduino?](https://www.youtube.com/watch?v=xSrjtJ2AZqw&ab_channel=NikodemBartnik), consulté le 20 septembre 2023  
 * [You can learn Arduino in 15 minutes.](https://www.youtube.com/watch?v=nL34zDTPkcs&ab_channel=Afrotechmods), consulté le 28 septembre 2023  
 * [Tuto auth Firebase 1](https://www.youtube.com/watch?v=Vv_Oi7zPPTw), [Tuto auth firebase 2](https://www.youtube.com/watch?v=unr4s3jd9qA&t=151s), consulté le 05 novembre 2023
+* [Upload Images Directly to s3 from frontend](https://www.youtube.com/watch?v=yGYeYJpRWPM&ab_channel=SamMeech-Ward), consulté le 10 octobre 2023   
+* [Firestore get document data by ID](https://www.youtube.com/watch?v=sw3b8bVY2UQ&ab_channel=SoftAuthor), consulté le 13 octobre 2023      
