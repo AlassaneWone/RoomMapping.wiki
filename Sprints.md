@@ -56,6 +56,8 @@ Ce que nous avons réfléchissons à changer:
 Quand une taches n'est pas assignées. Cela signifie que la taches a été réalisé par tout le monde. Tout le monde a modifié ou au moins une fois le documents.  
 
 ## Weekly Scrum Meeting
+
+
 Il n'y pas eu de réunion avec tout le groupe mais certaines personnes se sont réunis pour discuter des différents éléments à poursuivre. 
 
 ## Sprint Review
@@ -82,8 +84,32 @@ Il y a beaucoup de cherches qui ont été faites mais les actions ont été plus
 Quand une taches n'est pas assignées. Cela signifie que la taches a été réalisé par tout le monde. Tout le monde a modifié ou au moins une fois le documents.  
 
 ## Weekly Scrum Meeting  
+
+Lundi 30/10/2023
+
+Il y a eu une répartition des taches pour les vacances. Il y a eu des tentatives de se rassembler et de faire une réunion par jour pour voir l'avancement de chacun. Mais il y a eu beaucoup de désistement et certains n'avait pas eu de temps pour bosser. Donc nous en avons déduit que faire une réunion par jour était trop au vu des avancements de chacun. La déduction qu'on a obtenu est de continuer à faire une réunion par semaine ce qui est plus productif, permet aux personnes à travailler à leur aise et de ne pas être sous pression.
+
+  ### Pour le Sprint 4 :
+ - Finalisation du robot
+ - Authentification sur l'interface client
+ - Finalisation du radar
+ - Transformation des données du lidar en map
+ - Intégrer les images dans un stockage
+
 ## Sprint Review
+
+Pour le sprint review, nous avons expliqué notre projet devant les professeurs. Nous avons montré le robot avec sa hanche réparé. Il est possible de le faire bouger et marcher mais il y a une petite faiblesse sur l'un des cerveau moteur qui devra être remplacer.
+Après la première esquisse du site internet, une partie de l'authentification a été mise en place. La création d'utilisateur et les différents bouton de connecxion.
+Du côté opérateur, nous avons pu remontré la démonstration que nous avions faire en fin de sprint 1 sans faire la connexion avec le lidar mais avec un mock de données du lidar. Un professeur nous à conseiller de modifier les couleurs pour que cela soit plus visuelle et plus clair. 
+
 ## Sprint Retrospective
+
+Ce que nous devons modifier:
+- Apres le sprint review, nous avons réfléchis à l'hébergement du site internet. Nous avons voulu hébergé notre site sur une hébergeur Vercel que nous connaissons bien mais il était difficile d'hébergé avec du Réact Native donc nous devons modifier notre interface pour le faire en Réact.
+
+Certaines personnes avaient des difficultés dans leurs taches donc elles ont été réassignées à d'autres taches et d'autres personnes ont été assignées à leurs taches.
+Il y a beaucoup de cherches qui ont été faites mais les actions ont été plus adoucies donc il faut plus d'actions et agir pour montrer des exemples.
+
 </details>
 
 
