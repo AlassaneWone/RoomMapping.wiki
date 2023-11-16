@@ -65,3 +65,10 @@ Pour notre projet, nous n'avons pas besoin de travail relationnel, car nous n'av
 
 ###  Choix de la Database :
 Les bases de données NoSQL, telles que MongoDB ou Firebase, offrent une flexibilité accrue en termes de stockage de données non structurées ou semi-structurées. Cela simplifie le processus de stockage et de récupération des données, ce qui est idéal pour les projets de petite envergure avec des besoins de données simples et évolutifs. Pour notre projet, nous avons choisi d'utiliser Firebase, une plateforme de développement d'applications mobiles et web de Google, en raison de sa simplicité, de sa facilité de mise en œuvre et de ses fonctionnalités en temps réel, ce qui répond parfaitement à nos besoins.
+
+# Robotique
+## LiDAR
+Le lidar utiliser pour le projet est un lidar que nous avions deja a disposition : le LD06. Nous n'avons pas chercher d'autre solution parce qu'il repondait au critere necessaire pour le projet. Ces criteres sont : La taille, il est assez compact et leger pour etre porter par le robot que nous utilisons ; Portee/resolution, le lidar a une portee de 12 metres avec une resolution de 3cm. Ce sont une portee et une resolution adaptee a la cartographie de salle.
+
+## Robot
+Le robot que nous utilisons est un quadrupede qui est issue d'un projet open source. Nous avons choisis d'utiliser un quadrupede et non une plateforme sur roue pour que le robot puisse naviguer des terrains potentiellement accidente comme ceux retrouver dans les terrains d'airsoft.
