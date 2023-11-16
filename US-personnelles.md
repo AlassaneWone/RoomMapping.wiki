@@ -69,6 +69,12 @@ En tant que opérateur je souhaite avoir une vue de ce que voit le lidar afin de
 
 ### 2. Présentation de la US individuelle
 
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=5yLzZikS15k">
+         <img src="https://img.youtube.com/vi/5yLzZikS15k/0.jpg" style="width:100%;">
+      </a>
+</div>
+
 ### 3. Bilan
 
 **Qualité de la réalisation**
