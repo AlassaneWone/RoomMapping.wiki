@@ -2,7 +2,7 @@
 
 ***
 
-## US n°5: Bonheure Antoine
+## US n°5: Bonheure Antoine - Afficher les données du lidar dans un radar sur l'interface opérateur.
 
 ### 1. Analyse de la US individuelle
 
