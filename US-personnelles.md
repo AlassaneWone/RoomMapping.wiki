@@ -68,8 +68,7 @@ En tant que opérateur je souhaite avoir une vue de ce que voit le lidar afin de
 
 
 ### 2. Présentation de la US individuelle
-
-![https://www.youtube.com/watch?v=xG-Ef4ig07I&ab_channel=SQUEEZIE](tests)
+![test](https://www.youtube.com/watch?v=qw_XHRJP-vc&ab_channel=CodeWorked)
 
 ### 3. Bilan
 
