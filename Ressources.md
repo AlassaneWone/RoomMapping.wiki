@@ -11,7 +11,8 @@
 * [Tuto Firebase](https://race.notion.site/Setup-Your-Own-Firebase-Database-REST-API-9079d8485e5a4820ab0abe504cb96394#3e3501220a764b8b80caaf0165bd6a05), consulté le 21 octobre 2023  
 * [Template Material UI](https://mui.com/material-ui/getting-started/templates/), consulté le 26 octobre 2023  
 * [Doc Firebase](https://firebase.google.com/docs/auth/web/start?authuser=0&hl=fr), consulté le 02 novembre 2023
-* [Doc Storage S3](https://docs.aws.amazon.com/s3/), consulté le 10 octobre 2023
+* [Doc Storage S3](https://docs.aws.amazon.com/s3/), consulté le 10 octobre 2023  
+* [Firestore setDoc()](https://rajatamil.medium.com/firebase-v9-firestore-add-data-using-setdoc-4cb9bf888ad9), consulté le 18/11/2023
 ### Vidéo  
 
 * [Can you map a room with LIDAR and Arduino?](https://www.youtube.com/watch?v=xSrjtJ2AZqw&ab_channel=NikodemBartnik), consulté le 20 septembre 2023  
