@@ -124,7 +124,33 @@ Il y a beaucoup de cherches qui ont été faites mais les actions ont été plus
 
 Quand une taches n'est pas assignées. Cela signifie que la taches a été réalisé par tout le monde. Tout le monde a modifié ou au moins une fois le documents.  
 
-## Weekly Scrum Meeting  
+## Weekly Scrum Meeting
+
+Nous n'avons pas fait de Weekly scrum. Avec la communication de tout les jours nous avons vu que tout le monde avance bien. Donc chacun à avancer de son coté qui a donné un bon résultat.
+
 ## Sprint Review
+
+Nous avons présenté ce que chacun a fait pendant ce sprint qui a globalement bien avancer.
+
+- Julien a terminé plusieurs US et doit terminer sa US perso. La gestion des utilisateurs est terminé (création, connexion, suppression). Tout ce qui est modification se trouvera dans d'autres US non prioritaire. 
+- Maxence a terminer l'upload des images de l'espace opérateur dans le bucket et des données dans la database. De plus, il a mis en place la connexion bucket et database. La structure de la database et du bucket ont été fait mai doit être modifier pour le fonctionnement de toutes les US.
+- Justin s'est concentré sur Ross qui est un système complexe. Il a fait beaucoup de tests de Ross. Il a aussi commencé sa US perso et doit la terminer.
+- Alassane est sur sa US perso. Il a fait la moitié de sa Us mais il a encore des difficultés sur les traits et la connexion entre les users d'une même session et la liaison avec le backend.
+- Antoine a terminé des US complémentaires et sa US perso. Il se concentre sur la connexion entre le lidar et l'espace opérateur.
+- Euan 
+
 ## Sprint Retrospective
+
+- Ross est un système complexe. Justin a eu très peu de réussites.
+- Alasanne a eu des problème sur des paquets de données des traits. Doit continuer son US perso pour la finir.
+- Julien, globalement le sprint à bien été. Terminer sa US Perso. Va aider Justin pour l'implémentation de Ross(création de map).
+- Maxence avance bien sur son US perso et sur le bucket  et dois finaliser sa US
+- Antoine a terminer des US complémentaires à sa US perso et va faire la connexions entre le lidar et l'interface opérateur.
+- Euan
+
+- Mauvaise communication sur la structure de la database Firestore
+   Demander plus d'explication aux autres membres du groupes sur une composante du projet quand elle n'est pas bien défini avant de e lancer dans une implémentation
+- Urgent : Compléter Wiki (testing, sécurité, hébergement, GDPR, Déploiement et devops, RSE, A mettre en avant, manuel d'installation, ressources)
+- Cloturer l'implémentation US perso pour jeudi 30/11
+- Cloturer les wikis et vidéos des US perso pour le weekend du 2/12
 </details>
