@@ -57,7 +57,6 @@ Quand une taches n'est pas assignées. Cela signifie que la taches a été réal
 
 ## Weekly Scrum Meeting
 
-
 Il n'y pas eu de réunion avec tout le groupe mais certaines personnes se sont réunis pour discuter des différents éléments à poursuivre. 
 
 ## Sprint Review
@@ -67,6 +66,8 @@ Nous avons effectué une première esquisse du site internet de notre projet. Il
 Il y a eu un changement de langage pour le coté opérateur. Donc une refonte totale de l'application de l'opérateur afin de pouvoir l'utiliser dans un environnement sans wifi. 
 
 ## Sprint Retrospective
+
+- La réflexion de kafka est qu'on abandonne cette technologie pour une autre qui 'appelle Ross. C'est aussi un choix car au niveau opérateur nous sommes passer en local. Ce qui change la vision du programme et de son implémentation.
 
 Certaines personnes avaient des difficultés dans leurs taches donc elles ont été réassignées à d'autres taches et d'autres personnes ont été assignées à leurs taches.
 Il y a beaucoup de cherches qui ont été faites mais les actions ont été plus adoucies donc il faut plus d'actions et agir pour montrer des exemples.
@@ -106,6 +107,7 @@ Du côté opérateur, nous avons pu remontré la démonstration que nous avions 
 
 Ce que nous devons modifier:
 - Apres le sprint review, nous avons réfléchis à l'hébergement du site internet. Nous avons voulu hébergé notre site sur une hébergeur Vercel que nous connaissons bien mais il était difficile d'hébergé avec du Réact Native donc nous devons modifier notre interface pour le faire en Réact.
+- La mise en œuvre de l'implémentation de la création d'image de map est encore très complexe. Nous utilisons Ross qui est un système complèxe qui nous demande plus de temps à comprendre et à implémenter. 
 
 Certaines personnes avaient des difficultés dans leurs taches donc elles ont été réassignées à d'autres taches et d'autres personnes ont été assignées à leurs taches.
 Il y a beaucoup de cherches qui ont été faites mais les actions ont été plus adoucies donc il faut plus d'actions et agir pour montrer des exemples.
