@@ -29,6 +29,7 @@
 10. [Sécurité](https://github.com/AlassaneWone/RoomMapping/wiki/10.-S%C3%A9curit%C3%A9)  
 11. [Hébergement](https://github.com/AlassaneWone/RoomMapping/wiki/H%C3%A9bergement)  
 12. [Déploiement et Devops](https://github.com/AlassaneWone/RoomMapping/wiki/12.-d%C3%A9ploiement-et-Devops)  
-13. [GDPR](https://github.com/AlassaneWone/RoomMapping/wiki/GDPR)
+13. [GDPR](https://github.com/AlassaneWone/RoomMapping/wiki/GDPR)  
+14. [RSE](https://github.com/AlassaneWone/RoomMapping/wiki/RSE)
 18. [Ressources](https://github.com/AlassaneWone/RoomMapping/wiki/Ressources)  
 19. [US personnelles](https://github.com/AlassaneWone/RoomMapping/wiki/US-personnelles)
