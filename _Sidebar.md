@@ -28,6 +28,7 @@
 9. [Testing](https://github.com/AlassaneWone/RoomMapping/wiki/9.-Testing)  
 10. [Sécurité](https://github.com/AlassaneWone/RoomMapping/wiki/10.-S%C3%A9curit%C3%A9)  
 11. [Hébergement](https://github.com/AlassaneWone/RoomMapping/wiki/H%C3%A9bergement)  
-12. [Déploiement et Devops](https://github.com/AlassaneWone/RoomMapping/wiki/12.-d%C3%A9ploiement-et-Devops)
+12. [Déploiement et Devops](https://github.com/AlassaneWone/RoomMapping/wiki/12.-d%C3%A9ploiement-et-Devops)  
+13. [GDPR](https://github.com/AlassaneWone/RoomMapping/wiki/GDPR)
 18. [Ressources](https://github.com/AlassaneWone/RoomMapping/wiki/Ressources)  
 19. [US personnelles](https://github.com/AlassaneWone/RoomMapping/wiki/US-personnelles)
