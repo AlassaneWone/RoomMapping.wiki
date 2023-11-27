@@ -14,6 +14,17 @@
 * [Doc Storage S3](https://docs.aws.amazon.com/s3/), consulté le 10 octobre 2023  
 * [Firestore setDoc()](https://rajatamil.medium.com/firebase-v9-firestore-add-data-using-setdoc-4cb9bf888ad9), consulté le 18/11/2023  
 * [Doc konva - Drawing app](https://konvajs.org/docs/react/Free_Drawing.html), consulté le 19/11/2023
+* [Guide du pupper](https://minipupperdocs.readthedocs.io/en/latest/guide/SLAM.html), consulté le 12/10/2023
+* [Cartographer ROS](https://google-cartographer-ros.readthedocs.io/en/latest/compilation.html), consulté le 12/10/2023
+* [Pupper Login Documentation](https://minipupperdocs.readthedocs.io/en/latest/guide/Software.html?highlight=password#step-1-2-log-in), consulté le 12/10/2023
+* [ROS Humble Installation](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html), consulté le 12/10/2023
+* [Erreur ROS2 Installation](https://github.com/cartographer-project/cartographer_ros/issues/1726), consulté le 12/10/2023
+* [ROS2 Humble Installation Script](https://github.com/Tiryoh/ros2_setup_scripts_ubuntu/blob/main/ros2-humble-desktop-main.sh), consulté le 12/10/2023
+* [Mini Pupper ROS2 Installation](https://github.com/mangdangroboticsclub/mini_pupper_ros/tree/ros2), consulté le 20/11/2023
+* [Matlab SLAM](https://nl.mathworks.com/matlabcentral/fileexchange/66284-implement-simultaneous-localization-and-mapping-slam-with), consulté le 16/11/2023
+* [Matlab Slam Builder](https://nl.mathworks.com/help/nav/ref/slammapbuilder-app.html), consulté le 16/11/2023
+
+
 ### Vidéo  
 
 * [Can you map a room with LIDAR and Arduino?](https://www.youtube.com/watch?v=xSrjtJ2AZqw&ab_channel=NikodemBartnik), consulté le 20 septembre 2023  
