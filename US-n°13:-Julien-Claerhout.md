@@ -34,18 +34,18 @@ Les propriétaires de terrain d'airsoft doivent avoir des comptes d'utilisateur 
 `Endpoints API` :  
 
 * Mettre à jour les détails d'une carte existante :  
-> Endpoint : PUT /api/${uid}/upload  
+> Endpoint : POST /api/${uid}/upload  
 > Description : Permet d'enregistrer une nouvelle carte avec toutes les modifications apportés sur celle-ci.
 
 `Table de la DB` :  
 
 La base de données de "RoomMapping" est utilisée en mode écriture :
 
-* Lorsque des informations ont déjà été entrées pour une carte, mais que la personnalisation est incomplète, la base de données est utilisée en lecture pour afficher les informations déjà enregistrées, puis en écriture pour ajouter les nouvelles informations entrées par le propriétaire de terrain.  
+* Lorsque que l'on modifie une carte, il est nécessaire "d'écrire" la nouvelle carte modifié dans la base de donné  
 
 `Librairies Utilisées` :  
 
-Utilisation de librairies de cartographie ou de dessin pour faciliter la modification des cartes, par exemple Leaflet ou OpenLayers.  
+Utilisation de la librairie de dessin Konva pour faciliter la modification des cartes. Voici la documentation : [React Konva](https://konvajs.org/docs/react/index.html)
 
 <ins>**Maquettes**</ins>  
 
