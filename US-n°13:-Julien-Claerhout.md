@@ -50,6 +50,7 @@ Utilisation de librairies de cartographie ou de dessin pour faciliter la modific
 
 <ins>**Maquettes**</ins>  
 
+![maquette](https://github.com/AlassaneWone/RoomMapping/assets/115146900/65aa117f-d552-440b-b511-873f5148d722)
 
 ### 2. Présentation de la US individuelle
 
