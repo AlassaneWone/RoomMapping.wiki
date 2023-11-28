@@ -95,9 +95,8 @@ En tant que opérateur je souhaite avoir une vue de ce que voit le lidar afin de
 
 ## US n°13: Julien Claerhout - Donner la possibilité au client (propriétaire de terrain d'airsoft) de modifier une carte via l'application web
 
-**Description**
+[Description complète de l'us](https://github.com/AlassaneWone/RoomMapping/wiki/US-n%C2%B013:-Julien-Claerhout)  
 
-[Lien vers la description de l'us](https://github.com/AlassaneWone/RoomMapping/wiki/US-n%C2%B013:-Julien-Claerhout)
 ***
 
 ## US n° 15: Alassane Wone - Possibilité d’annoter une carte (texte, dessin)
