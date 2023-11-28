@@ -51,6 +51,11 @@ Utilisation de la librairie de dessin Konva pour faciliter la modification des c
 
 ![Maquette](https://github.com/AlassaneWone/RoomMapping/assets/115146900/5ab1cbf3-4c18-473c-9b2d-58b1465700f9)
 
+<ins>**Poids de l'US**</ins>  
+
+`Estimé` : 15  
+`Réel` : 24  
+
 ### 2. Présentation de la US individuelle
 
 [Lien de la vidéo de présentation de l'us](#)
