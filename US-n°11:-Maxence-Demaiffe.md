@@ -16,7 +16,7 @@ En tant qu'opérateur je souhaite pouvoir envoyer mes images avec des infomratio
 
    <ins>**Dépendances à d'autres US**</ins>  
 
-Cette us dépend de l'us 10 pour récupérer les maps traitées avant de les upload. Cet US récupère aussi l'interface opérateur de l'US 5.  
+Cette US dépend de l'US 10 pour récupérer les maps traitées avant de les upload. Cet US récupère aussi l'interface opérateur de l'US 5.  
 
    <ins>**Endpoints API**</ins> 
  
