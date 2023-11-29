@@ -69,17 +69,3 @@ Il sera accessible depuis le menu popup Matchs via un un bouton "Créer un nouve
 ## Maquettes
 
 <image src="https://github.com/AlassaneWone/RoomMapping/assets/93406828/55bccd4b-0397-42ea-b6b3-e6f4ff5d83a9" width="500"></image>
-
-
-
-### 2. Présentation de la US individuelle
-
-### 3. Bilan
-
-## Qualité de la réalisation
-
-Je suis satisfait de la réalisation de cette US car elle est fonctionnelle et répond aux critères d'acceptation.
-
-## Difficultés rencontrées
-
-Je n'ai pas eu de difficultés particulières lors que la création de cette US
