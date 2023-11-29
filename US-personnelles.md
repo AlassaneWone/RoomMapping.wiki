@@ -202,6 +202,12 @@ mettre cette carte hors-ligne.
 
 ### 3. Bilan
 
-**Qualité de la réalisation**
+### 3. Bilan
 
-**Difficultés rencontrées**  
+## Qualité de la réalisation
+
+Je suis satisfait de la réalisation de cette US car elle est fonctionnelle et répond aux critères d'acceptation.
+
+## Difficultés rencontrées
+
+Je n'ai pas eu de difficultés particulières lors que la création de cette US
