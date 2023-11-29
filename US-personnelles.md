@@ -133,8 +133,6 @@ mettre cette carte hors-ligne.
 
 ### 3. Bilan
 
-### 3. Bilan
-
 ## Qualité de la réalisation
 
 Je suis satisfait de la réalisation de cette US car elle est fonctionnelle et répond aux critères d'acceptation.
