@@ -9,18 +9,10 @@
 
 ***
 
-## US n°11: Maxence Demaiffe
-
-### 1. Analyse de la US individuelle
+## US n°11: Maxence Demaiffe - Stockage d’une carte avec description depuis le frontend de l’interface opérateur.
 
 
-### 2. Présentation de la US individuelle
-
-### 3. Bilan
-
-**Qualité de la réalisation**
-
-**Difficultés rencontrées**  
+[Description complète de l'us](https://github.com/AlassaneWone/RoomMapping/wiki/US-n%C2%B011:-Maxence Demaiffe)
 
 ***
 
