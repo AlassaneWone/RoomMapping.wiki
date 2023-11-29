@@ -1,0 +1,91 @@
+
+# Description, intérêt et objectif
+
+Créer des matchs et attribuer des id de session de cartes interractives pour chaque équipe participante
+
+En tant que propriétaire d'un terrain d'airsoft, je souhaite pouvoir créer des matchs et attribuer des id de session de
+cartes interractives pour chaque équipe participante afin de pouvoir organiser des matchs d'airsoft et
+que chaque équipe aie accès à une carte interactive du terrain.
+
+L'intéret est de pouvoir organiser des matchs d'airsoft et que chaque équipe aie accès à une carte interactive du
+terrain afin de préparer leurs stratégies.
+
+Les informations pour chaque match sont:
+* Le nom du match
+* La date du match
+* L'heure du match
+* Les équipes participantes
+
+# Critères d'Acceptation
+
+* Un bouton est présent dans le menu affichant la liste des matchs
+* Le bouton renvoie l'utilisateur vers le popup de création de match
+* Le popup de création de match possède un formulaire et un bouton de retour pour revenir à la liste des matchs
+* Le formulaire possède les champs suivants:
+    * Le nom du match
+    * La date du match
+    * L'heure du match
+    * Les équipes participantes
+* Le formulaire vérifie que les valeurs encodées sont correctes
+* Un message est affiché à l'utilisateur si les valeurs encodées sont incorrectes
+* Lorsque l'on soumet le formulaire, un match est créé et les informations sont envoyées é l'api
+* Lors de l'appel à l'api le l'api vérifie que les informations sont correctes avant de créer le match en db
+* Lorsque le match est créé, un message de confirmation est affiché à l'utilisateur
+
+## Valeurs attendures pour les champs du formulaire
+
+* Le nom du match:
+    * Doit être une chaine de caractères
+    * Doit être compris entre 3 et 500 caractères
+* La date & heure du match:
+    * Doit être une date valide
+    * Doit être supérieure à la date actuelle
+* Les équipes participantes:
+    * Doit être un array d'équipes
+    * Doit contenir au moins 2 équipes
+    * Doit contenir un nom d'équipe et un id de session de carte pour chaque équipe
+    * Chaque nom d'équipe doit être une chaine de caractères
+    * Chaque nom d'équipe doit être compris entre 3 et 100 caractères
+
+Lorsqu'une donnée invalide est envoyée à l'api, un message d'erreur est renvoyé à l'utilisateur.
+
+# Dépendances Techniques
+## Prérequis
+
+* L'utilisateur doit être authentifié
+* L'utilisateur doit posséder une carte d'un terrain dans la db
+
+## Endpoints API :
+
+Requète POST:
+* 'api/game/' Permet d'ajouter un match à la db
+
+## Impact sur la DB
+
+Utilisation de la db en écriture avec un POST pour ajouter un match en db
+
+# Apparence / Layout
+
+## Emplacement
+
+Il sera accessible depuis le menu popup Matchs via un un bouton "Créer un nouveau match"
+
+<image src="https://github.com/AlassaneWone/RoomMapping/assets/93406828/449b2e2c-4c98-428f-858b-86c65bb62045" width="500"></image>
+
+## Maquettes
+
+<image src="https://github.com/AlassaneWone/RoomMapping/assets/93406828/55bccd4b-0397-42ea-b6b3-e6f4ff5d83a9" width="500"></image>
+
+
+
+### 2. Présentation de la US individuelle
+
+### 3. Bilan
+
+## Qualité de la réalisation
+
+Je suis satisfait de la réalisation de cette US car elle est fonctionnelle et répond aux critères d'acceptation.
+
+## Difficultés rencontrées
+
+Je n'ai pas eu de difficultés particulières lors que la création de cette US
