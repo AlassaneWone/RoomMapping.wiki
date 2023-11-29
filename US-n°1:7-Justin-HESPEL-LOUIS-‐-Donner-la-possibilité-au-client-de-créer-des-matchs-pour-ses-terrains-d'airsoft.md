@@ -1,14 +1,13 @@
 
 # Description, intérêt et objectif
 
-Créer des matchs et attribuer des id de session de cartes interractives pour chaque équipe participante
+En tant que propriétaire de terrain d'airsoft, je souhaite pouvoir créer des matchs pour les terrains que je possède, 
+afin de pouvoir organiser des matchs d'airsoft. 
+Je souhaite aussi que chaque équipe participante soit attribué un code afin de pouvoir plus tard accéder 
+à une carte interactive du terrain.
 
-En tant que propriétaire d'un terrain d'airsoft, je souhaite pouvoir créer des matchs et attribuer des id de session de
-cartes interractives pour chaque équipe participante afin de pouvoir organiser des matchs d'airsoft et
-que chaque équipe aie accès à une carte interactive du terrain.
-
-L'intéret est de pouvoir organiser des matchs d'airsoft et que chaque équipe aie accès à une carte interactive du
-terrain afin de préparer leurs stratégies.
+Note: Dans cette US nous ne faisont qu'attribuer une id de session de carte à chaque équipe. 
+Ces id de session de carte seront utilisées pour se connecter à une carte interactive du terrain propre à chaque équipe via l'US n°15.
 
 Les informations pour chaque match sont:
 * Le nom du match
@@ -36,7 +35,7 @@ Les informations pour chaque match sont:
 
 * Le nom du match:
     * Doit être une chaine de caractères
-    * Doit être compris entre 3 et 500 caractères
+    * Doit être compris entre 1 et 300 caractères
 * La date & heure du match:
     * Doit être une date valide
     * Doit être supérieure à la date actuelle
@@ -45,9 +44,10 @@ Les informations pour chaque match sont:
     * Doit contenir au moins 2 équipes
     * Doit contenir un nom d'équipe et un id de session de carte pour chaque équipe
     * Chaque nom d'équipe doit être une chaine de caractères
-    * Chaque nom d'équipe doit être compris entre 3 et 100 caractères
+    * Chaque nom d'équipe doit être compris entre 1 et 100 caractères
+    * Chaque id de session de carte doit être une chaine de 6 caractères
 
-Lorsqu'une donnée invalide est envoyée à l'api, un message d'erreur est renvoyé à l'utilisateur.
+Lorsqu'une donnée invalide est envoyée à l'api, un message d'erreur est renvoyé à l'utilisateur lui indiquant quels champs étaient mauvais et pourquoi.
 
 # Dépendances Techniques
 ## Prérequis
