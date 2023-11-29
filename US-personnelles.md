@@ -4,73 +4,10 @@
 
 ## US n°5: Bonheure Antoine - Afficher les données du lidar dans un radar sur l'interface opérateur.
 
-### 1. Analyse de la US individuelle
 
-<details>
-
-<ins>**Description**</ins>
-En tant que opérateur je souhaite avoir une vue de ce que voit le lidar afin de visualiser l'environnement. Cette étape permet de mettre en graphique les données du lidar et d'avoir une vue sur ce qu'il y a autour. Les données ont 3 variables (degrés, distance, confiance) qui doivent être représenter dans une graphique à 360°, avec une distance de maximum 12 mètres et une palette de couleur pour représenté la confiance du lidar en ces données. Cette étape prend en compte qu'on a un exemple de données qui viennent du lidar. La connexion entre le lidar et l'interface ce fait dans une autre user stories. 
+[Description complète de l'us](https://github.com/AlassaneWone/RoomMapping/wiki/US-n%C2%B05:-Bonheure-Antoine-%E2%80%90-Afficher-les-donn%C3%A9es-du-lidar-dans-un-radar-sur-l'interface-op%C3%A9rateur.)  
 
 
-<ins>**Critères d'Acceptation**</ins>
-- Accéder à la page du graphique
-- Afficher le graphique ( le radar sans les points)
-- Afficher un point sur le radar
-- Afficher les points de l'exemple
-- Afficher un à un les paquets de points. 
-
-<ins>**Dépendances Techniques**</ins>
-
-`Prérequis` :
-- La découverte des données du lidar.
-
-`Endpoints API` :
-- Il y a pas d'appel car tout ce fait en local
-
-`Impact sur la DB` :  
-- Il y a pas d'impact car tout ce fait en local
-
-`Librairies Utilisées` :
-- python
-- numpy
-- tkinter
-- tkinter.ttk
-- mathplotlib
-- json
-- websocket  
-
-<ins>**Apparence / Layout**</ins>
-
-`Emplacement`
-
-- Accès: Il sera disponible depuis le menu "Table de contrôle" dans l'onglet "Radar".
-- Emplacement : La position du radar n'a pas encore été décidé. Pour le moment, le radar est au milieu de l'écran.
-
-
-`Maquettes`
-
-> Image maquette initial:
-<img src="https://github.com/AlassaneWone/RoomMapping/assets/114523210/489109da-5d6a-4ad4-9a11-83b55d6c33d3" width="600" height="700">  
-
-  
-  
-> Image maquette final:
-<img src="https://github.com/AlassaneWone/RoomMapping/assets/114523210/8cec3829-8bdc-4327-b0d6-2e78c55b7e13" width="600" height="600">
-
-<ins>**Découpage en taches**</ins>
-- [x] Accéder à la page du graphique
-- [x] Afficher le graphique ( le radar sans les points)
-- [x] Afficher un point sur le radar
-- [x] Afficher les points de l'exemple
-- [x] Afficher un à un les paquets de points. 
-
-</details>
-
-
-### 2. Présentation de la US individuelle
-![test](https://www.youtube.com/watch?v=qw_XHRJP-vc&ab_channel=CodeWorked)
-
-### 3. Bilan
 
 **Qualité de la réalisation**
 
