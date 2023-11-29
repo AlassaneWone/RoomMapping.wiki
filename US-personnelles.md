@@ -196,46 +196,7 @@ mettre cette carte hors-ligne.
 ## US perso Justin Hespel Louis
 
 ### 1. Analyse de la US individuelle
-<details>
-
-<ins>**Description**</ins>
-
-Créer des matchs et attribuer des id de session de cartes interractives pour chaque équipe participante
-
-En tant que propriétaire d'un terrain d'airsoft, je souhaite pouvoir créer des matchs et attribuer des id de session de cartes interractives pour chaque équipe participante afin de pouvoir organiser des matchs d'airsoft et
-que chaque équipe aie accès à une carte interactive du terrain.
-
-L'intéret est de pouvoir organiser des matchs d'airsoft et que chaque équipe aie accès à une carte interactive du terrain afin de préparer leurs stratégies.
-
-
-<ins>**Critères d'Acceptation**</ins>
-- Accéder au menu de création de matchs
-- Remplir les informations du match et les équipes participantes
-- Soumettre le formulaire
-- Afficher à l'utilisateur si le match a bien été créé
-- Afficher une erreur si le match n'a pas pu être créé
-
-<ins>**Dépendances Techniques**</ins>
-
-`Prérequis` :
-- L'utilisateur doit être authentifié
-- L'utilisateur doit posséder une carte du terrain dans la db
-
-`Endpoints API` :
-- Post 'api/game/'
-
-`Impact sur la DB` :
-- Une requete Post lors de la création d'un match
-
-<ins>**Apparence / Layout**</ins>
-
-`Emplacement`
-
-- Accès: Il sera accessible depuis le menu Matchs
-- Emplacement : Il sera situé dans un popup
-
-
-</details>
+[Description complète de l'us](https://github.com/AlassaneWone/RoomMapping/wiki/US-n%C2%B01:7-Justin-HESPEL-LOUIS-%E2%80%90-Donner-la-possibilit%C3%A9-au-client-de-cr%C3%A9er-des-matchs-pour-ses-terrains-d'airsoft) 
 
 ### 2. Présentation de la US individuelle
 
