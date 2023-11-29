@@ -69,7 +69,7 @@ Il y a eu un changement de technologie qui n'est pas compter dans le poids de l'
 
 ## 2. Présentation de la US individuelle
 
-[Lien de la vidéo de présentation de l'us]()
+[Lien de la vidéo de présentation de l'us](https://ephec-my.sharepoint.com/:v:/g/personal/he202146_students_ephec_be/EWx4Om99NtxMkKs-slT7oQ8Bl3_7EM69vhucrPzRNgLHhg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=EM2grc)
 
 ## 3. Bilan
 
