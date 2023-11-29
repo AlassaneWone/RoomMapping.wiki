@@ -5,13 +5,7 @@
 ## US n°5: Bonheure Antoine - Afficher les données du lidar dans un radar sur l'interface opérateur.
 
 
-[Description complète de l'us](https://github.com/AlassaneWone/RoomMapping/wiki/US-n%C2%B05:-Bonheure-Antoine-%E2%80%90-Afficher-les-donn%C3%A9es-du-lidar-dans-un-radar-sur-l'interface-op%C3%A9rateur.)  
-
-
-
-**Qualité de la réalisation**
-
-**Difficultés rencontrées**  
+[Description complète de l'us](https://github.com/AlassaneWone/RoomMapping/wiki/US-n%C2%B05:-Bonheure-Antoine-%E2%80%90-Afficher-les-donn%C3%A9es-du-lidar-dans-un-radar-sur-l'interface-op%C3%A9rateur.)    
 
 ***
 
