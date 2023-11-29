@@ -9,12 +9,6 @@ Je souhaite aussi que chaque équipe participante soit attribué un code afin de
 Note: Dans cette US nous ne faisont qu'attribuer une id de session de carte à chaque équipe. 
 Ces id de session de carte seront utilisées pour se connecter à une carte interactive du terrain propre à chaque équipe via l'US n°15.
 
-Les informations pour chaque match sont:
-* Le nom du match
-* La date du match
-* L'heure du match
-* Les équipes participantes
-
 # Critères d'Acceptation
 
 * Un bouton est présent dans le menu affichant la liste des matchs
