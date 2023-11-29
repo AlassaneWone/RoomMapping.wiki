@@ -70,7 +70,7 @@ Utilisation de la db en écriture avec un POST pour ajouter un match en db
 
 Il sera accessible depuis le menu popup Matchs via un un bouton "Créer un nouveau match"
 
-<image src="https://github.com/AlassaneWone/RoomMapping/assets/93406828/449b2e2c-4c98-428f-858b-86c65bb62045" width="500"></image>
+<image src="https://github.com/AlassaneWone/RoomMapping/assets/93406828/449b2e2c-4c98-428f-858b-86c65bb62045" width="700"></image>
 
 ## Maquettes
 
