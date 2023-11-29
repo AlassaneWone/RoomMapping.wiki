@@ -127,7 +127,7 @@ mettre cette carte hors-ligne.
 ## US perso Justin Hespel Louis
 
 ### 1. Analyse de la US individuelle
-[Description complète de l'us](https://github.com/AlassaneWone/RoomMapping/wiki/US-n%C2%B01:7-Justin-HESPEL-LOUIS-%E2%80%90-Donner-la-possibilit%C3%A9-au-client-de-cr%C3%A9er-des-matchs-pour-ses-terrains-d'airsoft) 
+[Description complète de l'us](https://github.com/AlassaneWone/RoomMapping/wiki/US-n%C2%B017-Justin-HESPEL-LOUIS-%E2%80%90-Donner-la-possibilit%C3%A9-au-client-de-cr%C3%A9er-des-matchs-pour-ses-terrains-d'airsoft) 
 
 ### 2. Présentation de la US individuelle
 
