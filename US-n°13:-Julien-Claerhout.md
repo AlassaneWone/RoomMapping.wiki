@@ -58,7 +58,7 @@ Utilisation de la librairie de dessin Konva pour faciliter la modification des c
 
 ### 2. Présentation de la US individuelle
 
-[Lien de la vidéo de présentation de l'us](#)
+[Lien de la vidéo de présentation de l'us](https://ephec.sharepoint.com/:v:/s/Projetdintgrationtudiants2023-G5-RoomMapping/Ecs8q9TBXblNgIefXqG1uWcBOFkDxJ3gRRSZorz6STHTBw?e=FtaXe9&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 ### 3. Bilan
 
