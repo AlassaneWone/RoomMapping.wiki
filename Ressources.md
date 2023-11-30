@@ -14,6 +14,9 @@
 * [Doc Storage S3](https://docs.aws.amazon.com/s3/), consulté le 10 octobre 2023  
 * [Firestore setDoc()](https://rajatamil.medium.com/firebase-v9-firestore-add-data-using-setdoc-4cb9bf888ad9), consulté le 18/11/2023  
 * [Doc konva - Drawing app](https://konvajs.org/docs/react/Free_Drawing.html), consulté le 19/11/2023
+
+### Robot
+
 * [Guide du pupper](https://minipupperdocs.readthedocs.io/en/latest/guide/SLAM.html), consulté le 12/10/2023
 * [Cartographer ROS](https://google-cartographer-ros.readthedocs.io/en/latest/compilation.html), consulté le 12/10/2023
 * [Pupper Login Documentation](https://minipupperdocs.readthedocs.io/en/latest/guide/Software.html?highlight=password#step-1-2-log-in), consulté le 12/10/2023
