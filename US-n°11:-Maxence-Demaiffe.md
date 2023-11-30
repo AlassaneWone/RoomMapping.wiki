@@ -4,7 +4,7 @@
 
 ### Description
 
-En tant qu'opérateur je souhaite pouvoir envoyer mes images avec des infomrations complémentaires. L'image sera stockée dans un bucket s3 et les informations complémentaires(nom,date,lieu,url) seront stockés dans un Cloud Firestore, offrant ainsi une solution complète pour la gestion des données. Cette fonctionnalité facilite la récupération ultérieure des cartes enregistrées, répondant ainsi à divers besoins opérationnels.      
+En tant qu'opérateur je souhaite pouvoir envoyer mes images avec des informations complémentaires. L'image sera stockée dans un bucket s3 et les informations complémentaires(nom,date,lieu,url) seront stockés dans un Cloud Firestore, offrant ainsi une solution complète pour la gestion des données. Cette fonctionnalité facilite la récupération ultérieure des cartes enregistrées, répondant ainsi à divers besoins opérationnels.      
 
 ### Critères d'Acceptation
 
