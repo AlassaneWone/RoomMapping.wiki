@@ -5,6 +5,25 @@
 # B. Explication de la structure de notre application  
 
 # C. Explication de la structure de notre DB  
+- users (collection)
+  - [user_id] (document)
+    - email
+    - firstname
+    - lastname
+    - uid
+    - maps (collection)
+      - [map_id] (document)
+        - date
+        - lieu
+        - nom
+        - url
+        - games (collection)
+          - [game_id] (document)
+            - date
+            - name
+            - teams
+
+
 
 # D. Présenter votre API (s'il y en a), avec lien vers la documentation  
 
