@@ -1,6 +1,6 @@
 # 1. Analyse
 ## Description
-Une fois que le client aura upload une carte sur le backend il devra pouvoir le mettre à disposition de ses joueurs. Pour ce faire, il aura la possibilité de rendre chacune de ses cartes accessibles en les liant à un QRCode qu'il pourra distribuer à ses joueurs ou l'imprimer pour l'afficher dans son terrain.
+Une fois que le client aura upload une carte sur le site il devra pouvoir le mettre à disposition de ses joueurs. Pour ce faire, il aura la possibilité de rendre chacune de ses cartes accessibles en les liant à un QRCode qu'il pourra distribuer à ses joueurs ou l'imprimer pour l'afficher dans son terrain.
 
 L'intérêt de rendre les cartes accessible via un QRCode au lieu d'une application dédiée est que cela les rend plus facile d'acces vu que tout smartphone moderne ont un navigateur installé dessus. Cela veut dire que les joueurs ne doivent pas s'embêter à télécharger une appli et peuvent plus vite être prêts à jouer. Un obstacle en moins à l'utilisation fera en sorte que plus de joueurs l'utilisent.
 
