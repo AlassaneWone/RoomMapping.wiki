@@ -37,6 +37,7 @@ Création de nouvelles maps pour l'utilisateur dans cloud firestore et ajout de 
 - PIL
 - boto3
 - dotenv
+- google.cloud.firestore_v1   
 
 ### Apparence / Layout
    <ins>**Emplacement**</ins>
