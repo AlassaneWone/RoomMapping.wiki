@@ -63,7 +63,7 @@ Vous pouvez retrouver l'onglet upload dans `Upload`. Ce qui vous amènera dans u
 
 ## 2. Présentation de la US individuelle
 
-[Lien de la vidéo de présentation de l'us](lien)
+[Lien de la vidéo de présentation de l'us](https://ephec-my.sharepoint.com/:v:/g/personal/he202160_students_ephec_be/Eff1WUgPObNBjWmSYE_ditsB0jtP_avXEOvQvwaLgQzvGQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=XBw3At)
 
 ## 3. Bilan
 
