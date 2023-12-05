@@ -15,6 +15,7 @@
 * [Firestore setDoc()](https://rajatamil.medium.com/firebase-v9-firestore-add-data-using-setdoc-4cb9bf888ad9), consulté le 18/11/2023  
 * [Doc konva - Drawing app](https://konvajs.org/docs/react/Free_Drawing.html), consulté le 19/11/2023
 * [Interface Utilisateur Graphique](https://docs.python.org/fr/3/library/tk.html), consulté le 10/11/2023   
+* [Test End2End Cypress](https://www.cypress.io/), consulté le 05/12/2023
 
 ### Robot
 
