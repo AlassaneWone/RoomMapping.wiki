@@ -71,37 +71,34 @@ Le fichier de configuration Firebase est stocké dans un fichier local nommé 'k
 
 ### 1. On sélectionne un repository Git
 
-![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/c714dc9a-ee75-49bc-9603-02bf7cf5a8bf)
+![image](https://github.com/AlassaneWone/RoomMapping/assets/116933854/76a91740-de2a-43c8-8168-de75f20664b8)
 
 ### 2. Une fois le repo sélectionné on arrive sur la page de configuration de projet
 
-![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/0b3b9c71-9527-4ad4-9224-a460a5edcac0)
+On peut y definir : la commande de build du projet pour les projets qui sont ecrits avec un framework ; le dossier ou le html/js/css sera deposer par la commande de build ; la commande d'installation des packets necessaire au fonctionnement de l'application ; les variables d'environnements utiliser dans le code.
 
-## Déploiement du Frontend:
+![image](https://github.com/AlassaneWone/RoomMapping/assets/116933854/2d6a1108-2dea-4309-b3f6-ff0dbc4a8318)
 
-### 3. Pour le Frontend nous choisissons la root directory du Frontend
+### Déploiement du Frontend:
 
-![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/cb1825b7-4409-441c-9060-c3c21e133a1f)
+Le root directory du Frontend est ./Frontend-user-interface.
 
-### 4. Déployer  
+Nous y mettons les variables d'environnements pour les appels a l'API.
 
-![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/5b2740e3-a12e-45ee-99fd-34d97543bc5d)
+Il suffit ensuite d'appuyer sur "Deploy".
 
 
-## Déploiement du Backend:
+### Déploiement du Backend:
 
-### 3. Pour le Backend nous choisissons la root directory du Backend
-![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/879f7ffd-0c9c-433a-857a-eeef58eb2d0c)
+Le root directory du backend est ./Backend-user-interface.
 
-### 4. Il faut rajouter nos variables d'environnement pour que le backend puisse se connecter à la Database  
-![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/9d8a6e3b-25af-40d6-9540-4c94722fca57)
+Nous y mettons les variables d'environnement pour la connection a notre base de donnees sur Firebase ainsi que la configuration de l'acces au bucket aws ou sont stocker nos images de carte.
 
-### 5. Déployer   
-![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/5b2740e3-a12e-45ee-99fd-34d97543bc5d)
+Il suffit ensuite d'appuyer sur "Deploy".
 
 ## Mise a jour du Déploiement:
 
-Vercel vas automatiquement redéployer à chaque push sur le main du git  
+Vercel vas automatiquement redéployer à chaque push sur la branche E-Client du git  
 
-Il y a une page on l'on voit tout les déploiement. Il leur attribue une url unique à chaque mais le dernier déploiement peut être appelé avec une url personnalisée. Pour notre projet l'url personnalisée du site est `https://equimanagement.vercel.app/`
-![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/fee85511-0aaa-491f-9b2c-502ad9fcc6e9)
+Il y a une page on l'on voit tout les déploiement. Il leur attribue une url unique à chaque mais le dernier déploiement peut être appelé avec une url personnalisée. Pour notre projet l'url personnalisée du site est `https://room-mapping.vercel.app/`
+![image](https://github.com/AlassaneWone/RoomMapping/assets/116933854/35986916-03a3-408b-ac7d-692198d8741e)
