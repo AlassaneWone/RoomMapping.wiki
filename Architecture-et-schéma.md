@@ -4,16 +4,16 @@
 
 # B. Explication de la structure de notre application  
 
-Notre application se divise en trois parties : la partie destine au gerant de la societe d'airsoft ; la partie destine a l'operateur qui gere la creation d'une carte ; la partie destine aux joueurs d'airsoft.
+Notre application se divise en trois parties : la partie destinée aux gérants de la société d'airsoft ; la partie destinée à l'opérateur qui gère la création d'une carte ; la partie destiné aux joueurs d'airsoft.
 
-La partie du gerant:
-La partie du gerant est une interface disponible sur navigateur qui permet de consulter les cartes qui ont ete creer pour lui ainsi que de les modifiers et de les rendres accessible a ses joueurs.
+La partie du gérant :
+La partie du gérant est une interface disponible sur navigateur qui permet de consulter les cartes qui ont été créées pour lui ainsi que de les modifier et de les rendre accessibles à ses joueurs.
 
-La partie de l'operateur:
-La partie de l'operateur est une interface qui tourne sur une machine locale. Elle vise a permettre a l'operateur de visualiser en temps reel la creation d'une carte afin de pouvoir revenir sur des endroits qui n'ont pas bien ete scanner ou remedier a des problemes de visibiliter au niveau du lidar. L'interface permet aussi dans un second temps d'upload la carte creer sur les serveurs afin de le rendre disponible a travers l'interface du gerant.
+La partie de l'opérateur :
+La partie de l'opérateur est une interface qui tourne sur une machine locale. Elle vise à permettre à l'opérateur de visualiser en temps réel la création d'une carte afin de pouvoir revenir sur des endroits qui n'ont pas bien été scanner ou remédier a des problèmes de visibilité au niveau du lidar. L'interface permet aussi dans un second temps d'upload la carte créée sur les serveurs afin de le rendre disponible à travers l'interface du gérant.
 
-La partie du joueur:
-Une fois que le gerant rend une carte disponible a ses joueurs ses derniers peuvent y acceder en scannant un qrcode qui leur renverra soit sur un navigateur web ou ils pourront consulter la carte soit sur une application qui leur permettra non seulement de consulter la carte mais de dessiner dessus afin de communiquer des strategies a leur coequipiers.
+La partie du joueur :
+Une fois que le gérant rend une carte disponible à ses joueurs, ces derniers peuvent y accéder en scannant un qrcode qui leur renverra soit sur un navigateur web où ils pourront consulter la carte, soit sur une application qui leur permettra non seulement de consulter la carte mais aussi de dessiner dessus afin de communiquer des stratégies à leur coéquipier.
 
 # C. Structure de notre DB  
 - users (collection)
