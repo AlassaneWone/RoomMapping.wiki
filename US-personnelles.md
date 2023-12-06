@@ -116,7 +116,7 @@ mettre cette carte hors-ligne.
 
 ***
 
-## US perso Justin Hespel Louis
+## US perso Justin Hespel Louis - Donner la possibilité au client de créer des matchs
 
 [Description complète de l'us](https://github.com/AlassaneWone/RoomMapping/wiki/US-n%C2%B017-Justin-HESPEL-LOUIS-%E2%80%90-Donner-la-possibilit%C3%A9-au-client-de-cr%C3%A9er-des-matchs) 
 
