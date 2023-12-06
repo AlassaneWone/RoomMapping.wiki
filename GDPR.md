@@ -1,4 +1,4 @@
-# Conformité au Règlement Général sur la Protection des Données (GDPR)  
+# Conformité au Règlement Général sur la Protection des Données (RGPD)  
 
 ## Introduction  
 
