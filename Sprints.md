@@ -168,7 +168,7 @@ Nous avons présenté ce que chacun a fait pendant ce sprint qui a globalement b
 - Cloturer les wikis et vidéos des US perso pour le weekend du 2/12
 </details>
 
-# Sprint 4   
+# Sprint 5   
 <details>
   
 ## Sprint Planning Meeting
