@@ -4,6 +4,17 @@
 
 # B. Explication de la structure de notre application  
 
+Notre application se divise en trois parties : la partie destine au gerant de la societe d'airsoft ; la partie destine a l'operateur qui gere la creation d'une carte ; la partie destine aux joueurs d'airsoft.
+
+La partie du gerant:
+La partie du gerant est une interface disponible sur navigateur qui permet de consulter les cartes qui ont ete creer pour lui ainsi que de les modifiers et de les rendres accessible a ses joueurs.
+
+La partie de l'operateur:
+La partie de l'operateur est une interface qui tourne sur une machine locale. Elle vise a permettre a l'operateur de visualiser en temps reel la creation d'une carte afin de pouvoir revenir sur des endroits qui n'ont pas bien ete scanner ou remedier a des problemes de visibiliter au niveau du lidar. L'interface permet aussi dans un second temps d'upload la carte creer sur les serveurs afin de le rendre disponible a travers l'interface du gerant.
+
+La partie du joueur:
+Une fois que le gerant rend une carte disponible a ses joueurs ses derniers peuvent y acceder en scannant un qrcode qui leur renverra soit sur un navigateur web ou ils pourront consulter la carte soit sur une application qui leur permettra non seulement de consulter la carte mais de dessiner dessus afin de communiquer des strategies a leur coequipiers.
+
 # C. Structure de notre DB  
 - users (collection)
   - [user_id] (document)
