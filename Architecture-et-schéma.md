@@ -17,6 +17,8 @@
         - lieu
         - nom
         - url
+        - published
+        - qrcode
         - games (collection)
           - [game_id] (document)
             - date
