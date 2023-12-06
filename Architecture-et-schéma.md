@@ -4,7 +4,7 @@
 
 # B. Explication de la structure de notre application  
 
-# C. Explication de la structure de notre DB  
+# C. Structure de notre DB  
 - users (collection)
   - [user_id] (document)
     - email
@@ -58,7 +58,7 @@ Pour l'api nous utilisons un système de routes contrôleurs.
 
 # E. Expliquer tout fonctionnement intéressant au sein de votre projet …  
 
-# F. Quels sont vos configurations ? (Fichiers de config à mettre dans le git, attention aux données sensibles.)  
+# F. Configurations  
 ## Fichier environnement .env :   
 Nous utilisons un fichier d'environnement pour notre interface client et opérateur, regroupant les clés nécessaires au fonctionnement du bucket AWS. Ce fichier, souvent appelé '.env', centralise les paramètres sensibles tels que les clés d'accès au bucket AWS, assurant ainsi une gestion sécurisée et un accès contrôlé à ces informations cruciales.
 
