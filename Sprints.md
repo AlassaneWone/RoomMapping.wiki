@@ -133,7 +133,9 @@ Pour le sprint review:
 
 ![image](https://github.com/AlassaneWone/RoomMapping/assets/114523210/2c143351-5ac8-42ec-aaf2-fc7be9583954)
 
-Quand une taches n'est pas assignées. Cela signifie que la taches a été réalisé par tout le monde. Tout le monde a modifié ou au moins une fois le documents.  
+Quand une tache avec la fonction `wiki` ou `TT` n'est pas assigné. Cela signifie que la taches a été réalisé par tout le monde. Tout le monde a modifié ou au moins une fois le documents.
+
+Quand une `Us` n'est pas assignées. Cela signifie que la US n'a pas été assigné à une personnes. La US sera assigné lors du Sprint planning. 
 
 ## Weekly Scrum Meeting
 
@@ -164,4 +166,37 @@ Nous avons présenté ce que chacun a fait pendant ce sprint qui a globalement b
 - Urgent : Compléter Wiki (testing, sécurité, hébergement, GDPR, Déploiement et devops, RSE, A mettre en avant, manuel d'installation, ressources)
 - Cloturer l'implémentation US perso pour jeudi 30/11
 - Cloturer les wikis et vidéos des US perso pour le weekend du 2/12
+</details>
+
+# Sprint 4   
+<details>
+  
+## Sprint Planning Meeting
+
+![image](https://github.com/AlassaneWone/RoomMapping/assets/114523210/012efc60-6c71-44fc-b2e6-ecd4460fcd9a)
+
+
+Quand une tache avec la fonction `wiki` ou `TT` n'est pas assigné. Cela signifie que la taches a été réalisé par tout le monde. Tout le monde a modifié ou au moins une fois le documents.
+
+Quand une `Us` n'est pas assignées. Cela signifie que la US n'a pas été assigné à une personnes. La US sera assigné lors du Sprint planning.  
+
+## Weekly Scrum Meeting
+
+
+## Sprint Review
+* Julien:
+* Maxence:
+* Justin:
+* Alassane:
+* Euan:
+* Antoine:
+
+## Sprint Retrospective
+* Julien:
+* Maxence:
+* Justin:
+* Alassane:
+* Euan:
+* Antoine:
+
 </details>
