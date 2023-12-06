@@ -30,5 +30,10 @@
 # E. Expliquer tout fonctionnement intéressant au sein de votre projet …  
 
 # F. Quels sont vos configurations ? (Fichiers de config à mettre dans le git, attention aux données sensibles.)  
+## Fichier environnement .env :   
+Nous utilisons un fichier d'environnement pour notre interface client et opérateur, regroupant les clés nécessaires au fonctionnement du bucket AWS. Ce fichier, souvent appelé '.env', centralise les paramètres sensibles tels que les clés d'accès au bucket AWS, assurant ainsi une gestion sécurisée et un accès contrôlé à ces informations cruciales.
+
+## Fichier de configuration Firebase : 
+Le fichier de configuration Firebase est stocké dans un fichier local nommé 'keys' et est référencé dans le fichier .env. Cette approche permet de séparer clairement les informations liées à Firebase, telles que la clé d'identifiant du projet et le jeton d'accès, dans un fichier dédié, simplifiant ainsi la gestion et renforçant la sécurité en évitant les fuites potentielles d'informations sensibles.
 
 # G. Expliquer le déploiement de votre application. (Comment est-ce hébergé, quelles configuration, comment la mettre en place, ...)
