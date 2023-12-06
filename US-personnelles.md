@@ -121,17 +121,3 @@ mettre cette carte hors-ligne.
 ### 1. Analyse de la US individuelle
 [Description complète de l'us](https://github.com/AlassaneWone/RoomMapping/wiki/US-n%C2%B017-Justin-HESPEL-LOUIS-%E2%80%90-Donner-la-possibilit%C3%A9-au-client-de-cr%C3%A9er-des-matchs) 
 
-### 2. Présentation de la US individuelle
-
-[Lien de la vidéo de présentation de l'us](https://ephec.sharepoint.com/:v:/r/sites/Projetdintgrationtudiants2023-G5-RoomMapping/Documents%20partages/G5-RoomMapping/Vid%C3%A9o%20US%20perso/Us%20Perso-Justin-Hespel-Louis.mp4?csf=1&web=1&e=5FUaBb)
-
-
-### 3. Bilan
-
-## Qualité de la réalisation
-
-Je suis satisfait de la réalisation de cette US car elle est fonctionnelle et répond aux critères d'acceptation.
-
-## Difficultés rencontrées
-
-Je n'ai pas eu de difficultés particulières lors que la création de cette US
