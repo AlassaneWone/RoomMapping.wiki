@@ -74,6 +74,8 @@ Pour l'api nous utilisons un système de routes contrôleurs.
 
 # E. Expliquer tout fonctionnement intéressant au sein de votre projet …  
 
+Tout est intéressant !   
+
 # F. Configurations  
 ## Fichier environnement .env :   
 Nous utilisons un fichier d'environnement pour notre interface client et opérateur, regroupant les clés nécessaires au fonctionnement du bucket AWS. Ce fichier, souvent appelé '.env', centralise les paramètres sensibles tels que les clés d'accès au bucket AWS, assurant ainsi une gestion sécurisée et un accès contrôlé à ces informations cruciales.
