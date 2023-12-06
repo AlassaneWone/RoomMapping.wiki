@@ -22,6 +22,12 @@
 
 ***
 
+## US n°17: Justin Hespel Louis ‐ Donner la possibilité au client de créer des matchs
+
+[Description complète de l'us](https://github.com/AlassaneWone/RoomMapping/wiki/US-n%C2%B017-Justin-HESPEL-LOUIS-%E2%80%90-Donner-la-possibilit%C3%A9-au-client-de-cr%C3%A9er-des-matchs) 
+
+***
+
 ## US n° 15: Alassane Wone - Possibilité d’annoter une carte (texte, dessin)
 
 <details>
@@ -114,9 +120,6 @@ mettre cette carte hors-ligne.
 
 **Difficultés rencontrées**  
 
-***
 
-## US perso Justin Hespel Louis - Donner la possibilité au client de créer des matchs
 
-[Description complète de l'us](https://github.com/AlassaneWone/RoomMapping/wiki/US-n%C2%B017-Justin-HESPEL-LOUIS-%E2%80%90-Donner-la-possibilit%C3%A9-au-client-de-cr%C3%A9er-des-matchs) 
 
