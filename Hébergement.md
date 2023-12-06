@@ -1,6 +1,42 @@
 # Frontend et backend  
 
-L'hébergement du frontend et du backend se fera sur [Vercel](https://vercel.com/). Nous utilisons les frameworks Reactjs et Nodejs, Vercel propose d'heberger des sites et serveurs utilisant ces technologies sans devoir se soucier de l'infrastructure. Cet hebergeur integre aussi fluidement l'utilisation du gestionnaire de source git.
+## Choix du type d'hébergement
+### Type d'hébergement
+* **Hébergement partagé:**   
+Les hébergements partagés permettent un déploiement abordable et facile à mettre en place et convient généralement aux sites web de petite à moyenne taille avec un trafic modéré. Nous pouvons citer comme exemple Heroku, Hostinger ou Vercel.
+
+* **Serveur dédié ou VPS:**  
+Les serveurs dédiés ou serveur privé virtuel (VPS) permettent un contrôle complet et une personnalisation avancées, mais nécessitent une configuration et une maintenance plus compliquée. 
+Nous pouvons citer comme exemple: AWS, Google Compute Engine et Microsoft Azure.
+
+* **Plateformes d'hébergement cloud**:   
+Les plateformes d'hébergement cloud permettent une évolutivité et une flexibilité supérieures, adaptées aux applications nécessitant une mise à l'échelle rapide et des fonctionnalités avancées. Nous pouvons citer comme exemple: AWS Elastic Beanstalk, La Google Cloud Platform et Microsoft Azure. Neanmoins, la plupart des Platformes cloud requièrent un Certain niveau de connaissance dans le domaine et ont un coût non négligeable.
+
+## Choix du serveur d'hébergement
+
+### solutions possibles
+
+#### Heroku (backend):
+Heroku un hébergeur fournissant un type d'hébergement partagé et permet donc un déploiement abordable et facile à mettre en place. Il permet de lier un repository git pour se mettre à jour. Il reste malheureusement payant et ne permet de faire que du backend.
+
+#### AWS Elastic Beanstalk
+AWS Elastic Beanstalk est plateforme d'hébergement cloud qui se concentre sur la mise en place de grosse infrastructure web, esperant acceuillir beacoup de trafic. Ce service est payant et destiné aux entreprises.
+
+#### Microsoft Azure
+Microsoft Azure est un hebergeur cloud mais fournis aussi un hébergement VPS. Ce service reste compliqué à utiliser et propose beacoup de fonctionnalités (suffisamment pour se sentir perdu si on a pas trop de connaissance de la plateforme)mais l'infrastructure se paye en fonction des service que l'on utilise et à donc un certain coût clairement non négligeable sur le loong terme.
+
+#### Vercel
+Vercel est une plateforme d'hébergement spécialisée dans l'hébergement de sites web statiques et d'applications web front-end. Cependant, elle ne se limite pas seulement au front-end.  Contrairement à d'autres hébergeurs, Vercel se concentre sur la simplicité et la performance, les déploiements sont gérés via des référentiels Git.Elle offre une infrastructure cloud optimisée qui permet un déploiement facile et rapide de sites web. Il existe une version gratuite de Vercel et des versions payantes sont disponible mais n'offre pas d'avantage pour des infrastructures plus petites.
+
+#### Kamatera:
+Kamatera est un fournisseur de plateforme de services cloud, fournissant des produits d'infrastructure cloud de niveau entreprise aux organisations de tous types. L'infrastructure se paye en fonction des service que l'on utilise et à donc un certain coût clairement non négligeable sur le loong terme.
+
+#### AWS: 
+Amazon Web Services fournit des plates-formes de cloud computing et des API aux particuliers, aux entreprises et aux gouvernements, sur une base de paiement à l'utilisation.
+
+### Présentation du choix
+Nous avons donc choisi Vercel comme serveur d'hébergement car il est très simple d’utilisation, implémentable via notre repository Git, mettant le site à jour en fonction de notre branche _main_, qu’il est compatible en frontend et en backend avec notre infrastructure (même si cet hébergeur est plus basé sur le frontend) et possède une version gratuite suffisamment complète pour notre utilisation (La fonctionnalité Git,  un HTTPS/SSL automatique, …).
+
 
 # Authentification d'utilisateurs  
 
