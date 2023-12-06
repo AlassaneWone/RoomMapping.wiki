@@ -65,9 +65,7 @@ Nous utilisons un fichier d'environnement pour notre interface client et opérat
 ## Fichier de configuration Firebase : 
 Le fichier de configuration Firebase est stocké dans un fichier local nommé 'keys' et est référencé dans le fichier .env. Cette approche permet de séparer clairement les informations liées à Firebase, telles que la clé d'identifiant du projet et le jeton d'accès, dans un fichier dédié, simplifiant ainsi la gestion et renforçant la sécurité en évitant les fuites potentielles d'informations sensibles.
 
-# G. Expliquer le déploiement de votre application. (Comment est-ce hébergé, quelles configuration, comment la mettre en place, ...)
-
-## Technique de déploiement
+# G. Technique de déploiement
 
 ### 1. On sélectionne un repository Git
 
