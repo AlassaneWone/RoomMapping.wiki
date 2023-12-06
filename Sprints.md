@@ -65,16 +65,21 @@ Il n'y pas eu de réunion avec tout le groupe mais certaines personnes se sont r
 ## Sprint Review
 
 Pour le sprint review: 
-nous avons expliqué notre projet devant les professeurs. Nous avons montré le robot monté et la jambe réparé. Ce qui signifie que la hanche a été imprimé en 3D. On a assemblé le robot avec ces différentes pièces vu qu'il était totalement dépourvu de pièce.
-Nous avons effectué une première esquisse du site internet de notre projet. Il y a une page qui montre la listes des cartes. 
-Il y a eu un changement de langage pour le coté opérateur. Donc une refonte totale de l'application de l'opérateur afin de pouvoir l'utiliser dans un environnement sans wifi. 
+* Nous avons expliqué notre projet devant les professeurs. 
+* Nous avons montré le robot monté et la jambe réparé. Ce qui signifie que la hanche a été imprimé en 3D. 
+* On a assemblé le robot avec ces différentes pièces vu qu'il était totalement dépourvu de pièce.
+* Nous avons effectué une première esquisse du site internet de notre projet. Il y a une page qui montre la listes des cartes. 
+* Il y a eu un changement de langage pour le coté opérateur. Donc une refonte totale de l'application de l'opérateur afin de pouvoir l'utiliser dans un environnement local.
+* Nous avons aussi démontré qu'il y a eu une avancé sur le bucket avec les images.
+* Il y a eu des recherches qui ont été faite sur les différentes taches ou US. 
+
 
 ## Sprint Retrospective
 
-- La réflexion de kafka est qu'on abandonne cette technologie pour une autre qui 'appelle Ross. C'est aussi un choix car au niveau opérateur nous sommes passer en local. Ce qui change la vision du programme et de son implémentation.
+* La réflexion de kafka est qu'on abandonne cette technologie pour une autre qui s'appelle Ross. C'est aussi un choix car au niveau opérateur nous sommes passer en local. Ce qui change la vision du programme et de son implémentation. Il y a encore des recherches à effectuer pour voir si nous savons l'utiliser de manière à implémenter la connexion entre le robot/lidar et l'espace opérateur.
+* Les recherches ont données des résultats pour les parties en difficultés. Les personnes doivent codé pour avoir un avancement de leur cotés.
+* Certaines personnes ont eu des difficultés dans leurs taches ou US. Elles ont été réassignées à d'autres taches et d'autres personnes ont été assignées à leurs taches.
 
-Certaines personnes avaient des difficultés dans leurs taches donc elles ont été réassignées à d'autres taches et d'autres personnes ont été assignées à leurs taches.
-Il y a beaucoup de cherches qui ont été faites mais les actions ont été plus adoucies donc il faut plus d'actions et agir pour montrer des exemples.
 
 </details>
 
@@ -86,7 +91,9 @@ Il y a beaucoup de cherches qui ont été faites mais les actions ont été plus
 
 ![image](https://github.com/AlassaneWone/RoomMapping/assets/114523210/2d9b7fc7-53af-465f-b16b-c533f401d43b)
 
-Quand une taches n'est pas assignées. Cela signifie que la taches a été réalisé par tout le monde. Tout le monde a modifié ou au moins une fois le documents.  
+Quand une tache avec la fonction `wiki` ou `TT` n'est pas assigné. Cela signifie que la taches a été réalisé par tout le monde. Tout le monde a modifié ou au moins une fois le documents.
+
+Quand une `Us` n'est pas assignées. Cela signifie que la US n'a pas été assigné à une personnes. La US sera assigné lors du Sprint planning.  
 
 ## Weekly Scrum Meeting  
 
@@ -98,23 +105,23 @@ Il y a eu une répartition des taches pour les vacances et un daily scrum meetin
  - Finalisation du robot
  - Authentification sur l'interface client
  - Finalisation du radar
- - Transformation des données du lidar en map
+ - Transformation des données du lidar en maps
  - Intégrer les images dans un stockage
 
 ## Sprint Review
 
-Pour le sprint review, nous avons expliqué notre projet devant les professeurs. Nous avons montré le robot avec sa hanche réparé. Il est possible de le faire bouger et marcher mais il y a une petite faiblesse sur l'un des cerveau moteur qui devra être remplacer.
-Après la première esquisse du site internet, une partie de l'authentification a été mise en place. La création d'utilisateur et les différents bouton de connecxion.
-Du côté opérateur, nous avons pu remontré la démonstration que nous avions faire en fin de sprint 1 sans faire la connexion avec le lidar mais avec un mock de données du lidar. Un professeur nous à conseiller de modifier les couleurs pour que cela soit plus visuelle et plus clair. 
+Pour le sprint review: 
+* Nous avons expliqué notre projet devant les professeurs. 
+* Nous avons montré le robot avec sa hanche réparé. Il est possible de le faire bouger et marcher mais il y a une petite faiblesse sur l'un des cerveau moteur qui devra être remplacer.
+* Après la première esquisse du site internet, une partie de l'authentification a été mise en place. La création d'utilisateur et les différents bouton de connexion.
+* Du côté opérateur, nous avons pu remontré la démonstration que nous avions faire en fin de sprint 1 sans faire la connexion avec le lidar mais avec un mock de données du lidar. Un professeur nous à conseiller de modifier les couleurs pour que cela soit plus visuelle et plus clair.
+* Il y a eu des recherches qui ont été faite sur les différentes taches ou US.
 
-## Sprint Retrospective
+## Sprint Rétrospective
 
-Ce que nous devons modifier:
-- Apres le sprint review, nous avons réfléchis à l'hébergement du site internet. Nous avons voulu hébergé notre site sur une hébergeur Vercel que nous connaissons bien mais il était difficile d'hébergé avec du Réact Native donc nous devons modifier notre interface pour le faire en Réact.
-- La mise en œuvre de l'implémentation de la création d'image de map est encore très complexe. Nous utilisons Ross qui est un système complèxe qui nous demande plus de temps à comprendre et à implémenter. 
-
-Certaines personnes avaient des difficultés dans leurs taches donc elles ont été réassignées à d'autres taches et d'autres personnes ont été assignées à leurs taches.
-Il y a beaucoup de cherches qui ont été faites mais les actions ont été plus adoucies donc il faut plus d'actions et agir pour montrer des exemples.
+* Nous avons réfléchis à l'hébergement du site internet. Nous avons voulu hébergé notre site sur une hébergeur Vercel que nous connaissons bien mais il était difficile d'hébergé avec du Réact Native donc nous devons modifier notre interface pour le faire en Réact.
+* La mise en œuvre de l'implémentation de la création d'image de maps est encore très complexe. Nous utilisons Ross qui est un système complexe qui nous demande plus de temps à comprendre et à implémenter.
+* Explication des difficultés sur le bucket à tout le groupes. Solutions trouver: Aide des membres du groupes sur ces points de difficultés.
 
 </details>
 
@@ -146,14 +153,14 @@ Nous avons présenté ce que chacun a fait pendant ce sprint qui a globalement b
 ## Sprint Retrospective
 
 - Ross est un système complexe. Justin a eu très peu de réussites.
-- Alasanne a eu des problème sur des paquets de données des traits. Doit continuer son US perso pour la finir.
+- Alassane a eu des problème sur des paquets de données des traits. Doit continuer son US perso pour la finir.
 - Julien, globalement le sprint à bien été. Terminer sa US Perso. Va aider Justin pour l'implémentation de Ross(création de map).
 - Maxence avance bien sur son US perso et sur le bucket  et dois finaliser sa US
 - Antoine a terminer des US complémentaires à sa US perso et va faire la connexions entre le lidar et l'interface opérateur.
 - Euan
 
 - Mauvaise communication sur la structure de la database Firestore
-   Demander plus d'explication aux autres membres du groupes sur une composante du projet quand elle n'est pas bien défini avant de e lancer dans une implémentation
+   Solution: Demander plus d'explication aux autres membres du groupes sur une composante du projet quand elle n'est pas bien défini avant de se lancer dans une implémentation
 - Urgent : Compléter Wiki (testing, sécurité, hébergement, GDPR, Déploiement et devops, RSE, A mettre en avant, manuel d'installation, ressources)
 - Cloturer l'implémentation US perso pour jeudi 30/11
 - Cloturer les wikis et vidéos des US perso pour le weekend du 2/12
