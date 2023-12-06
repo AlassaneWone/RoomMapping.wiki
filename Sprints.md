@@ -121,7 +121,7 @@ Pour le sprint review:
 
 * Nous avons réfléchis à l'hébergement du site internet. Nous avons voulu hébergé notre site sur une hébergeur Vercel que nous connaissons bien mais il était difficile d'hébergé avec du Réact Native donc nous devons modifier notre interface pour le faire en Réact.
 * La mise en œuvre de l'implémentation de la création d'image de maps est encore très complexe. Nous utilisons Ross qui est un système complexe qui nous demande plus de temps à comprendre et à implémenter.
-* Explication des difficultés sur le bucket à tout le groupes. Solutions trouver: Aide des membres du groupes sur ces points de difficultés.
+* Explication des difficultés sur la configuration du bucket à tout le groupes. (Résolu peu après)   
 
 </details>
 
@@ -146,7 +146,7 @@ Nous n'avons pas fait de Weekly scrum. Avec la communication de tout les jours n
 Nous avons présenté ce que chacun a fait pendant ce sprint qui a globalement bien avancer.
 
 - Julien a terminé plusieurs US et doit terminer sa US perso. La gestion des utilisateurs est terminé (création, connexion, suppression). Tout ce qui est modification se trouvera dans d'autres US non prioritaire. 
-- Maxence a terminer l'upload des images de l'espace opérateur dans le bucket et des données dans la database. De plus, il a mis en place la connexion bucket et database. La structure de la database et du bucket ont été fait mai doit être modifier pour le fonctionnement de toutes les US.
+- Maxence a terminer l'upload des images de l'espace opérateur dans le bucket et des données dans la database. De plus, il a mis en place la connexion bucket et database pour l'Epic Client. La structure de la database et du bucket ont été terminé et fonctionne avec toutes les US.
 - Justin s'est concentré sur Ross qui est un système complexe. Il a fait beaucoup de tests de Ross. Il a aussi commencé sa US perso et doit la terminer.
 - Alassane est sur sa US perso. Il a fait la moitié de sa Us mais il a encore des difficultés sur les traits et la connexion entre les users d'une même session et la liaison avec le backend.
 - Antoine a terminé des US complémentaires et sa US perso. Il se concentre sur la connexion entre le lidar et l'espace opérateur.
