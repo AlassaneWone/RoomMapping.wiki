@@ -41,7 +41,7 @@ Possibilité pour le client d'examiner une partie du travail effectué.
 Feedback du client :
 
 Impression positive de l'interface web et de l'idée d'utiliser des téléphones reconditionnés.   
-Suggestions pour améliorer la visualisation des cartes, notamment un zoom plus fluide et une résolution améliorée.   
+Suggestions pour améliorer la visualisation des cartes, notamment un accès plus facile aux maps.   
 ## 02/11/2023
 Éléments discutés :
 
@@ -50,7 +50,7 @@ Prise en compte des suggestions du client pour améliorer la visualisation des c
 Feedback du client :   
 
 Feedback positif sur l'interface mais avec des suggestions d'amélioration.   
-Le client propose des ajustements pour un zoom plus fluide et une meilleure résolution des cartes.   
+Le client est satisfait de l'avancement, pas d'autres remarques.   
 ## 16/11/2023
 Éléments discutés :
 
