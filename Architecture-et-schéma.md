@@ -25,8 +25,36 @@
 
 
 
-# D. Présenter votre API (s'il y en a), avec lien vers la documentation  
+# D. API
+
+## Documentation Postman avec exemples
+
 https://documenter.getpostman.com/view/26106358/2s9YeN2UJu#intro
+
+## Choix de conception de l'api 
+
+```
+RoomMapping/Backend-user-interface/
+                                  ├── 📂controllers
+                                  |    ├── 📜cl_game.js
+                                  |    ├── 📜cl_map.js
+                                  ├── 📂routes
+                                  |    ├── 📜r_game.js
+                                  |    ├── 📜r_map.js                                   
+                                  ├── 📜app.js
+                                  ├── 📜db.js
+                                  ├── 📜s3.js
+                                  └── 📜server.js
+```
+
+Pour l'api nous utilisons un système de routes contrôleurs.
+
+/api pour aller vers l'api
+
+/nom_du_contrôleur
+
+/nom_de_la_requete
+
 
 # E. Expliquer tout fonctionnement intéressant au sein de votre projet …  
 
