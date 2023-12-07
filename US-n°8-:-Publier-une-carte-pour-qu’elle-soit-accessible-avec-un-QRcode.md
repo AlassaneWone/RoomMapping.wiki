@@ -22,3 +22,24 @@ Lorsque l'utilisateur connecté clique sur le bouton "publier" dans le menu d'un
 En cliquant sur le boutou "option publication", l'utilisateur verra un popup avec deux onglets. Un onglet "QRCode" qui affichera le QRCode de la publication et un onglet "Parametre" qui lui redonnera les options de parametres de la publication et qui lui permettra de mettre cette carte hors-ligne.
 
 En scannant le QRCode, un utilisateur sera renvoyer vers une page affichant la carte selon les parametres specifier.
+
+Dépendances Techniques
+Prérequis
+L'utilisateur doit être authentifié
+L'utilisateur doit posséder une carte d'un terrain dans la db
+Endpoints API :
+Requète POST:
+
+'api/qrcode/' Permet d'ajouter un qrcode à une carte dans la db
+Impact sur la DB
+Utilisation de la db en écriture avec un POST pour ajouter un qrcode en db ainsi que de changer le flag published à true
+
+Requète PUT:
+
+'api/qrcode/' Permet de changer un qrcode d'une carte dans la db
+Impact sur la DB
+Utilisation de la db en écriture avec un PUT pour changer un qrcode en db
+
+Requète DELETE:
+
+'api/qrcode/' Permet de mettre hors-ligne une carte en changeant le flag published a false dans la db
