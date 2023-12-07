@@ -1,59 +1,57 @@
-## US n° 15: Alassane Wone - Possibilité d’annoter une carte (dessin)
+# 1. Analyse de la US individuelle
 
-<details>
-<summary>Description et aspects techniques</summary>
+## Description
 
-### Description, intérêt et objectif
+En tant que joueur d'airsoft, je souhaite avoir la capacité de dessiner en temps réel sur la carte du terrain sur lequel je me trouve afin de mieux communiquer avec mon équipe.
 
-En tant que joueur d'airsoft, je souhaite avoir la capacité d'annoter et de dessiner sur les cartes des terrains afin de mieux communiquer avec mon équipe.
+Cette fonctionnalité permettra aux joueurs d'avoir à disposition un outils de dessin des cartes préalablement créées.
+Ils pourront dessiner en différentes couleurs et tailles, effacer et afficher ou non les dessins/textes des autres joueurs.
 
-Cette fonctionnalité permettra aux joueurs de d'avoir à disposition un outils de dessin et d'insertion de texte des cartes préalablement créées.
-Ils pourront dessiner et/ou écrire en différentes couleurs et tailles, effacer et afficher ou non les dessins/textes des autres joueurs.
+## Critères d'Acceptation
 
-### Critères d'Acceptation
-
-- L'utilisateur peut choisir une couleur d'annotation.
-- L'utilisateur peut choisir la taille d'écriture ou de dessin.
+- utilisateur peut créer une session.
+- L'utilisateur peut se connecter à une session.
 - L'utilisateur peut dessiner sur une carte.
-- L'utilisateur peut écrire sur une carte.
-- L'utilisateur peut effacer ses annotations.
-- L'utilisateur peut afficher/cacher les annotations des autres joueurs.
+- L'utilisateur peut effacer les annotations.
 
-### Dépendances Techniques
+## Dépendances Techniques
 
 `Prérequis` :
 
-- L'utilisateur doit appartenir à un groupe de partie.
-- L'utilisateur avoir accès à la carte.
+Une base de donnés est créée et contient les cartes de jeu.
 
 
 `Endpoints API` :
 
 - Récupérer la carte d'un terrain donné :
 
-> Endpoint : GET /carte/{carteId}
+> Endpoint : GET /api/session/{sessionId} (cette appel permet de récupérer l'id de session qui renverra un url de la carte.
 > 
 > 
-> Description : Récupère une carte spécifique d'un terrain d'airsoft spécifique.
-> 
-- Mettre à jour les nouvelles annotations de l'utilisateur et des autres joueurs de son équipe :
+> Description : Récupère une carte spécifique d'un terrain d'airsoft spécifique en fonction de la session de jeu.
 
-> Endpoint : PUT /carte/{carteId}
-> 
-> 
-> Description : Permet de mettre à jour les annotations sur la carte , y compris des autres joueurs.
+
+`Connexion socket.io` :
+
+But: Mettre à jour les nouvelles annotations de l'utilisateur et des autres joueurs de sa session.
+
+Description : Une connexion à un serveur express contenant des paramètres socket.io permet de se connecter à une même session, rejoindre une session existance et mettre à jour les annotations sur la carte , y compris celles des autres joueurs.
 
 <ins>**Maquettes**</ins>  
 
 (inséré une maquette ici)
 
-</details>
+## Poids de l'us:
 
-### 2. Présentation de la US individuelle
+Estimé: 15h
+
+réel: 25h 
+
+# 2. Présentation de la US individuelle
 
 [Lien de la vidéo de présentation de l'us](#)
 
-### 3. Bilan
+# 3. Bilan
 
 **Qualité de la réalisation**
 
