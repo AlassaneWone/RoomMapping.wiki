@@ -8,9 +8,6 @@ L'interface operateur étant un programme pouvant tourner entièrement sur un r�
 # Développement web :
 Le partie client du projet est un environnement web. La réalisation de cette partie reprend donc l'intégralité du cours de développement web. Il y a une partie frontend, un backend joignable avec une API et une base de données.
 
-# Sécurité
-
 # Robotique  
-
 La composante robotique de notre projet s'appuie sur les principes de l'électronique digitale, intégrant le cours correspondant à la manipulation de microcontrôleurs, en particulier le Raspberry Pi, et l'utilisation d'un capteur LiDAR pour la perception de l'environnement.  
 En tant que projet open source, cela requiert un effort supplémentaire de notre part pour l'intégration, impliquant non seulement l'assemblage physique du robot mais également son adaptation fonctionnelle avec nos logiciels dédiés.
