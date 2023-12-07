@@ -9,7 +9,7 @@ Ils pourront dessiner en différentes couleurs et tailles, effacer et afficher o
 
 ## Critères d'Acceptation
 
-- utilisateur peut créer une session.
+- L'utilisateur peut créer une session.
 - L'utilisateur peut se connecter à une session.
 - L'utilisateur peut dessiner sur une carte.
 - L'utilisateur peut effacer les annotations.
@@ -68,5 +68,6 @@ réel: 25h
 # 3. Bilan
 
 **Qualité de la réalisation**
+
 
 **Difficultés rencontrées** 
