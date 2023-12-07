@@ -5,7 +5,7 @@
 En tant que joueur d'airsoft, je souhaite avoir la capacité de dessiner en temps réel sur la carte du terrain sur lequel je me trouve afin de mieux communiquer avec mon équipe.
 
 Cette fonctionnalité permettra aux joueurs d'avoir à disposition un outils de dessin des cartes préalablement créées.
-Ils pourront dessiner en différentes couleurs et tailles, effacer et afficher ou non les dessins/textes des autres joueurs.
+Ils pourront dessiner et effacer les dessins du canva.
 
 ## Critères d'Acceptation
 
