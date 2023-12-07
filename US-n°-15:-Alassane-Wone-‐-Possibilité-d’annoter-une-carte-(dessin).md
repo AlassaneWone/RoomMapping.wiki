@@ -39,7 +39,21 @@ Description : Une connexion à un serveur express contenant des paramètres sock
 
 <ins>**Maquettes**</ins>  
 
-(inséré une maquette ici)
+### Home page:
+
+<img src='https://github.com/AlassaneWone/RoomMapping/assets/93404848/b3658ab9-b26a-4da4-872e-6f29c6a30213' width='200'></img>
+
+### Create session page:
+
+<img src='https://github.com/AlassaneWone/RoomMapping/assets/93404848/6c1978c2-9460-4ae7-8990-c61e028dca51' width='200'></img>
+
+### Join session page:
+
+<img src='https://github.com/AlassaneWone/RoomMapping/assets/93404848/062fd7b0-8b8b-496f-a094-c0cf4a46503d' width='200'></img>
+
+### Canva page:
+
+<img src='https://github.com/AlassaneWone/RoomMapping/assets/93404848/ed97b939-3891-4f56-82e8-3c388c236697' width='200'></img>
 
 ## Poids de l'us:
 
