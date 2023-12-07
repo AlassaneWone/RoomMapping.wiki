@@ -184,19 +184,18 @@ Quand une `Us` n'est pas assignées. Cela signifie que la US n'a pas été assig
 
 
 ## Sprint Review
-* Julien:
-* Maxence:
-* Justin:
-* Alassane:
-* Euan:
-* Antoine:
+
+Chaque personne a complété et réorganisé le wiki. 
+* Julien a continué les fonctionnalités du front end. Il a terminé l'implémentation du téléchargement des carte, son US perso, la refonde du profil des utilisateurs et les test end-to-end.
+* Maxence et Antoine ont intégré leurs deux parties (l'upload et le radar). 
+* Justin a terminé sa US perso
+* Alassane a terminé d'implémenté l'US Perso.
+* Euan a commencé l'implémentation d'une démo pour la connexion entre le robot et l'espace opérateur.
 
 ## Sprint Retrospective
-* Julien:
-* Maxence:
-* Justin:
-* Alassane:
-* Euan:
-* Antoine:
+
+* La connexion via ROS entre le robot et l'espace opérateur et la création map via ROS est dans un domaine de compétences supérieur aux nôtres. Donc il faudrait implémenter la connexion d'un autre moyen pour pouvoir avoir une démo fonctionnel. Nous avons pensé de le faire via WebSocket.
+
+* L'hébergement pose un problème pour le moment mais des personnes sont dessus pour résoudre ce problème. 
 
 </details>
