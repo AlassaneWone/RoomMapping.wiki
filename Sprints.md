@@ -165,7 +165,13 @@ Nous avons présenté ce que chacun a fait pendant ce sprint qui a globalement b
    Solution: Demander plus d'explication aux autres membres du groupes sur une composante du projet quand elle n'est pas bien défini avant de se lancer dans une implémentation
 - Urgent : Compléter Wiki (testing, sécurité, hébergement, GDPR, Déploiement et devops, RSE, A mettre en avant, manuel d'installation, ressources)
 - Cloturer l'implémentation US perso pour jeudi 30/11
-- Cloturer les wikis et vidéos des US perso pour le weekend du 2/12
+- Cloturer les wikis et vidéos des US perso pour le weekend du 2/12  
+
+### En terme de vélocité
+
+`63 points` avaient étaient attribué lors du sprint planning meeting.  
+L'équipe a été capable de réaliser réellement `94 points` durant le sprint.
+
 </details>
 
 # Sprint 5   
@@ -198,4 +204,19 @@ Chaque personne a complété et réorganisé le wiki.
 
 * L'hébergement pose un problème pour le moment mais des personnes sont dessus pour résoudre ce problème. 
 
-</details>
+### En terme de vélocité
+
+`135 points` avaient étaient attribué lors du sprint planning meeting.  
+L'équipe a été capable de réaliser réellement `115 points` durant le sprint.
+
+</details>  
+
+# Vélocité  
+
+`1 crédit -> 1 heure`
+
+![image](https://github.com/AlassaneWone/RoomMapping/assets/115146900/0cd520d0-0d22-460a-91a7-e066fc58d1b7)
+
+En faisant la moyenne de nos vélocités par sprint, la **quantité de travail qui peut être accomplie par notre équipe en 1 sprint** est de :
+
+### **71 crédits**
