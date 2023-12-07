@@ -30,6 +30,8 @@
 
 ## US n° 15: Alassane Wone - Possibilité d’annoter une carte (texte, dessin)
 
+[Description complète de l'us](https://github.com/AlassaneWone/RoomMapping/wiki/US-n°-15:-Alassane-Wone-‐-Possibilité-d’annoter-une-carte-(dessin))
+
 
 ## US perso Euan Cockburn
 
