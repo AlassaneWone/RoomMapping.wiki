@@ -69,5 +69,22 @@ réel: 25h
 
 **Qualité de la réalisation**
 
+J'aurais souhaité consacrer moins de temps à cette US. Bien que la MVP satisfasse les exigences de base, divers problèmes techniques ont entravé ma progression. Ces défis ont eu un impact sur mon efficacité, tant dans la réalisation de l'US que dans l'ensemble du projet. La motivation a également été affectée, préférant consacrer du temps à des projets moins bloqués rendant le travail peut-être un peu moins qualitatif qu'il aurait pu l'être.
 
-**Difficultés rencontrées** 
+**Principales difficultés techniques rencontrées**
+
+_Détection continue d'erreurs dans le code :_
+
+La découverte constante de petites erreurs dans le code a nécessité des corrections progressives, suscitant des doutes quant à la mise en œuvre complète de l'US.
+
+_Problèmes de partage de session entre utilisateurs :_
+    
+La transmission des chemins des dessins entre les utilisateurs s'est révélée problématique. Des investigations approfondies ont révélé la nécessité de sérialiser et désérialiser les données, les transmettre sous forme de suite de commandes pour assurer un partage correct.
+
+_Lignes superflues lors du partage des dessins :_
+ 
+Après le partage des dessins entre les utilisateurs, des lignes indésirables (horizontales et une venant du coin haut gauche) sont apparues de manière persistante. Une analyse approfondie a révélé que la première commande sérialisée envoyait des coordonnées inappropriées, provoquant un affichage incorrect.
+
+**Bilan global**
+
+Malgré les difficultés, la version MVP de l'US n° 15 a été satisfaisante, répondant aux critères d'acceptation de base. Cependant, la mauvaise répartition du temps de travail et les problèmes techniques ont eu un impact sur la réalisation complète de l'US et sur le projet dans son ensemble. Des leçons importantes ont été tirées de ces obstacles, soulignant l'importance d'une gestion efficace du temps et de la résolution rapide des problèmes techniques pour garantir le succès global du projet.
