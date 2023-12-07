@@ -68,15 +68,3 @@ Ouverture à tout autre feedback que le client pourrait avoir au fur et à mesur
 Feedback du client :
 
 Aucun feedback spécifique mentionné à cette étape.   
-
-## 14/12/2023
-
-| Date         | Eléments discutés                           | Feedback du client |
-|--------------|---------------------------------------------|--------------------|
-|  21/09/2023  |                                             |                    |
-|  05/10/2023  |                                             |                    |
-|  19/10/2023  |                                             |                    |
-|  02/11/2023  |                                             |                    |
-|  16/11/2023  |                                             |                    |
-|  30/11/2023  |                                             |                    |
-|  14/12/2023  |                                             |                    |
