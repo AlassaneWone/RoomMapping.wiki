@@ -69,21 +69,16 @@ Pour l'api nous utilisons un système de routes contrôleurs.
 
 /nom_du_contrôleur
 
-/nom_de_la_requete
+/nom_de_la_requete   
 
-
-# E. Expliquer tout fonctionnement intéressant au sein de votre projet …  
-
-Tout est intéressant !   
-
-# F. Configurations  
+# E. Configurations  
 ## Fichier environnement .env :   
 Nous utilisons un fichier d'environnement pour notre interface client et opérateur, regroupant les clés nécessaires au fonctionnement du bucket AWS. Ce fichier, souvent appelé '.env', centralise les paramètres sensibles tels que les clés d'accès au bucket AWS, assurant ainsi une gestion sécurisée et un accès contrôlé à ces informations cruciales.
 
 ## Fichier de configuration Firebase : 
 Le fichier de configuration Firebase est stocké dans un fichier local nommé 'keys' et est référencé dans le fichier .env. Cette approche permet de séparer clairement les informations liées à Firebase, telles que la clé d'identifiant du projet et le jeton d'accès, dans un fichier dédié, simplifiant ainsi la gestion et renforçant la sécurité en évitant les fuites potentielles d'informations sensibles.
 
-# G. Technique de déploiement
+# F. Technique de déploiement
 
 ### 1. On sélectionne un repository Git
 
