@@ -25,6 +25,8 @@
             - teams
 ## Electronique
 
+Le robot est composé d'un châssis, de quatre sous-ensemble de jambes, d'un LiDAR et d'un cerveau sous forme de Raspberry pi. Les douzes servos moteur des jambes sont connectés au Raspberry pi à travers une extension board qui se branche sur les headers du Raspberry pi. Le LiDAR lui, s'y connecte par USB et est fixé sur le dos du châssis.
+
 Voici les plans du robot.
 
 ![image](https://github.com/AlassaneWone/RoomMapping/assets/116933854/6960918c-cd90-468b-a030-f513926b83aa)
