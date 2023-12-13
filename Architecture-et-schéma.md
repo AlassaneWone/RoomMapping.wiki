@@ -3,6 +3,12 @@
 > Cette page explique comment notre projet est construit  
 
 # A. Schémas de fonctionnement, réseaux, électronique, DB, UML, etc...
+
+## Schéma de fonctionnement:
+
+![Diagramme de fonctionnement](https://github.com/AlassaneWone/RoomMapping/assets/114523210/e04ae5bd-1c19-44b7-9fc0-b2fa16f24fa2)
+
+
 ## Schémas DB:
 - users (collection)
   - [user_id] (document)
