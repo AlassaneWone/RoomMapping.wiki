@@ -20,7 +20,7 @@ Ce que j'ai le moins aimé dans le projets était la coordination entre les autr
 
 ### Cockburn Euan
 
-> Chaque   étudiant expliquera le rôle qu'il a eu dans l'équipe, et résumera en quoi il   a été utile, ce qu'il a fait, combien de   temps il a travaillé, ce qu'il a appris, ce qu'il a apprécié ou au contraire   pas aimé.
+> Mon rôle au sein de l'équipe a été dans un premier temps d'assembler le robot et de le rendre fonctionnel. Cela m'a permis d'apprendre un peu de robotique ainsi que le fonctionnement des capteurs de style lidar. Par la suite j'ai travaillé sur différents éléments de l'espace dédié au gérant. J'ai bien aimé le fait de pouvoir travailler sur quelque chose de physique et non juste quelque chose de logicielle.
 
 | USTT   | Commits | Heures    |
 |---------|---------|-----------|
