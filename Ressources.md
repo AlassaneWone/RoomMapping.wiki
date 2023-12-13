@@ -10,7 +10,8 @@
 * [Doc Firebase](https://firebase.google.com/docs/auth/web/start?authuser=0&hl=fr), consulté le 02 novembre 2023
 * [Doc Storage S3](https://docs.aws.amazon.com/s3/), consulté le 10 octobre 2023  
 * [Firestore setDoc()](https://rajatamil.medium.com/firebase-v9-firestore-add-data-using-setdoc-4cb9bf888ad9), consulté le 18/11/2023  
-* [Doc konva - Drawing app](https://konvajs.org/docs/react/Free_Drawing.html), consulté le 19/11/2023
+* [Doc konva - Drawing app](https://konvajs.org/docs/react/Free_Drawing.html), consulté le 19/11/2023  
+* [Jest.js testing](https://jestjs.io/), consulté le 23/11/2023
 * [Interface Utilisateur Graphique](https://docs.python.org/fr/3/library/tk.html), consulté le 10/11/2023   
 * [Test End2End Cypress](https://www.cypress.io/), consulté le 05/12/2023
 
