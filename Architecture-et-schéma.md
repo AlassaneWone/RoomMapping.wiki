@@ -44,7 +44,7 @@ La partie de l'opérateur est une interface qui tourne sur une machine locale. E
 
 Une fois que le gérant rend une carte disponible à ses joueurs, ces derniers peuvent y accéder en scannant un qrcode qui leur renverra soit sur un navigateur web où ils pourront consulter la carte, soit sur une application qui leur permettra non seulement de consulter la carte mais aussi de dessiner dessus afin de communiquer des stratégies à leur coéquipier.
 
-# C. Structure de notre DB  
+# C. Conception de notre DB  
 
 
 
