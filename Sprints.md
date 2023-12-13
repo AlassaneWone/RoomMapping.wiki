@@ -5,26 +5,26 @@
 
 ![image](https://github.com/AlassaneWone/RoomMapping/assets/114523210/fbeedc97-f687-4e86-bcf2-3c58d4afdbec)
 
-Quand une tache avec la fonction `wiki` ou `TT` n'est pas assigné. Cela signifie que la taches a été réalisé par tout le monde. Tout le monde a modifié ou au moins une fois le documents.
+Quand une tache avec la fonction `wiki` ou `TT` n'est pas assigné. Cela signifie que la tache a été réalisée par tout le monde. Tout le monde a modifié ou au moins une fois le document.
 
-Quand une `Us` n'est pas assignées. Cela signifie que la US n'a pas été assigné à une personnes. La US sera assigné lors du Sprint planning.
+Quand une `Us` n'est pas assignée. Cela signifie que la US n'a pas été assigné à une personne. La US sera assigné lors du Sprint planning.
 
 ## Weekly Scrum Meeting
 
 Mercredi 04/10/2023
 - Faire en sorte que les veilles données disparaisse dans le temps
 - Cleaner l'app 
-- Rajouter des test
+- Rajouter des tests
 - Rajouter des boutons 
 - Rajouter la connexion au frontend
-- Faire en sorte d'ajouter des fonctionnalité pour la beauté de la choses et la praticité
-- Mettre en transparence en focntion de la confiance donné du lidar
-- Faire des comparaison de différent technologie et autres
+- Faire en sorte d'ajouter des fonctionnalités pour la beauté de la chose et la praticité
+- Mettre en transparence en fonction de la confiance donné du lidar
+- Faire des comparaisons de différentes technologies et autres
 - Finir la partie 5 et 6 du wiki
 
   ### Pour le Sprint 2 :
-- Mettre quelques un sur l'espace client
-- Taper les carte vers un site distant pour stocker les maps pour afficher 
+- Mettre quelques-uns sur l'espace client
+- Taper les cartes vers un site distant pour stocker les maps pour afficher 
 - Améliorer l'apparence de l'affichage du frontend
 - Carte en SVG(Scalable Vector Graphics)
 - Avoir un robot fonctionnel 
@@ -32,19 +32,19 @@ Mercredi 04/10/2023
 ## Sprint Review
 
 Pour le sprint review:
-* Nous avons explique que nous avons mis en place les différents éléments de communication et les outils pour le projet.
-* Nous avons expliquer notre projet devant la classe et devant les professeur. 
-* Nous avons montré la communication entre le lidar et le frontend par le biais de web socket. Cette démonstration a tournée en local. 
-* Nous avons expliqué que nous allions avoir une partie opérateur qui tournera en local. Ce qui donnera que l'opérateur manipulera le robot dans un réseaux local. Ensuite nous avons une partie utilisateur ou le client pourra consulter les plan sur un site web ou une application web dans le futur. 
+* Nous avons expliqué que nous avons mis en place les différents éléments de communication et les outils pour le projet.
+* Nous avons expliqué notre projet devant la classe et devant les professeurs. 
+* Nous avons montré la communication entre le lidar et le frontend par le biais d'un web socket. Cette démonstration a tourné en local. 
+* Nous avons expliqué que nous allions avoir une partie opérateur qui tournera en local. Ce qui donnera que l'opérateur manipulera le robot dans un réseau local. Ensuite, nous avons une partie utilisateur ou le client pourra consulter les plans sur un site web ou une application web dans le futur. 
 
 ## Sprint Retrospective
-Ce que nous devons modifier:
+Ce que nous devons modifier :
 - Après le sprint review, nous avons réfléchis à ce qu'il se passait entre le lidar et le frontend opérateur. Nous passions sur un serveur ou il y avait kafka puis passion dans le frontend pour les données étant afficher. Tout ces transmission était effectué avec du web socket.
-Mais vu que nous avons changer d'avis pour le faire tourner l'espace opérateur en local. Le système de passer par un serveur externe est complètement obsolète. Une raison pour laquelle nous avons décidé de changer étant que sur les terrains de airsoft nous n'avons pas à tout moment. 
-Ce qui nous pousse à faire créer un reseaux local par une antenne qui serai placer sur le robot afin de transmettre les données et les informations au robot.
+Mais vu que nous avons changés d'avis pour le faire tourner l'espace opérateur en local. Le système de passer par un serveur externe est complètement obsolète. Une raison pour laquelle nous avons décidé de changer étant que sur les terrains de airsoft nous n'avons pas à tout moment de réseau. 
+Ce qui nous pousse à  créer un réseau local par une antenne qui serai placé sur le robot afin de transmettre les données et les informations au robot.
 
-Ce que nous avons réfléchissons à changer:
-- Pour le frontend opérateur, nous avons décidé de mettre l'interface en python pour garder un homogénéité avec ce qu'il y a dans le robot. Tout l'interface sera effectué dans une environnement local. La raison étant que le réseau, il n'y en a pas partout particulièrement dans le bâtiments isolés. 
+Ce que nous avons réfléchis à changer:
+- Pour le frontend opérateur, nous avons décidés de mettre l'interface en python pour garder une homogénéité avec ce qu'il y a dans le robot. Tout l'interface sera effectué dans une environnement local. La raison étant que le réseau, il n'y en a pas partout particulièrement dans le bâtiments isolés. 
 
 </details>
 
@@ -54,30 +54,30 @@ Ce que nous avons réfléchissons à changer:
 ## Sprint Planning Meeting
 ![image](https://github.com/AlassaneWone/RoomMapping/assets/114523210/2d9b7fc7-53af-465f-b16b-c533f401d43b)
 
-Quand une tache avec la fonction `wiki` ou `TT` n'est pas assigné. Cela signifie que la taches a été réalisé par tout le monde. Tout le monde a modifié ou au moins une fois le documents.
+Quand une tache avec la fonction `wiki` ou `TT` n'est pas assignée. Cela signifie que la tache a été réalisée par tout le monde. Tout le monde a modifié au moins une fois le document.
 
-Quand une `Us` n'est pas assignées. Cela signifie que la US n'a pas été assigné à une personnes. La US sera assigné lors du Sprint planning. 
+Quand une `Us` n'est pas assignée. Cela signifie que la US n'a pas été assigné à une personnes. La US sera assigné lors du Sprint planning. 
 
 ## Weekly Scrum Meeting
 
-Il n'y pas eu de réunion avec tout le groupe mais certaines personnes se sont réunis pour discuter des différents éléments à poursuivre. Chaque personne s'est réunis au moins une fois avec une autre personne.
+Il n'y pas eu de réunion avec tout le groupe mais certaines personnes se sont réunies pour discuter des différents éléments à poursuivre. Chaque personne s'est réunis au moins une fois avec une autre personne.
 
 ## Sprint Review
 
 Pour le sprint review: 
 * Nous avons expliqué notre projet devant les professeurs. 
 * Nous avons montré le robot monté et la jambe réparé. Ce qui signifie que la hanche a été imprimé en 3D. 
-* On a assemblé le robot avec ces différentes pièces vu qu'il était totalement dépourvu de pièce.
-* Nous avons effectué une première esquisse du site internet de notre projet. Il y a une page qui montre la listes des cartes. 
+* On a assemblé le robot avec ces différentes pièces vu qu'il était totalement dépourvu de pièces.
+* Nous avons effectué une première esquisse du site internet de notre projet. Il y a une page qui montre la liste des cartes. 
 * Il y a eu un changement de langage pour le coté opérateur. Donc une refonte totale de l'application de l'opérateur afin de pouvoir l'utiliser dans un environnement local.
-* Nous avons aussi démontré qu'il y a eu une avancé sur le bucket avec les images.
+* Nous avons aussi démontré qu'il y a eu une avancée sur le bucket avec les images.
 * Il y a eu des recherches qui ont été faite sur les différentes taches ou US. 
 
 
-## Sprint Retrospective
+## Sprint Rétrospective
 
-* La réflexion de kafka est qu'on abandonne cette technologie pour une autre qui s'appelle Ross. C'est aussi un choix car au niveau opérateur nous sommes passer en local. Ce qui change la vision du programme et de son implémentation. Il y a encore des recherches à effectuer pour voir si nous savons l'utiliser de manière à implémenter la connexion entre le robot/lidar et l'espace opérateur.
-* Les recherches ont données des résultats pour les parties en difficultés. Les personnes doivent codé pour avoir un avancement de leur cotés.
+* La réflexion de kafka est qu'on abandonne cette technologie pour une autre qui s'appelle ROS. C'est aussi un choix car au niveau opérateur nous sommes passés en local. Ce qui change la vision du programme et de son implémentation. Il y a encore des recherches à effectuer pour voir si nous savons l'utiliser de manière à implémenter la connexion entre le robot/lidar et l'espace opérateur.
+* Les recherches ont donné des résultats pour les parties en difficultés. Les personnes doivent coder pour avoir un avancement de leur cotés.
 * Certaines personnes ont eu des difficultés dans leurs taches ou US. Elles ont été réassignées à d'autres taches et d'autres personnes ont été assignées à leurs taches.
 
 
