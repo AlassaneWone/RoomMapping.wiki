@@ -37,7 +37,9 @@ But: Mettre à jour les nouvelles annotations de l'utilisateur et des autres jou
 
 Description : Une connexion à un serveur express contenant des paramètres socket.io permet de se connecter à une même session, rejoindre une session existance et mettre à jour les annotations sur la carte , y compris celles des autres joueurs.
 
-<ins>**Maquettes**</ins>  
+<details>
+
+<summary><ins>Maquettes</ins></summary>
 
 ### Home page:
 
@@ -54,6 +56,8 @@ Description : Une connexion à un serveur express contenant des paramètres sock
 ### Canva page:
 
 <img src='https://github.com/AlassaneWone/RoomMapping/assets/93404848/ed97b939-3891-4f56-82e8-3c388c236697' width='200'></img>
+
+</details>
 
 ## Poids de l'us:
 
