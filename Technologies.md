@@ -68,7 +68,7 @@ Les bases de données NoSQL, telles que MongoDB ou Firebase, offrent une flexibi
 
 # Robotique
 ## LiDAR
-Le lidar utiliser pour le projet est un lidar que nous avions deja a disposition : le LD06. Nous n'avons pas chercher d'autre solution parce qu'il repondait au critere necessaire pour le projet. Ces criteres sont : La taille, il est assez compact et leger pour etre porter par le robot que nous utilisons ; Portee/resolution, le lidar a une portee de 12 metres avec une resolution de 3cm. Ce sont une portee et une resolution adaptee a la cartographie de salle.
+Le lidar utiliser pour le projet est un lidar que nous avions deja a disposition : le LD06. Nous n'avons pas chercher d'autre solution parce qu'il repondait au critere necessaire pour le projet. Ces criteres sont : La taille, il est assez compact et leger pour etre porter par le robot que nous utilisons ; Portée/résolution, le lidar a une portee de 12 metres avec une resolution de 3cm. Ce sont une portee et une resolution adaptee a la cartographie de salle.
 
 ## Robot
-Le robot que nous utilisons est un quadrupede qui est issue d'un projet open source. Nous avons choisis d'utiliser un quadrupede et non une plateforme sur roue pour que le robot puisse naviguer des terrains potentiellement accidente comme ceux retrouver dans les terrains d'airsoft.
+Le robot que nous utilisons est un quadrupède qui est issue d'un projet open source qui s'appelle mini-pupper. Nous avons choisis d'utiliser un quadrupède et non une plateforme sur roue pour que le robot puisse naviguer des terrains potentiellement accidenté comme ceux retrouver dans les terrains d'airsoft.
