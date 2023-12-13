@@ -1,8 +1,4 @@
-> (Ce point sera réalisé via un questionnaire en ligne.)
-Chaque étudiant expliquera le rôle qu'il a eu dans l'équipe, et résumera en quoi il a été utile, ce qu'il a fait, combien de temps il a travaillé, ce qu'il a appris, ce qu'il a apprécié ou au contraire pas aimé. 
- + nombre de US et tâches réalisées  
- + nombre de commits effectués
- + nombre d'heures investies
+### Voir questionnaire en ligne.
 
 ### Bonheure Antoine
 
@@ -46,7 +42,7 @@ Ce que j'ai le moins aimé dans le projets était la coordination entre les autr
 
 ### Hespel Louis Justin
 
-> Chaque   étudiant expliquera le rôle qu'il a eu dans l'équipe, et résumera en quoi il   a été utile, ce qu'il a fait, combien de   temps il a travaillé, ce qu'il a appris, ce qu'il a apprécié ou au contraire   pas aimé.
+> Chaque étudiant expliquera le rôle qu'il a eu dans l'équipe, et résumera en quoi il   a été utile, ce qu'il a fait, combien de   temps il a travaillé, ce qu'il a appris, ce qu'il a apprécié ou au contraire   pas aimé.
 
 | US/TT   | Commits | Heures     |
 |---------|---------|------------|
@@ -61,7 +57,18 @@ Ce que j'ai le moins aimé dans le projets était la coordination entre les autr
 
 ### Claerhout Julien
 
-> Chaque   étudiant expliquera le rôle qu'il a eu dans l'équipe, et résumera en quoi il   a été utile, ce qu'il a fait, combien de   temps il a travaillé, ce qu'il a appris, ce qu'il a apprécié ou au contraire   pas aimé.
+> De manière générale, contribution à la mise à jour des gestionnaire de taches et de temps, du wiki GitHub et des réunions scrum.
+
+> Travail en grande partie sur l'application web frontend :  
+Mise en place de l'app, système de navigation, login page/register page/home page/account page avec firebase, suppression et téléchargement de carte.
+Travail sur le style de l'application grace à la librairie Material UI.
+
+> USperso :  
+Annotation de cartes par le client.
+Utilisation de la librairie de dessin React Konva.  
+Implémentation de route backend pour la sauvegarde des cartes éditées.  
+
+> Implémentation de tests End2End
 
 | US/TT     | Commits | Heures     |
 |-----------|---------|------------|
