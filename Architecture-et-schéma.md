@@ -46,7 +46,36 @@ Une fois que le gérant rend une carte disponible à ses joueurs, ces derniers p
 
 # C. Conception de notre DB  
 
+## Collections et Documents
+- `sessions` (collection) : Contiens les sessions des cartes interractives.
+  - `[sessions_id]` : Identifiant unique de chaque session.
+    - `url` : Url de la carte.
+- `users` (collection) : Contient les informations des utilisateurs.
+  - `[user_id]` (document) : Identifiant unique de l'utilisateur, créé automatiquement.
+    - `email` : Adresse e-mail de l'utilisateur.
+    - `firstname` : Prénom de l'utilisateur.
+    - `lastname` : Nom de famille de l'utilisateur.
+    - `uid` : Identifiant unique pour l'authentification.
+    - `maps` (collection) : Cartes associées à l'utilisateur.
+      - `[map_id]` (document) : Identifiant unique de la carte, créé automatiquement.
+        - `date` : Date de création ou de mise à jour de la carte.
+        - `lieu` : Adresse du terrain
+        - `nom` : Nom de la carte.
+        - `url` : URL d'accès ou de téléchargement de la carte.
+        - `published` : Statut de publication de la carte.
+        - `qrcode` : Code QR associé à la carte.
+        - `games` (collection) : Matchs associés à l'utilisateur.
+          - `[game_id]` (document) : Identifiant unique du jeu, créé automatiquement.
+            - `date` : Date de création ou de déroulement du jeu.
+            - `name` : Nom du jeu.
+            - `teams` : Informations sur les équipes, nom et id de session.
 
+## Détails
+- Les identifiants `user_id`, `map_id` et `game_id` sont générés automatiquement pour assurer l'unicité.
+- Chaque utilisateur peut avoir plusieurs cartes et matchs associés, organisés en collections imbriquées.
+- Les champs comme `email`, `firstname`, et `lastname` permettent d'identifier et de contacter l'utilisateur.
+- Les champs `date`, `lieu`, `nom`, `url`, et `published` dans les documents de carte fournissent des détails sur chaque carte.
+- Les champs `date`, `name`, et `teams` dans les documents de jeu offrent des informations sur les matchs organisés par ou pour l'utilisateur.
 
 # D. API
 
