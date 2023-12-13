@@ -35,33 +35,7 @@
 
 ## US perso Euan Cockburn
 
-### 1. Analyse de la US individuelle
-# Description, interet et objectif
-Une fois que le client aura upload une carte sur le backend il devra pouvoir le mettre a disposition de ses joueurs.
-Pour ce faire il aura la possibilite de rendre chacune de ses cartes accessible en les liants a un QRCode qu'il pourra
-distribuer a ses joueurs ou l'imprimer pour l'afficher dans son terrain.
-
-L'interet de rendre les cartes accesbible via un QRCode au lieu d'une application dedier est que cela les rends plus facile
-d'acces vu que tout smartphones moderne ont un navigateur installer dessus. Cela veut dire que les joueurs ne doivent pas
-s'embeter a telecharger une appli et peuvent plus vite etre pret a jouer. Un obstacle en moins a l'utilisation fera
-en sorte que plus de joueurs l'utilise.
-
-Sur la page liste de carte, chaque carte a un bouton menu, une des options de ce menu est "Publier". En cliquant 
-dessus l'utilisateurs aura acces a un dialogue qui lui permettra de parametrer la publication de la carte (ecrire us pour
-, map statique/dynamique/groupe etc). A la fin de ce dialogue il pourra valider la publication. Par la suite, l'option
-publier sera remplacer par "option publication". Cette option lui permettra de consulter le qrcode, le telecharger et
-mettre cette carte hors-ligne.
-
-
-
-### 2. Présentation de la US individuelle
-
-### 3. Bilan
-
-**Qualité de la réalisation**
-
-**Difficultés rencontrées**  
-
+[Description complète de l'us]
 
 
 
