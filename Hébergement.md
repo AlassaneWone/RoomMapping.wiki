@@ -44,4 +44,34 @@ La sécurité des données et des fonctionnalités au sein de notre environnemen
 
 # Stockage
 
-Notre projet exploite Amazon S3 pour le stockage sécurisé des images, tandis que les données associées sont gérées grâce à Cloud Firestore de Firebase. Cette approche offre une gestion efficace des fichiers et des informations, améliorant la performance et la facilité de maintenance de notre application.   
+### Stockage
+
+Notre système de stockage est conçu pour garantir la sécurité, l'efficacité et la disponibilité des données dans l'application RoomMapping. Nous avons choisi une approche hybride qui utilise Amazon S3 (Simple Storage Service) et Cloud Firestore de Firebase pour gérer respectivement les fichiers et les données associées.
+
+#### Amazon S3 (Simple Storage Service)
+
+**Objectif :** Le stockage sécurisé des images.
+
+**Fonctionnalités :**
+
+1. **Sécurité :** Amazon S3 offre des fonctionnalités de sécurité avancées, y compris le contrôle d'accès, le chiffrement des données au repos, et la gestion des clés.
+
+2. **Performance :** La nature hautement évolutive de S3 garantit une récupération rapide des images, quelle que soit la taille du stockage.
+
+3. **Facilité de maintenance :** La gestion automatisée de l'infrastructure permet une maintenance facile, réduisant les coûts opérationnels.
+
+#### Cloud Firestore de Firebase
+
+**Objectif :** Gestion efficace des données associées aux images.
+
+**Fonctionnalités :**
+
+1. **Base de données NoSQL :** Firestore offre une base de données NoSQL, permettant un stockage flexible et rapide des informations associées à chaque image.
+
+2. **Intégration avec Firebase :** La synergie entre Firestore et Firebase simplifie la gestion des données, offrant des solutions transparentes pour les opérations CRUD (Create, Read, Update, Delete).
+
+3. **Synchronisation en temps réel :** Firestore prend en charge la synchronisation en temps réel, garantissant que les données sont constamment à jour pour tous les utilisateurs.
+
+4. **Évolutivité :** La capacité d'évolutivité de Firestore s'adapte à la croissance de l'application sans compromettre les performances.
+
+En combinant Amazon S3 et Cloud Firestore, notre approche de stockage offre une solution complète qui répond aux besoins spécifiques de RoomMapping, assurant une expérience utilisateur optimale et sécurisée.  
