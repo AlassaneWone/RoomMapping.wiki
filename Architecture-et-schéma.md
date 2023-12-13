@@ -75,7 +75,7 @@ Une fois que le gérant rend une carte disponible à ses joueurs, ces derniers p
 - Chaque utilisateur peut avoir plusieurs cartes et matchs associés, organisés en collections imbriquées.
 - Les champs comme `email`, `firstname`, et `lastname` permettent d'identifier et de contacter l'utilisateur.
 - Les champs `date`, `lieu`, `nom`, `url`, et `published` dans les documents de carte fournissent des détails sur chaque carte.
-- Les champs `date`, `name`, et `teams` dans les documents de jeu offrent des informations sur les matchs organisés par ou pour l'utilisateur.
+- Les champs `date`, `name`, et `teams` dans les documents de jeu offrent des informations sur les matchs organisés
 
 # D. API
 
