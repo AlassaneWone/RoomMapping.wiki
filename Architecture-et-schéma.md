@@ -25,7 +25,18 @@
             - teams
 ## Electronique
 
+Voici les plans du robot.
+
 ![image](https://github.com/AlassaneWone/RoomMapping/assets/116933854/6960918c-cd90-468b-a030-f513926b83aa)
+
+La motricité du robot est établie grâce à 4 sous-ensembles de pièces qui représente les jambes. Chaque sous ensemble est composé de trois servos moteurs. Un cerveau moteur qui fait effet de hanche et deux qui actionnent la jambe.
+
+Le cerveau moteur de hanche tourne l'ensemble de jambe sur un axe horizontal comme le montre la photo ci-dessous.
+![image](https://github.com/AlassaneWone/RoomMapping/assets/116933854/5833a80d-f6d3-4e4d-ba7e-e9067bb70bcf)
+
+Les deux servos moteur de la jambe permettent de mouvoir la jambe, comme l'illustrent les deux photos suivantes.
+![image](https://github.com/AlassaneWone/RoomMapping/assets/116933854/a5984488-eb7a-462e-bda3-85964e7d10ce)
+![image](https://github.com/AlassaneWone/RoomMapping/assets/116933854/87d88605-524d-461e-81cb-72bbdfe087e8)
 
 
 # B. Explication de la structure de notre application  
