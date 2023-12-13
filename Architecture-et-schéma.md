@@ -1,8 +1,6 @@
 # [ENCORE A COMPLETER]
 
-> Cette page explique comment notre projet est construit  
-
-# A. Schémas de fonctionnement, réseaux, électronique, DB, UML, etc...
+# A. Schémas de fonctionnement, DB et électronique
 
 ## Schéma de fonctionnement:
 
