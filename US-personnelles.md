@@ -35,7 +35,7 @@
 
 ## US perso Euan Cockburn
 
-[Description complète de l'us]
+[Description complète de l'us](https://github.com/AlassaneWone/RoomMapping/wiki/US-n%C2%B08-:-Publier-une-carte-pour-qu%E2%80%99elle-soit-accessible-avec-un-QRcode)
 
 
 
