@@ -1,4 +1,3 @@
-# [ENCORE A COMPLETER]
 
 # A. Schémas de fonctionnement, DB et électronique
 
