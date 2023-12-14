@@ -92,3 +92,19 @@ Après le partage des dessins entre les utilisateurs, des lignes indésirables (
 **Bilan global**
 
 Malgré les difficultés, la version MVP de l'US n° 15 a été satisfaisante, répondant aux critères d'acceptation de base. Cependant, la mauvaise répartition du temps de travail et les problèmes techniques ont eu un impact sur la réalisation complète de l'US et sur le projet dans son ensemble. Des leçons importantes ont été tirées de ces obstacles, soulignant l'importance d'une gestion efficace du temps et de la résolution rapide des problèmes techniques pour garantir le succès global du projet.
+
+# Ressources
+
+## Ressources utilisées
+
+[React-Native-Skia](https://shopify.github.io/react-native-skia/docs/getting-started/installation)
+
+[Socket.io](https://socket.io/docs/v4/)
+
+## Ressources non utilisées
+
+[Konva](https://konvajs.org/docs/react/Intro.html)
+
+[Github - BenJeau/react-native-draw](https://github.com/BenJeau/react-native-draw)
+
+[Doumentation - BenJeau/react-native-draw](https://www.npmjs.com/package/@benjeau/react-native-draw)
