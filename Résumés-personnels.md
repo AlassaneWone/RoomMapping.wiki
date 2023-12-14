@@ -1,11 +1,6 @@
-# [ENCORE A COMPLETER]
-
-### Voir questionnaire en ligne.
+## Voir formulaire en ligne
 
 ### Bonheure Antoine
-
-> Mon rôle a été principalement concentré sur l'espace opérateur. J'ai fait l'espace entre le robot et le bucket et la base de données (à présicer je n'ai pas fait la connexion ce qui a été fait pas Maxence). J'ai appris pleins de nouvelles techniques pour illustrer différents schémas et graphiques. Il a été difficile d'interpréter les données du lidar afin de les retransmettre clairement et lisiblement. 
-Ce que j'ai le moins aimé dans le projets était la coordination entre les autres projet de l'année et celui-ci. 
 
 | US/TT    | Commits | Heures     |
 |----------|---------|------------|
@@ -18,8 +13,6 @@ Ce que j'ai le moins aimé dans le projets était la coordination entre les autr
 
 ### Cockburn Euan
 
-> Mon rôle au sein de l'équipe a été dans un premier temps d'assembler le robot et de le rendre fonctionnel. Cela m'a permis d'apprendre un peu de robotique ainsi que le fonctionnement des capteurs de style lidar. Par la suite j'ai travaillé sur différents éléments de l'espace dédié au gérant. J'ai bien aimé le fait de pouvoir travailler sur quelque chose de physique et non juste quelque chose de logicielle.
-
 | USTT   | Commits | Heures    |
 |---------|---------|-----------|
 |         |         |     27:00    |
@@ -31,8 +24,6 @@ Ce que j'ai le moins aimé dans le projets était la coordination entre les autr
 
 ### Wone Alasane
 
-> Chaque   étudiant expliquera le rôle qu'il a eu dans l'équipe, et résumera en quoi il   a été utile, ce qu'il a fait, combien de   temps il a travaillé, ce qu'il a appris, ce qu'il a apprécié ou au contraire   pas aimé.
-
 | US/TT   | Commits | Heures     |
 |---------|---------|------------|
 | 0       | 0       | 15:30      |
@@ -43,8 +34,6 @@ Ce que j'ai le moins aimé dans le projets était la coordination entre les autr
 | 2       | 2       | 62:30:00   |
 
 ### Hespel Louis Justin
-
-> Chaque étudiant expliquera le rôle qu'il a eu dans l'équipe, et résumera en quoi il   a été utile, ce qu'il a fait, combien de   temps il a travaillé, ce qu'il a appris, ce qu'il a apprécié ou au contraire   pas aimé.
 
 | US/TT   | Commits | Heures     |
 |---------|---------|------------|
@@ -59,19 +48,6 @@ Ce que j'ai le moins aimé dans le projets était la coordination entre les autr
 
 ### Claerhout Julien
 
-> De manière générale, contribution à la mise à jour des gestionnaire de taches et de temps, du wiki GitHub et des réunions scrum.
-
-> Travail en grande partie sur l'application web frontend :  
-Mise en place de l'app, système de navigation, login page/register page/home page/account page avec firebase, suppression et téléchargement de carte.
-Travail sur le style de l'application grace à la librairie Material UI.
-
-> USperso :  
-Annotation de cartes par le client.
-Utilisation de la librairie de dessin React Konva.  
-Implémentation de route backend pour la sauvegarde des cartes éditées.  
-
-> Implémentation de tests End2End
-
 | US/TT     | Commits | Heures     |
 |-----------|---------|------------|
 | 00/00     | 0       | 20:20      |
@@ -84,8 +60,6 @@ Implémentation de route backend pour la sauvegarde des cartes éditées.
 
 
 ### Demaiffe Maxence
-
-> Chaque   étudiant expliquera le rôle qu'il a eu dans l'équipe, et résumera en quoi il   a été utile, ce qu'il a fait, combien de   temps il a travaillé, ce qu'il a appris, ce qu'il a apprécié ou au contraire   pas aimé.
 
 | US/TT    | Commits | Heures     |
 |----------|---------|------------|
