@@ -45,7 +45,21 @@ Freins :
 Préoccupation environnementale ou sociétale : 
 > Participer à une communauté d'airsoft évolutive et moderne, intégrant des innovations technologiques pour une expérience de jeu améliorée.  
 
-### La carte d’empathie 
+### Les cartes d’empathies  
+
+* Clients RoomMapping  
+
+<p align="center">
+  <img src="https://github.com/AlassaneWone/RoomMapping/assets/115146900/4a882a32-3842-40ef-aedf-cb4ab67c7e42" alt="Carte-emp-clients" width="800"/>
+</p>
+
+* Joueurs  
+
+> Avec l’aide d’étudiants marketing en 1DL1 - Julien Van Geyssel, Emerik Hosselet, Rodolphe Jouret, Lucas Throuhsaint, Noam Souma et Alexandre Delferiere  
+
+<p align="center">
+  <img src="https://github.com/AlassaneWone/RoomMapping/assets/115146900/e1ebc5e7-bf7d-47eb-bd46-c14c22d5eb4b" alt="Carte-emp-players" width="800"/>
+</p>
 
 ### Processus d'Achat (Consumer Journey) :
 
