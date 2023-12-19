@@ -1,29 +1,98 @@
-# Responsabilité Sociétale des Entreprises (RSE) dans le Projet RoomMapping
+# Rapport dans le cadre du cours déontologie et RSE pour le Projet RoomMapping  
 
-## Introduction
+<p align="center">
+  <img src="https://github.com/AlassaneWone/RoomMapping/assets/115146900/f97ec37c-6f7b-4725-9f2c-fcc39e33c5b7" alt="logo_Ephec" width="800"/>
+</p>
 
-RoomMapping s'engage fermement envers la Responsabilité Sociétale des Entreprises (RSE) en intégrant des pratiques durables et socialement responsables dans tous les aspects de son projet. Notre approche est guidée par les Objectifs de Développement Durable (ODD) des Nations Unies, visant à contribuer positivement à la société et à l'environnement.
+## 1. Comprendre les besoins des cibles  
 
-## Utilisation de Téléphones Reconditionnés
+### Profils ciblés :  
 
-Dans une démarche de réduction de l'empreinte environnementale, RoomMapping propose d'utiliser des téléphones reconditionnés comme alternative à l'utilisation des téléphones personnels pendant les parties d'airsoft. Cela permet aux joueurs de visualiser les cartes générées par RoomMapping sans risquer d'endommager leurs propres appareils. Cette initiative soutient les ODD, notamment l'ODD 12 (Consommation et production responsables) en encourageant la réutilisation des dispositifs électroniques.
+* Clients RoomMapping (Propriétaires de Terrains d'Airsoft) :  
 
-## Matériaux Recyclés pour la Construction des Robots
+Les clients RoomMapping sont des propriétaires de terrains d'airsoft cherchant à améliorer et à moderniser leur expérience de jeu. Ces propriétaires sont généralement des entrepreneurs passionnés par l'airsoft, souhaitant offrir à leurs joueurs une expérience de jeu innovante et immersive.  
 
-RoomMapping privilégie l'utilisation de matériaux recyclés dans la construction des robots. En adoptant une approche éco-responsable, nous contribuons à la réduction des déchets électroniques et à la préservation des ressources naturelles. Cette action s'aligne avec l'ODD 9 (Industrie, innovation et infrastructure) en favorisant des technologies durables et responsables.
+Besoins :  
+> Optimiser l'expérience de jeu sur leurs terrains, en proposant des scénarios variés et captivants.  
+> Solution pour cartographier leur terrain.  
 
-## Énergie Verte pour la Recharge
+Motivations :  
+> Attirer de nouveaux joueurs et fidéliser ceux existants en proposant une expérience de jeu novatrice.  
 
-La recharge des téléphones et des robots RoomMapping est alimentée par de l'énergie verte. Cette décision s'inscrit dans le cadre de l'ODD 7 (Énergie propre et d'un coût abordable) en promouvant l'utilisation de sources d'énergie renouvelables. RoomMapping cherche ainsi à réduire son impact environnemental tout en encourageant une transition vers des solutions énergétiques durables.
+Freins : 
+> Réticents à changer leurs méthodes de gestion existantes, même si elles ne sont pas aussi efficaces.  
+> L'investissement initial requis pour mettre en place la solution RoomMapping.  
 
-## Impact Positif sur les Communautés Locales
+Préoccupation environnementale ou sociétale : 
+> Possibilité de minimiser l'impact écologique en réduisant la consommation de ressources physiques (papier, plastique pour les plans de jeu).
+> Offre de loisirs en rendant les terrains plus attractifs, contribuant ainsi à la dynamisation de la communauté des amateurs d'airsoft.
 
-RoomMapping reconnaît l'importance de créer un impact positif sur les communautés locales. En favorisant l'adoption de technologies accessibles et en encourageant la participation des acteurs locaux, notre projet contribue à l'ODD 8 (Travail décent et croissance économique) en stimulant l'emploi et en renforçant les compétences locales.
+* Joueurs d'Airsoft :  
 
-## Sensibilisation aux ODD
+Les joueurs d'airsoft sont les utilisateurs finaux du service RoomMapping. Ce sont des passionnés d'airsoft cherchant des expériences de jeu nouvelles et innovantes. Ils peuvent être des joueurs occasionnels ou réguliers, appartenant à des équipes ou jouant en solo.  
 
-RoomMapping s'engage également à sensibiliser ses utilisateurs aux Objectifs de Développement Durable. En intégrant des informations éducatives dans notre plateforme, nous visons à accroître la conscience des enjeux mondiaux et à mobiliser nos utilisateurs pour des actions durables.
+Besoins :  
+> Expérience immersive et réaliste sur leur terrain d’airsoft favori
+> Accès aux informations sur le terrain, y compris la disposition d'obstacles, les objectifs et les points stratégiques.  
 
-## Conclusion
+Motivations : 
+> Personnalisation de l'expérience de jeu en annotant la carte en temps réel.  
+> Jouer sur des terrains cartographiés avec des fonctionnalités interactives.  
 
-RoomMapping s'engage activement à être une force positive, en adoptant des pratiques durables et en contribuant aux Objectifs de Développement Durable. Nous croyons fermement qu'une technologie innovante peut être alignée avec des valeurs de durabilité et de responsabilité sociétale, créant ainsi un impact positif sur la société et l'environnement.
+Freins : 
+> Certains joueurs peuvent être freinés par l'adaptation à une nouvelle technologie, surtout s'ils sont habitués à des méthodes de jeu plus traditionnelles.  
+
+Préoccupation environnementale ou sociétale : 
+> Participer à une communauté d'airsoft évolutive et moderne, intégrant des innovations technologiques pour une expérience de jeu améliorée.  
+
+### La carte d’empathie 
+
+### Processus d'Achat (Consumer Journey) :
+
+Les clients découvrent RoomMapping via divers canaux tels que le bouche-à-oreille ou les réseaux sociaux. Ils considèrent ensuite l'outil en évaluant ses fonctionnalités et son impact potentiel sur leurs terrains d'airsoft. La décision d'achat est influencée par des facteurs comme la facilité d'utilisation et les avantages perçus. Après l'achat, les utilisateurs intègrent RoomMapping dans leur gestion de terrains et jeux d'airsoft.
+
+`Intervenants dans le Processus` :
+
+Les propriétaires de terrains d'airsoft, responsables des opérations et de la sécurité, sont impliqués dans la décision d'adopter RoomMapping. Pour les joueurs d'airsoft, les recommandations entre pairs et les commentaires en ligne jouent un rôle crucial dans leur choix d'utiliser l'application.
+
+
+## 2. Inscription de notre projet dans une démarche RSE  
+
+### Notre projet et les ODDs :  
+
+* ODD 9 : 
+
+Le projet RoomMapping répond à l'objectif de développement durable 9 : "Industrie, innovation et infrastructure". En privilégiant l'utilisation de matériaux recyclés pour la construction des robots, RoomMapping adopte une approche éco-responsable favorisant des technologies durables et responsables. Cette initiative contribue à la réduction des déchets électroniques et à la préservation des ressources naturelles, alignant ainsi le projet avec l'ODD 9 qui vise à promouvoir une industrialisation inclusive et durable, encourager l'innovation et construire des infrastructures résilientes.
+
+* ODD 12 : 
+
+Notre projet répond à l'objectif de développement durable 12 : "Consommation et production responsables". En favorisant l'utilisation de téléphones reconditionnés comme alternative aux téléphones personnels pendant les parties d'airsoft, RoomMapping encourage la réutilisation des dispositifs électroniques. Cette démarche contribue à réduire l'empreinte environnementale en prolongeant la durée de vie des appareils électroniques, alignant ainsi le projet avec l'ODD 12 qui vise à assurer une consommation et une production durables.
+
+### Economie circulaire
+
+Le projet RoomMapping s'intègre pleinement dans l'économie circulaire en adoptant plusieurs des principes des "R" de l'économie circulaire :  
+
+* Reuse (Réutilisation) :  
+
+L'utilisation de téléphones reconditionnés pendant les parties d'airsoft reflète la volonté de RoomMapping de promouvoir la réutilisation des dispositifs électroniques, prolongeant ainsi leur durée de vie et réduisant la demande de nouveaux appareils.  
+
+* Repair (Réparation) :  
+
+RoomMapping privilégie l'utilisation de matériaux recyclés dans la construction des robots, suivant ainsi le principe de réparation en réduisant la dépendance à de nouveaux matériaux et en contribuant à la gestion durable des ressources.  
+
+* Recycle (Recyclage) :  
+
+L'utilisation d'énergie verte pour la recharge des téléphones et des robots s'aligne avec le concept de recyclage en privilégiant une source d'énergie renouvelable. Cela contribue à la réduction de l'empreinte carbone et à la promotion d'une énergie propre et durable.
+
+### Démarche RSE
+
+Notre projet s'inscrit dans une démarche de Responsabilité Sociétale des Entreprises à plusieurs niveaux :  
+
+Conception Éco-socio-responsable : L'utilisation de matériaux recyclés dans la construction des robots montre notre engagement envers la réduction de l'impact environnemental et le soutien aux pratiques durables.  
+
+Cycle de Vie Cradle to Cradle (C2C) :  en optant pour des matériaux recyclés et en tenant compte de la fin de vie des dispositifs électroniques, nous contribuons à la création d'un système où les composants sont réutilisés ou recyclés, évitant ainsi la génération de déchets superflus.  
+
+### Green-IT
+
+
+### Accessibilité numérique
