@@ -107,6 +107,41 @@ Conception Éco-socio-responsable : L'utilisation de matériaux recyclés dans l
 Cycle de Vie Cradle to Cradle (C2C) :  en optant pour des matériaux recyclés et en tenant compte de la fin de vie des dispositifs électroniques, nous contribuons à la création d'un système où les composants sont réutilisés ou recyclés, évitant ainsi la génération de déchets superflus.  
 
 ### Green-IT
+#### Actions pour réduire notre impact au niveau du Green IT :
 
+Nous prévoyons d'adopter des pratiques d'optimisation énergétique, choisissant des serveurs plus économes en énergie et peaufinant nos lignes de code pour minimiser notre empreinte écologique.
+
+Nous comptons intégrer des technologies de virtualisation pour consolider nos serveurs, contribuant ainsi à une utilisation plus sage des ressources.
+
+Nous avons prévu l'utilisation d'énergies renouvelables dans le futur pour alimenter nos serveurs et équipements, posant ainsi notre pierre à la réduction de l'empreinte carbone de tout notre système.
 
 ### Accessibilité numérique
+#### Contraste et lisibilité :
+
+Nous veillons à ce que le contraste entre le texte et l'arrière-plan soit confortable, offrant une expérience de lecture aisée, particulièrement pour ceux qui font face à des défis visuels.
+Nous choisissons des polices et des tailles de texte qui rendent notre contenu lisible et agréable sur divers appareils.
+
+#### Compatibilité avec les technologies d'assistance :
+
+Nous nous assurons que l’interface du projet est accessible au clavier, facilitant ainsi une utilisation sans accroc pour ceux ayant des limitations de mobilité.
+
+#### Adaptabilité aux différents dispositifs :
+
+Nous concevons une interface utilisateur réactive, s'adaptant gracieusement à divers dispositifs tels que les smartphones, tablettes et ordinateurs, afin de répondre aux besoins variés de nos utilisateurs.
+
+#### Langage simple et compréhensible :
+
+Nous parlons un langage clair et simple dans notre interface utilisateur et notre documentation, pour que chacun puisse s'approprier l'information, indépendamment de son niveau de compréhension.
+
+#### Options de personnalisation :
+
+Nous offrons des options de personnalisation, comme la possibilité d'ajuster la taille des maps, permettant ainsi à chaque utilisateur de modeler l’application selon ses préférences individuelles.
+
+#### Tests réguliers d'accessibilité :
+
+Nous organisons régulièrement des séances de test d'accessibilité, garantissant que RoomMapping reste toujours conforme aux normes d'accessibilité tout au long de son évolution.
+
+#### Formation du groupe:
+
+Nous prévoyons d’être à l'affût concernant la maintenance du projet. Cela assure une conscience constante et une intégration proactive de ces principes dans notre processus de développement.
+
