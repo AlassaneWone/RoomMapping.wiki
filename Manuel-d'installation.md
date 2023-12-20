@@ -1,4 +1,4 @@
-La seule partie de notre projet qui nécessite un installation est la partie opérateur.
+La seule partie de notre projet qui nécessite une installation est la partie opérateur.
 
 ## Opérateur :  
 
